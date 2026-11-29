@@ -31,7 +31,11 @@
     {% endif %}
     <meta name="twitter:card" content="summary_large_image">
   {% endif %}
-  <link rel="stylesheet" href="{{ "/assets/style.css" | url }}?v=event-metadata">
+  <link rel="stylesheet" href="{{ "/assets/style.css" | url }}?v=original-fonts">
+  {% if page.url == "/" %}
+    <link rel="preload" as="image" href="{{ "/assets/guitarra-mobile.webp" | url }}" media="(max-width: 760px)" fetchpriority="high">
+    <link rel="preload" as="image" href="{{ "/assets/guitarra.webp" | url }}" media="(width > 760px)" fetchpriority="high">
+  {% endif %}
   <script type="module" src="{{ "/assets/mobile-menu.js" | url }}"></script>
 </head>
 <body>
@@ -39,7 +43,7 @@
   <header class="header">
     <div class="wrap top">
       <a class="brand" href="{{ "/" | url }}" aria-label="Los Caracoles, Startseite">
-        <img src="{{ "/assets/logo69.png" | url }}" alt="" width="56" height="56">
+        <img src="{{ "/assets/logo69.webp" | url }}" alt="" width="56" height="56">
         <span class="brand-text"><span>LOS CARACOLES</span><small>PEÑA FLAMENCA · BERN</small></span>
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="header-menu" hidden>

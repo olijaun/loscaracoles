@@ -6,7 +6,7 @@ eventDate: "2027-01-09"
 eventTime: "19:30"
 venue: "Köniz"
 noindex: true
-image: "/assets/guitarra.jpg"
+image: "/assets/guitarra.webp"
 imageAlt: "Nahaufnahme einer Flamencogitarre"
 ---
 

@@ -6,7 +6,7 @@ eventDate: "2027-03-06"
 eventTime: "21:00"
 venue: "Fribourg"
 noindex: true
-image: "/assets/guitarra.jpg"
+image: "/assets/guitarra.webp"
 imageAlt: "Nahaufnahme einer Flamencogitarre"
 ---
 

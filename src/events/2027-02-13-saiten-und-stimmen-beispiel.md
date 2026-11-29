@@ -6,7 +6,7 @@ eventDate: "2027-02-13"
 eventTime: "19:00"
 venue: "Bern"
 noindex: true
-image: "/assets/guitarra.jpg"
+image: "/assets/guitarra.webp"
 imageAlt: "Nahaufnahme einer Flamencogitarre"
 ---
 
