@@ -1,6 +1,6 @@
 ---
 title: "Workshop de Compás mit David Morán"
-summary: "David Morán «Gamba de Jerez» leitete einen zweitägigen Workshop zu Soleá, Alegrías und Bulerías."
+summary: "💃 Workshop de Compás · Soleá, Alegrías & Bulerías"
 organizer: "Fremdveranstaltung"
 eventDate: "2026-06-19"
 eventTime: "18:00"
@@ -11,6 +11,13 @@ address: "Rathausgasse 23, 3011 Bern"
 admission: "CHF 60 für einen Tag · CHF 100 für beide Tage"
 ---
 
-Der Workshop fand am Freitag von 18:00 bis 20:00 Uhr und am Samstag von 11:00 bis 13:00 Uhr statt.
-
-[Veranstaltung auf der bisherigen Vereinswebsite](https://www.loscaracoles.ch/evento/workshop-de-compas-mit-david-moran-gamba-de-jerez/)
+**💃** Workshop de Compás \
+Soleá, Alegrías & Bulerías \
+Wann: \
+Fr. 19.06 (18:00–20:00 Uhr) \
+Sa. 20.06 (11:00–13:00 Uhr) \
+Wo: \
+Rathausgasse 23, 3011 Bern (Antonio Perujo) \
+Preis: \
+1 Tag Sfr. 60.– / 2 Tage Sfr. 100.– \
+Anmeldung: gambadejerez@gmail.com

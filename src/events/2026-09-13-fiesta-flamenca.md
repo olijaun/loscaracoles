@@ -1,6 +1,6 @@
 ---
 title: "Fiesta Flamenca"
-summary: "Das Flamenco Studio Manuela tanzte im Kulturhof Schloss Köniz zu Live-Gitarre und Gesang."
+summary: "Reine Flamenco-Leidenschaft mit dem Flamenco Studio Manuela (Kinder, Jugendliche und Erwachsene)."
 organizer: "Fremdveranstaltung"
 eventDate: "2026-09-13"
 eventTime: "17:00"
@@ -8,10 +8,13 @@ venue: "Kulturhof Schloss Köniz"
 address: "Muhlernstrasse 11, 3098 Köniz"
 ---
 
+Reine Flamenco-Leidenschaft mit dem Flamenco Studio Manuela (Kinder, Jugendliche und Erwachsene). Ein energiegeladener Abend voller andalusischer Rhythmen, ausdrucksstarkem Tanz mit Fächern und Tüchern sowie Live-Musik von Nick Perrin (Gitarre) und Mariana Marín (Gesang). \
+Lasst euch von der Emotion des Flamencos mitreissen!
+
+Tickets: [www.kulturhof.ch](https://www.kulturhof.ch)
+
 ## Mitwirkende
 
 - Flamenco Studio Manuela, Tanz
 - Nick Perrin, Gitarre
 - Mariana Marín, Gesang
-
-[Veranstaltung auf der bisherigen Vereinswebsite](https://www.loscaracoles.ch/evento/fiesta-flamenca/)

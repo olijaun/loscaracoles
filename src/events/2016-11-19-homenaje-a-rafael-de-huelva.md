@@ -12,8 +12,6 @@ image: /media/archive-2016-11-19-homenaje-a-rafael-de-huelva.webp
 imageAlt: "Mitwirkende bei der Hommage an Rafael de Huelva"
 ---
 
-Über den Geehrten - {Text von Jürg Gerster,www.loscaracoles.ch/uploadDocs/Rafael de Huelva_2016.pdf}
-
 ## Mitwirkende
 
 - Mariano Martin, Elena Vicini, Isabel Amaya, Antonio Perujo, Sylvia Perujo, Jorge San Telmo, Leonor Moro, Ricardo Espinosa, Natividad Herrerias, Rafael de Huelva, Francisca Badertscher, Vera Kisters, Amaya Kollbrunner, Jürg Gerster, Felipe Jean-Mairet, Franzisk Badertscher, Rocio de Flores, Alicia Lopez, Rafael Segura und mehr.

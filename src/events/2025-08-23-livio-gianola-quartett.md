@@ -9,13 +9,16 @@ address: "Lorrainestrasse 4, 3013 Bern"
 admission: "Kollekte"
 ---
 
+Ab 18:30 Getränke & Snacks \
+Anmeldung erwünscht, \
+aber nicht erfordelich, Kollekte \
+vorstand@loscaracoles.ch
+
 ## Mitwirkende
 
 - Livio Gianola, Gitarre
 - Oscar de los Reyes, Tanz
 - Francesco Perrota, Perkussion
 - Stefano Lanza, Querflöte
-
-[Veranstaltung auf der bisherigen Vereinswebsite](https://www.loscaracoles.ch/evento/sommerfest/)
 
 [Konzertkalender von Alfredo Palacios](https://www.alfredopalacios.ch/flamenco-konzerte/)

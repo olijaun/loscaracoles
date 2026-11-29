@@ -30,10 +30,7 @@ Für Wein und kleine Häppchen ist gesorgt. Wer mit selber gemachten Tapas das B
 
 Muchas gracias!
 
-Hier die Websites der drei Organisationen, die den 5. September organisisieren und tragen:
-www.flamencovivo.ch
-www.loscaracoles.ch
-www.flamencokellerbern.
+Die drei Organisationen, die den 5. September organisieren und tragen: flamencovivo, Los Caracoles und FlamencoKellerBern.
 
 ## Mitwirkende
 
