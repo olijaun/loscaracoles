@@ -4,7 +4,10 @@ summary: "Ursula Moreno, Tanz · Paco de la Línea, Gesang · Antonio Andrade, G
 organizer: "Los Caracoles"
 eventDate: "2000-11-18"
 venue: "Musikkeller Dampfzentrale Bern"
+legacyId: "9"
 ---
+
+## Mitwirkende
 
 - Ursula Moreno, Tanz
 - Paco de la Línea, Gesang

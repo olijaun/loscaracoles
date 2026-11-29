@@ -5,7 +5,14 @@ organizer: "Los Caracoles"
 eventDate: "2003-02-15"
 eventTime: "21:00"
 venue: "Musikkeller Dampfzentrale Bern"
+doorsTime: "20:30"
+admission: "CHF 25 · CHF 5 Ermässigung · für Mitglieder gratis"
+legacyId: "18"
 ---
+
+Rafael Segura's Gruppe, von Jahr zu Jahr in verschiedener Besetzung unterwegs, wird auch dieses Jahr zu einem ereignis- und abwechslungsreichen Flamenco-Abend beitragen. Lassen Sie sich den "cantaor quien no para de cantar" und seine Leute nicht entgehen!
+
+## Mitwirkende
 
 - Pepa Valdivia, Tanz
 - Carin Segura, Tanz

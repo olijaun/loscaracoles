@@ -4,7 +4,10 @@ summary: "Leonor Moro, Baile · José Parrondo, Cante · Mariano Martin, Guitarr
 organizer: "Los Caracoles"
 eventDate: "1998-05-22"
 venue: "Flamencokeller Münstergasse 39"
+legacyId: "22"
 ---
+
+## Mitwirkende
 
 - Leonor Moro, Baile
 - José Parrondo, Cante

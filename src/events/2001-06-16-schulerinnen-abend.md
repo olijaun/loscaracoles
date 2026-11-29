@@ -4,7 +4,10 @@ summary: "Schülerinnen der Berner Tanzschulen · Rafael de Huelva, Gesang · Ph
 organizer: "Los Caracoles"
 eventDate: "2001-06-16"
 venue: "Musikkeller Dampfzentrale Bern"
+legacyId: "26"
 ---
+
+## Mitwirkende
 
 - Schülerinnen der Berner Tanzschulen
 - Rafael de Huelva, Gesang

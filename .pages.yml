@@ -98,6 +98,10 @@ content:
         type: string
         required: false
         pattern: '^(https?://.+)?$'
+      - name: admission
+        label: Eintritt
+        description: "Optional. Preise oder Ermässigungen, zum Beispiel CHF 25 · für Mitglieder gratis."
+        type: string
       - name: body
         label: Beschreibung
         type: rich-text

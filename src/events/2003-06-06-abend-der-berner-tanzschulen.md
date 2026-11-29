@@ -1,0 +1,16 @@
+---
+title: "ABEND DER BERNER TANZSCHULEN"
+summary: "Schülerinnen der Berner Tanzschulen. Rafael de Huelva, Gesang, Jürg Gerster, Gitarre, Philippe Jean-Mairet, Gitarre, Alfredo Palacios, Gitarre"
+organizer: "Los Caracoles"
+eventDate: "2003-06-06"
+eventTime: "21:00"
+doorsTime: "20:30"
+venue: "Musikkeller Dampfzentrale Bern"
+admission: "CHF 20 · CHF 5 Ermässigung · für Mitglieder gratis"
+legacyId: "34"
+---
+
+## Mitwirkende
+
+- Schülerinnen der Berner Tanzschulen.
+- Rafael de Huelva, Gesang, Jürg Gerster, Gitarre, Philippe Jean-Mairet, Gitarre, Alfredo Palacios, Gitarre

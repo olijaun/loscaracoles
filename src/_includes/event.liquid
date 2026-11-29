@@ -50,6 +50,10 @@ layout: base.liquid
                 <span class="event-address">{{ address | escape }}</span>
               {% endif %}
             </dd>
+            {% if admission and admission != empty %}
+              <dt>Eintritt</dt>
+              <dd>{{ admission | escape }}</dd>
+            {% endif %}
           </dl>
           {% if showTickets %}
             <p class="event-ticket"><a class="text-link" href="{{ ticketUrl | escape }}">Zum Ticketshop</a></p>

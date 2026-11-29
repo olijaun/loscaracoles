@@ -1,0 +1,19 @@
+---
+title: "Vicente Cortés y Grupo / Noche Flamenca"
+summary: "Vicente Cortés gehört zu den hervorragendsten Gitarristen der 'Nuevo Generacion'. Der Neffe des legendären Gerardo Nuñez entführt uns für einen Abend mit seiner Musik ins ferne Andalusien. Begleitet wird der Künstler…"
+organizer: "Fremdveranstaltung"
+eventDate: "2015-10-17"
+eventTime: "20:30"
+venue: "Kunsthaus Interlaken"
+admission: "CHF 25 · CHF 10 Ermässigung · für Mitglieder CHF 20"
+legacyId: "192"
+---
+
+Vicente Cortés gehört zu den hervorragendsten Gitarristen der 'Nuevo Generacion'. Der Neffe des legendären Gerardo Nuñez entführt uns für einen Abend mit seiner Musik ins ferne Andalusien. Begleitet wird der Künstler von renommierten Grössen der Schweizer Flamencoszene.
+
+## Mitwirkende
+
+- Vicente Cortés, Gitarre
+- Andi Pupato, Perkussion
+- Silvia Chanivet, Tanz
+- Isabel Amaya, Gesan und Tanz

@@ -1,0 +1,17 @@
+---
+title: "DOMENICA RODRIGUEZ Y SU AMIGAS DE SEVILLA"
+summary: "Weitere Informationen unter www.flamencotacon.ch"
+organizer: "Los Caracoles"
+eventDate: "2005-11-26"
+eventTime: "21:00"
+doorsTime: "20:30"
+venue: "Musikkeller Dampfzentrale Bern"
+admission: "CHF 28 · CHF 5 Ermässigung · für Mitglieder gratis"
+legacyId: "67"
+---
+
+Weitere Informationen unter www.flamencotacon.ch
+
+## Mitwirkende
+
+- Domenica Rodriguez, Tanz,  Juan Garcia + Richard Haller, Gitarre, Marilo Escalante + Isabel Alvare, Gesang.

@@ -4,7 +4,10 @@ summary: "Ursula Moreno, Baile · Rafael de Huelva, Cante · Philippe Jean-Maire
 organizer: "Los Caracoles"
 eventDate: "1997-05-30"
 venue: "Flamenco Keller Münstergasse"
+legacyId: "29"
 ---
+
+## Mitwirkende
 
 - Ursula Moreno, Baile
 - Rafael de Huelva, Cante

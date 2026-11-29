@@ -4,7 +4,10 @@ summary: "Antonio Cortés, Cante · Melinda Sala, Baile · Juan Carlos \"El Pica
 organizer: "Los Caracoles"
 eventDate: "1998-01-23"
 venue: "Flamenco Keller Münstergasse"
+legacyId: "27"
 ---
+
+## Mitwirkende
 
 - Antonio Cortés, Cante
 - Melinda Sala, Baile

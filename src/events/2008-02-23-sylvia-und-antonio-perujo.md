@@ -1,0 +1,18 @@
+---
+title: "SYLVIA UND ANTONIO PERUJO"
+summary: "Sylvia und Antonio Perujo ( Tanz) Manuel Carmona \" El huele bien\" ( Gesang) Etien Mayerat \"El Niño de los Alpes\"(Gitarre ) Alfredo Palacios ( Gitarre )"
+organizer: "Los Caracoles"
+eventDate: "2008-02-23"
+eventTime: "21:00"
+doorsTime: "20:30"
+venue: "Musikkeller Dampfzentrale"
+admission: "CHF 30 · CHF 5 Ermässigung · für Mitglieder gratis"
+legacyId: "94"
+---
+
+## Mitwirkende
+
+- Sylvia und Antonio Perujo ( Tanz)
+- Manuel Carmona " El huele bien" ( Gesang)
+- Etien Mayerat "El Niño de los Alpes"(Gitarre )
+- Alfredo Palacios ( Gitarre )

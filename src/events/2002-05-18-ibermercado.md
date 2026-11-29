@@ -4,7 +4,10 @@ summary: "Jürg Gerster, Gitarre · Benedikt Vetter, Flöte · Dominik Escher, P
 organizer: "Los Caracoles"
 eventDate: "2002-05-18"
 venue: "Musikkeller Dampfzentrale Bern"
+legacyId: "12"
 ---
+
+## Mitwirkende
 
 - Jürg Gerster, Gitarre
 - Benedikt Vetter, Flöte

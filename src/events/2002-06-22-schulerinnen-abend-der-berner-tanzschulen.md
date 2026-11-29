@@ -4,7 +4,10 @@ summary: "Schülerinnen der Berner Tanzschulen · Manuel Carmona \"El Huelebien\
 organizer: "Los Caracoles"
 eventDate: "2002-06-22"
 venue: "Musikkeller Dampfzentrale Bern"
+legacyId: "13"
 ---
+
+## Mitwirkende
 
 - Schülerinnen der Berner Tanzschulen
 - Manuel Carmona "El Huelebien", Gesang

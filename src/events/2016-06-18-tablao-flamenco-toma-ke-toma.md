@@ -1,0 +1,21 @@
+---
+title: "Tablao Flamenco / TOMA KE TOMA"
+summary: "Tanz: Alicia Lopez, Rocío de Flores, Maira Nett, Johana Steinmann, Rena Kallinikou, Lucía Lopez, Franziska Badertscher, La Ursula Gitarre: Antonio Flores & Nick Perrin Gesang: Pedro Navarro"
+organizer: "Fremdveranstaltung"
+eventDate: "2016-06-18"
+eventTime: "20:00"
+doorsTime: "19:30"
+venue: "Musigbörse, Rosenweg 37, 3007 Bern"
+admission: "CHF 28 · CHF 5 / CHF 13 Ermässigung · für Mitglieder CHF 23"
+legacyId: "213"
+---
+
+## Mitwirkende
+
+- Tanz:
+- Alicia Lopez, Rocío de Flores,
+- Maira Nett, Johana Steinmann, Rena Kallinikou, Lucía Lopez, Franziska Badertscher, La Ursula
+
+- Gitarre: Antonio Flores & Nick Perrin
+
+- Gesang: Pedro Navarro

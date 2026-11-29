@@ -4,7 +4,10 @@ summary: "Sonia Poveda, Tanz · Anamaría Cortés, Gesang · Mercedes Cortés, G
 organizer: "Los Caracoles"
 eventDate: "2000-12-16"
 venue: "Musikkeller Dampfzentrale Bern"
+legacyId: "10"
 ---
+
+## Mitwirkende
 
 - Sonia Poveda, Tanz
 - Anamaría Cortés, Gesang
