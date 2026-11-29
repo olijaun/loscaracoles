@@ -24,23 +24,23 @@ layout: base.liquid
             <dd><time datetime="{{ concertDay }}">{{ eventDate | concertDate }}</time></dd>
             {% if doorsTime and doorsTime != empty %}
               <dt>Türöffnung</dt>
-              <dd><time datetime="{{ doorsTime | escape }}">{{ doorsTime | escape }}</time> Uhr</dd>
+              <dd><time datetime="{{ doorsTime | escape }}">{{ doorsTime | escape }}</time>&nbsp;Uhr</dd>
             {% endif %}
             {% if eventTime and eventTime != empty %}
               <dt>Beginn</dt>
-              <dd><time datetime="{{ eventTime | escape }}">{{ eventTime | escape }}</time> Uhr</dd>
+              <dd><time datetime="{{ eventTime | escape }}">{{ eventTime | escape }}</time>&nbsp;Uhr</dd>
             {% endif %}
             {% if lastDay != concertDay %}
               <dt>Ende</dt>
               <dd>
                 <time datetime="{{ lastDay }}">{{ lastDay | concertDate }}</time>
                 {% if endTime and endTime != empty %}
-                  <span class="event-end-time"><time datetime="{{ endTime | escape }}">{{ endTime | escape }}</time> Uhr</span>
+                  <span class="event-end-time"><time datetime="{{ endTime | escape }}">{{ endTime | escape }}</time>&nbsp;Uhr</span>
                 {% endif %}
               </dd>
             {% elsif endTime and endTime != empty %}
               <dt>Ende</dt>
-              <dd><time datetime="{{ endTime | escape }}">{{ endTime | escape }}</time> Uhr</dd>
+              <dd><time datetime="{{ endTime | escape }}">{{ endTime | escape }}</time>&nbsp;Uhr</dd>
             {% endif %}
             <dt>Ort</dt>
             <dd>

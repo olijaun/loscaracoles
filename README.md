@@ -44,3 +44,8 @@ information. The seed entries are three past concerts from the 2026 festival.
 The homepage newsletter form submits directly to Mailchimp. The statutes PDF still
 points to the existing site. Transfer it before switching `loscaracoles.ch`
 to this site.
+
+## Typography
+
+The site’s reading width, paragraph spacing, and heading hierarchy draw on
+[Butterick’s Practical Typography](https://practicaltypography.com/).
