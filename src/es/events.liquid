@@ -1,0 +1,11 @@
+---
+layout: base.liquid
+title: Eventos
+description: Descubre los próximos eventos de flamenco en Berna con fechas, lugares e información sobre las entradas.
+section: concerts
+permalink: /es/events/index.html
+---
+<main id="inhalt">
+  {% assign events = collections.concerts | upcoming: buildDate %}
+  {% include "upcoming-section.liquid" %}
+</main>

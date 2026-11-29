@@ -1,17 +1,21 @@
+{% assign labels = i18n[lang] | default: i18n.de %}
 <section id="programm" class="program event-cards" aria-labelledby="program-title">
   <div class="wrap">
     <div class="section-head">
       {% if preview %}
-        <h2 id="program-title">Die nächsten Veranstaltungen</h2>
+        <h2 id="program-title">{{ labels.nextEvents }}</h2>
       {% else %}
-        <h1 id="program-title">Veranstaltungen</h1>
+        <h1 id="program-title">{{ labels.events }}</h1>
       {% endif %}
     </div>
+    {% unless preview %}
+      <p>{{ labels.eventLegend }}</p>
+    {% endunless %}
     {% include "upcoming.liquid" %}
     {% if preview %}
-      <a class="button dark archive-link" href="{{ "/events/" | url }}">Alle Veranstaltungen</a>
+      <a class="button dark archive-link" href="{{ "/events/" | localePath: lang | url }}">{{ labels.allEvents }}</a>
     {% elsif events.size > 0 %}
-      <a class="button dark archive-link" href="{{ "/archiv/" | url }}">Vergangene Veranstaltungen</a>
+      <a class="button dark archive-link" href="{{ "/archiv/" | localePath: lang | url }}">{{ labels.pastEvents }}</a>
     {% endif %}
   </div>
 </section>

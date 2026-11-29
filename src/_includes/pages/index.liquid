@@ -1,0 +1,71 @@
+{% assign labels = i18n[lang] | default: i18n.de %}
+{% assign copy = labels.pages.index %}
+  <main id="inhalt">
+    <section class="hero" aria-labelledby="intro">
+      <div class="wrap hero-inner">
+        <p class="label">Peña Flamenca Los Caracoles</p>
+        <h1 id="intro">Flamenco<br><em>{{ copy.heroTagline }}</em></h1>
+        <p class="intro">{{ copy.heroIntro }}</p>
+        <a class="button copper" href="#programm">{{ copy.discover }}</a>
+      </div>
+    </section>
+    {% assign events = collections.concerts | upcoming: buildDate | slice: 0, 2 %}
+    {% include "upcoming-section.liquid", preview: true %}
+    <section id="verein" class="club" aria-labelledby="club-title">
+      <div class="wrap club-grid section-with-photo">
+        <div class="section-photo-copy">
+          <p class="label">{{ copy.clubLabel }}</p>
+          <h2 id="club-title">{{ copy.clubHeadline }}<br>{{ copy.clubHeadlineLastLine }}</h2>
+          <p>{{ copy.clubIntro }}</p>
+          <p>{{ copy.clubPractice }}</p>
+          <a class="text-link" href="{{ "/verein/" | localePath: lang | url }}">{{ copy.aboutClub }}</a>
+        </div>
+        <figure class="section-photo">
+          <img src="{{ "/media/archive-2019-12-21-navidad-flamenca.webp" | url }}" alt="{{ copy.clubPhotoAlt }}" width="1100" height="660" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </section>
+    <section id="mitmachen" class="join" aria-labelledby="join-title">
+      <div class="wrap club-grid section-with-photo">
+        <div class="section-photo-copy">
+          <h2 id="join-title">{{ copy.joinHeadline }}</h2>
+          <p>{{ copy.joinIntro }}</p>
+          <div class="actions">
+            <a class="button dark" href="{{ "/mitgliedschaft/" | localePath: lang | url }}">{{ copy.joinAction }}</a>
+          </div>
+          <p class="volunteer-note">{{ copy.volunteerIntro }} <a class="text-link" href="mailto:vorstand@loscaracoles.ch?subject={{ copy.volunteerSubject | url_encode | replace: '+', '%20' }}">{{ copy.volunteerAction }}</a></p>
+        </div>
+        <figure class="section-photo">
+          <img src="{{ "/assets/mitmachen-vivencias.webp" | url }}" alt="{{ copy.joinPhotoAlt }}" width="800" height="615" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </section>
+    <section id="newsletter" class="program" aria-labelledby="newsletter-title">
+      <div class="wrap club-grid">
+        <div>
+          <h2 id="newsletter-title">{{ copy.newsletter }}</h2>
+          <p>{{ copy.newsletterIntro }}</p>
+        </div>
+        <form class="newsletter-form" method="post" action="https://loscaracoles.us16.list-manage.com/subscribe/post?u=98bc671d9deaf71246c076772&amp;id=d7547d6803&amp;f_id=009507e3f0">
+          <label for="newsletter-email">{{ copy.email }}</label>
+          <input id="newsletter-email" type="email" name="EMAIL" autocomplete="email" required>
+          <div class="newsletter-names">
+            <div>
+              <label for="newsletter-first-name">{{ copy.firstName }}</label>
+              <input id="newsletter-first-name" type="text" name="FNAME" autocomplete="given-name">
+            </div>
+            <div>
+              <label for="newsletter-last-name">{{ copy.lastName }}</label>
+              <input id="newsletter-last-name" type="text" name="LNAME" autocomplete="family-name">
+            </div>
+          </div>
+          <div class="newsletter-honeypot" aria-hidden="true">
+            <input type="text" name="b_98bc671d9deaf71246c076772_d7547d6803" tabindex="-1" autocomplete="off" value="">
+          </div>
+          <button class="button copper" type="submit" name="subscribe" value="Subscribe">{{ copy.subscribe }}</button>
+          <p>{{ copy.signupPrivacy }} <a href="{{ "/datenschutz/" | localePath: lang | url }}#newsletter-datenschutz">{{ copy.privacy }}</a></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="{{ "/assets/home-fade.js" | url }}?v=section-fade"></script>

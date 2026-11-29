@@ -1,0 +1,22 @@
+{% assign labels = i18n[lang] | default: i18n.de %}
+<main id="inhalt">
+  <section class="detail-intro">
+    <div class="wrap">
+      <a class="back-link" href="{{ "/events/" | localePath: lang | url }}">{{ labels.events }}</a>
+      <h1>{{ labels.archive }}</h1>
+    </div>
+  </section>
+  <section class="program event-cards">
+    <div class="wrap">
+      {% if lang == "es" %}
+        <p>Las reseñas de los eventos pasados están disponibles en alemán.</p>
+      {% endif %}
+      {% assign events = collections.concerts | past: buildDate %}
+      {% if events.size > 0 %}
+        {% include "event-list.liquid" %}
+      {% else %}
+        <p>{{ labels.noPast }}</p>
+      {% endif %}
+    </div>
+  </section>
+</main>

@@ -1,0 +1,25 @@
+{% assign labels = i18n[lang] | default: i18n.de %}
+{% assign copy = labels.pages.links %}
+<main id="inhalt">
+  <section class="detail-intro" aria-labelledby="links-title">
+    <div class="wrap detail-intro-grid">
+      <div>
+        <h1 id="links-title">{{ copy.title }}</h1>
+        <p class="detail-lead">{{ copy.intro }}</p>
+      </div>
+      <img class="detail-intro-photo" src="{{ "/media/archive-2025-11-08-chicuelo-y-cia.webp" | url }}" alt="{{ copy.photoAlt }}" width="1024" height="576" decoding="async">
+    </div>
+  </section>
+  <div class="wrap program flamenco-links">
+    {% for group in flamencoLinks %}
+      <section class="club-info" aria-labelledby="links-{{ forloop.index }}">
+        <h2 id="links-{{ forloop.index }}">{{ group | eventText: "title", lang | escape }}</h2>
+        <ul>
+          {% for link in group.links %}
+            <li><a href="{{ link.url | escape }}">{{ link | eventText: "label", lang | escape }}</a></li>
+          {% endfor %}
+        </ul>
+      </section>
+    {% endfor %}
+  </div>
+</main>

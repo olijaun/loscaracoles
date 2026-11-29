@@ -1,0 +1,28 @@
+---
+layout: event.liquid
+pagination:
+  data: collections.spanishEvents
+  size: 1
+  alias: event
+  addAllPagesToCollections: true
+section: concerts
+permalink: "{{ event.url | localePath: 'es' }}index.html"
+eleventyComputed:
+  title: "{{ event.data | eventText: 'title', 'es' }}"
+  description: "{{ event.data | eventText: 'summary', 'es' }}"
+  eventDate: "{{ event.eventDate }}"
+  endDate: "{{ event.lastDate }}"
+  eventTime: "{{ event.data.eventTime }}"
+  doorsTime: "{{ event.data.doorsTime }}"
+  endTime: "{{ event.data.endTime }}"
+  venue: "{{ event.data | eventText: 'venue', 'es' }}"
+  address: "{{ event.data.address }}"
+  latitude: "{{ event.data.latitude }}"
+  longitude: "{{ event.data.longitude }}"
+  organizer: "{{ event.data.organizer }}"
+  admission: "{{ event.data | eventText: 'admission', 'es' }}"
+  ticketUrl: "{{ event.data.ticketUrl }}"
+  image: "{{ event.data.image }}"
+  imageAlt: "{{ event.data | eventText: 'imageAlt', 'es' }}"
+---
+{{ event.data.bodyEs | renderContent: "md" }}

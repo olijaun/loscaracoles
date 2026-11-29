@@ -1,0 +1,46 @@
+{% assign labels = i18n[lang] | default: i18n.de %}
+{% assign copy = labels.pages.datenschutz %}
+<main id="inhalt">
+  <section class="detail-intro" aria-labelledby="datenschutz-title">
+    <div class="wrap">
+      <h1 id="datenschutz-title">{{ copy.title }}</h1>
+    </div>
+  </section>
+  <div class="wrap detail-grid">
+    <div class="detail-story">
+      <section aria-labelledby="hosting">
+        <h2 id="hosting">{{ copy.hosting }}</h2>
+        <p>{{ copy.hostingText }}</p>
+        <p><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">{{ copy.githubPolicy }}</a></p>
+      </section>
+      <section aria-labelledby="newsletter-datenschutz">
+        <h2 id="newsletter-datenschutz">{{ copy.newsletter }}</h2>
+        <p>{{ copy.newsletterText }}</p>
+        <p><a href="https://www.intuit.com/privacy/statement/">{{ copy.mailchimpPolicy }}</a></p>
+      </section>
+      <section aria-labelledby="kontakt-mitgliedschaft">
+        <h2 id="kontakt-mitgliedschaft">{{ copy.contact }}</h2>
+        <p>{{ copy.contactText }}</p>
+      </section>
+      <section aria-labelledby="karten">
+        <h2 id="karten">{{ copy.maps }}</h2>
+        <p>{{ copy.mapsText }}</p>
+        <p>{{ copy.externalText }}</p>
+        <p><a href="https://osmfoundation.org/wiki/Privacy_Policy">{{ copy.osmPolicy }}</a></p>
+      </section>
+      <section aria-labelledby="rechte">
+        <h2 id="rechte">{{ copy.rights }}</h2>
+        <p>{{ copy.rightsText }}</p>
+      </section>
+    </div>
+    <aside class="club-info" aria-labelledby="verantwortlich">
+      <h2 id="verantwortlich">{{ copy.controller }}</h2>
+      <p>Peña Flamenca Los Caracoles<br>
+        c/o Oliver Jaun<br>
+        Monbijoustrasse 71<br>
+        3007 Bern<br>
+        {{ copy.country }}</p>
+      <p><a href="mailto:vorstand@loscaracoles.ch">vorstand@loscaracoles.ch</a></p>
+    </aside>
+  </div>
+</main>

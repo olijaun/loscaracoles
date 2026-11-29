@@ -6,13 +6,13 @@ function openForm(event) {
 
   const frame = document.createElement("iframe");
   frame.className = "membership-form-frame";
-  frame.title = "Mitgliedschaftsanmeldung bei Webling";
+  frame.title = link.dataset.frameTitle;
   frame.src = link.href;
   frame.referrerPolicy = "no-referrer";
   link.parentElement.append(frame);
 
   link.className = "text-link";
-  link.textContent = "Formular direkt bei Webling öffnen";
+  link.textContent = link.dataset.directLabel;
   link.removeEventListener("click", openForm);
   frame.focus();
 }

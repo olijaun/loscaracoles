@@ -18,12 +18,18 @@ to check the event rules. Use `npm run build` for a one-off build.
 | Event details and map | `src/_includes/event.liquid` and `src/_includes/event-map.liquid` |
 | Event validation, sorting, and date formatting | `lib/events.js` |
 | Site-wide layout, navigation, and styling | `src/_includes/base.liquid` and `src/assets/style.css` |
+| German and Spanish page copy | `src/_data/i18n.json` |
 | Pages CMS fields and labels | `.pages.yml` |
 | Deployment and daily refresh | `.github/workflows/pages.yml` |
 
 Use the Markdown field names in `.pages.yml` when editing events by hand.
 Keep existing event filenames to preserve their public links. When adding
 or renaming a field, check the CMS form, the shared event card, and the detail template.
+
+The Spanish site starts at `/es/` and uses the same layouts and event data.
+For an upcoming event, add the optional Spanish fields in Pages CMS. The
+Spanish description publishes the translated detail page. If an event has
+no Spanish description, the Spanish listing links to its German detail page.
 
 ## GitHub Pages setup
 

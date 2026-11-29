@@ -1,37 +1,44 @@
+{% assign labels = i18n[lang] | default: i18n.de %}
 {% assign eventHeading = "h2" %}
 {% if preview %}{% assign eventHeading = "h3" %}{% endif %}
 <ul class="event-list" role="list">
   {% for concert in events %}
+    {% assign cardLang = lang %}
+    {% if lang == "es" %}
+      {% assign spanishBody = concert.data.bodyEs | strip %}
+      {% if spanishBody == empty %}{% assign cardLang = "de" %}{% endif %}
+    {% endif %}
+    {% assign localizedSummary = concert.data | eventText: "summary", cardLang %}
     <li{% if upcoming %} data-concert-date="{{ concert.lastDate }}"{% endif %}>
       <div class="event-cover">
         {% if concert.data.image and concert.data.image != empty %}
-          <img src="{{ concert.data.image | url | escape }}" alt="{{ concert.data.imageAlt | default: "" | escape }}" loading="lazy" decoding="async">
+          <img src="{{ concert.data.image | url | escape }}" alt="{{ concert.data | eventText: "imageAlt", lang | default: "" | escape }}" loading="lazy" decoding="async">
         {% endif %}
         <time datetime="{{ concert.eventDate }}">
           <svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align: -.125em">
             <rect x="3" y="5" width="18" height="16" rx="2"/>
             <path d="M7 3v4m10-4v4M3 10h18"/>
           </svg>
-          {{ concert.eventDate | concertDate }}
+          {{ concert.eventDate | concertDate: lang }}
         </time>
       </div>
       {% if concert.data.organizer and concert.data.organizer != empty %}
         <div class="event-organizer-line">
           <span class="event-organizer">
-            {{ concert.data.organizer | escape }}
+            {% if concert.data.organizer == "Fremdveranstaltung" %}{{ labels.externalEvent }}{% else %}{{ concert.data.organizer | escape }}{% endif %}
             {% if concert.data.organizer == "Los Caracoles" %}
               <img class="event-organizer-logo" src="{{ "/assets/logo69.webp" | url }}" alt="" width="28" height="28">
             {% endif %}
           </span>
         </div>
       {% endif %}
-      <div class="event-copy">
+      <div class="event-copy"{% if lang == "es" and cardLang == "de" %} lang="de-CH"{% endif %}>
         <{{ eventHeading }} class="event-title">
-          <a href="{{ concert.url | url }}">{{ concert.data.title | escape }}</a>
+          <a href="{{ concert.url | localePath: cardLang | url }}"{% if lang == "es" and cardLang == "de" %} hreflang="de-CH"{% endif %}>{{ concert.data | eventText: "title", cardLang | escape }}</a>
         </{{ eventHeading }}>
-        <span class="event-meta">{{ concert.data.venue | escape }}{% if concert.data.eventTime and concert.data.eventTime != empty %} · {{ concert.data.eventTime | escape }}&nbsp;Uhr{% endif %}</span>
-        {% if concert.data.summary and concert.data.summary != empty %}
-          <p class="event-summary">{{ concert.data.summary | escape }}</p>
+        <span class="event-meta">{{ concert.data | eventText: "venue", lang | escape }}{% if concert.data.eventTime and concert.data.eventTime != empty %} · {{ concert.data.eventTime | escape }}{% if labels.timeSuffix != empty %}&nbsp;{{ labels.timeSuffix }}{% endif %}{% endif %}</span>
+        {% if localizedSummary and localizedSummary != empty %}
+          <p class="event-summary">{{ localizedSummary | escape }}</p>
         {% endif %}
       </div>
     </li>

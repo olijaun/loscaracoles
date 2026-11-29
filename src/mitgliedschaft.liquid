@@ -5,38 +5,4 @@ section: membership
 description: Mitglied werden bei der Peña Flamenca Los Caracoles in Bern.
 permalink: /mitgliedschaft/index.html
 ---
-<main id="inhalt">
-  <section class="detail-intro" aria-labelledby="detail-title">
-    <div class="wrap detail-intro-grid">
-      <div>
-        <a class="back-link" href="{{ "/verein/" | url }}">Der Verein</a>
-        <h1 id="detail-title">Mitgliedschaft</h1>
-        <p class="detail-lead">Unterstütze Flamenco in Bern und werde Mitglied bei der Peña Flamenca Los Caracoles.</p>
-      </div>
-      <img class="detail-intro-photo" src="{{ "/assets/mitmachen-vivencias.webp" | url }}" alt="Eine Frau tanzt Flamenco im Durchgang, während die Gruppe um sie herum zuschaut und klatscht." width="800" height="615" decoding="async">
-    </div>
-  </section>
-  <div class="wrap detail-grid membership">
-    <section aria-labelledby="beitritt">
-      <h2 id="beitritt">Mitglied werden</h2>
-      <p>Melde dich über das Anmeldeformular an. Der Verein schickt dir anschliessend eine Rechnung.</p>
-      <div class="membership-form">
-        <a class="button copper" data-membership-form href="https://loscaracoles.webling.ch/forms/memberform/f8d8d52bd68a72746ff5">Zum Anmeldeformular</a>
-        <p>Das Formular wird von Webling bereitgestellt, der Software, mit der wir unsere Vereinsmitglieder verwalten. <a href="{{ "/datenschutz/" | url }}#kontakt-mitgliedschaft">Datenschutz</a></p>
-      </div>
-      <script type="module" src="{{ "/assets/membership-form.js" | url }}"></script>
-      <h3>Einzelmitgliedschaft</h3>
-      <p>Der Jahresbeitrag beträgt CHF 60. Als Einzelmitglied erhältst du Rabatt auf Konzerte, kannst an der jährlichen Mitgliederversammlung teilnehmen und dich im Verein engagieren.</p>
-      <h3>Gönnerschaft</h3>
-      <p>Mit einem Beitrag ab CHF 150 ermöglichst du besondere Konzerte und Anlässe. Gönnerinnen und Gönner können an der Mitgliederversammlung teilnehmen. Wenn es der Veranstaltungsort erlaubt, bleiben Plätze in den vorderen Reihen bis zehn Minuten vor Konzertbeginn reserviert.</p>
-    </section>
-    <aside class="club-info" aria-labelledby="mitgliedschaft-verein">
-      <h2 id="mitgliedschaft-verein">Den Verein unterstützen</h2>
-      <p>Möchtest du bei der Organisation von Konzerten oder bei anderen Vereinsaufgaben mithelfen?</p>
-      <p>Wenn du den Verein als Sponsor unterstützen und dich oder deine Firma in unseren Publikationen präsentieren möchtest, freuen wir uns über deine Nachricht.</p>
-      <p><a class="text-link email-link" href="mailto:vorstand@loscaracoles.ch"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg> <span>Vorstand kontaktieren</span></a></p>
-      <p>Spenden sind jederzeit per Überweisung möglich.</p>
-      <p><strong>IBAN</strong><br>CH90 0900 0000 3001 5067 0</p>
-    </aside>
-  </div>
-</main>
+{% include "pages/mitgliedschaft.liquid" %}

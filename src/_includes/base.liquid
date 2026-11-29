@@ -1,10 +1,33 @@
+{% assign labels = i18n[lang] | default: i18n.de %}
+{% if lang == "es" %}
+  {% assign alternateLang = "de" %}
+  {% assign alternateLabel = "Deutsch" %}
+{% else %}
+  {% assign alternateLang = "es" %}
+  {% assign alternateLabel = "Español" %}
+{% endif %}
+{% assign hasTranslation = true %}
+{% if eventDate and lang != "es" %}
+  {% assign spanishBody = bodyEs | strip %}
+  {% if spanishBody == empty %}{% assign hasTranslation = false %}{% endif %}
+{% endif %}
+{% if hasTranslation %}
+  {% assign alternatePath = page.url | localePath: alternateLang | url %}
+{% else %}
+  {% assign dates = eventDate | eventDates: endDate %}
+  {% if dates.last < buildDate %}
+    {% assign alternatePath = "/es/archiv/" | url %}
+  {% else %}
+    {% assign alternatePath = "/es/events/" | url %}
+  {% endif %}
+{% endif %}
 <!doctype html>
-<html lang="de-CH">
+<html lang="{{ labels.htmlLang }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  {% capture eventDescription %}{% if eventDate %}{{ title }} am {{ eventDate | concertDate }}{% if venue %} · {{ venue }}{% endif %}. Informationen zur Veranstaltung im Kalender von Los Caracoles.{% endif %}{% endcapture %}
-  {% assign pageDescription = description | default: eventDescription | default: "Flamenco-Veranstaltungen und Vereinsleben in Bern." %}
+  {% capture eventDescription %}{% if eventDate %}{{ title }} {{ labels.datePreposition }} {{ eventDate | concertDate: lang }}{% if venue %} · {{ venue }}{% endif %}. {{ labels.eventDescription }}{% endif %}{% endcapture %}
+  {% assign pageDescription = description | default: eventDescription | default: labels.siteDescription %}
   {% capture pageTitle %}{{ title }} · Los Caracoles{% endcapture %}
   <meta name="description" content="{{ pageDescription | escape }}">
   <meta name="theme-color" content="#301713">
@@ -19,9 +42,13 @@
       {% assign shareImage = shareImage | url | prepend: seo.origin %}
     {% endunless %}
     <link rel="canonical" href="{{ publicUrl | escape }}">
+    {% if hasTranslation %}
+      <link rel="alternate" hreflang="{{ labels.htmlLang }}" href="{{ publicUrl | escape }}">
+      <link rel="alternate" hreflang="{{ i18n[alternateLang].htmlLang }}" href="{{ alternatePath | prepend: seo.origin | escape }}">
+    {% endif %}
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Peña Flamenca Los Caracoles">
-    <meta property="og:locale" content="de_CH">
+    <meta property="og:locale" content="{{ labels.ogLocale }}">
     <meta property="og:title" content="{{ pageTitle | escape }}">
     <meta property="og:description" content="{{ pageDescription | escape }}">
     <meta property="og:url" content="{{ publicUrl | escape }}">
@@ -31,41 +58,41 @@
     {% endif %}
     <meta name="twitter:card" content="summary_large_image">
   {% endif %}
-  <link rel="stylesheet" href="{{ "/assets/style.css" | url }}?v=detail-photos">
-  {% if page.url == "/" %}
+  <link rel="stylesheet" href="{{ "/assets/style.css" | url }}?v=header-language">
+  {% if page.url == "/" or page.url == "/es/" %}
     <link rel="preload" as="image" href="{{ "/assets/guitarra-mobile.webp" | url }}" media="(max-width: 760px)" fetchpriority="high">
     <link rel="preload" as="image" href="{{ "/assets/guitarra.webp" | url }}" media="(width > 760px)" fetchpriority="high">
   {% endif %}
   <script type="module" src="{{ "/assets/mobile-menu.js" | url }}"></script>
 </head>
 <body>
-  <a class="skip" href="#inhalt">Zum Inhalt</a>
+  <a class="skip" href="#inhalt">{{ labels.skip }}</a>
   <header class="header">
     <div class="wrap top">
-      <a class="brand" href="{{ "/" | url }}" aria-label="Los Caracoles, Startseite">
+      <a class="brand" href="{{ "/" | localePath: lang | url }}" aria-label="{{ labels.home }}">
         <img src="{{ "/assets/logo69.webp" | url }}" alt="" width="56" height="56">
-        <span class="brand-text"><span>LOS CARACOLES</span><small>PEÑA FLAMENCA · BERN</small></span>
+        <span class="brand-text"><span>LOS CARACOLES</span><small>PEÑA FLAMENCA · {{ labels.city | upcase }}</small></span>
       </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="header-menu" hidden>
+      <button class="menu-toggle" type="button" aria-label="{{ labels.menu }}" aria-expanded="false" aria-controls="header-menu" hidden>
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
           <path d="M4 6h16M4 12h16M4 18h16"/>
         </svg>
-        Menü
+        <span>{{ labels.menu }}</span>
       </button>
       <div class="header-menu" id="header-menu">
-        <nav aria-label="Hauptnavigation">
-          <a href="{{ "/events/" | url }}"{% if section == "concerts" %} aria-current="page"{% endif %}>Veranstaltungen</a>
-          <a href="{{ "/verein/" | url }}"{% if section == "club" %} aria-current="page"{% endif %}>Verein</a>
-          <a href="{{ "/mitgliedschaft/" | url }}"{% if section == "membership" %} aria-current="page"{% endif %}>Mitgliedschaft</a>
-          <a href="{{ "/links/" | url }}"{% if section == "links" %} aria-current="page"{% endif %}>Links</a>
+        <nav aria-label="{{ labels.navigation }}">
+          <a href="{{ "/events/" | localePath: lang | url }}"{% if section == "concerts" %} aria-current="page"{% endif %}>{{ labels.events }}</a>
+          <a href="{{ "/verein/" | localePath: lang | url }}"{% if section == "club" %} aria-current="page"{% endif %}>{{ labels.club }}</a>
+          <a href="{{ "/mitgliedschaft/" | localePath: lang | url }}"{% if section == "membership" %} aria-current="page"{% endif %}>{{ labels.membership }}</a>
+          <a href="{{ "/links/" | localePath: lang | url }}"{% if section == "links" %} aria-current="page"{% endif %}>{{ labels.links }}</a>
         </nav>
-        <nav class="header-social" aria-label="Soziale Medien">
-          <a href="https://www.facebook.com/people/Pe%C3%B1a-Flamenca-Los-Caracoles/100057343754399/" aria-label="Los Caracoles auf Facebook">
+        <nav class="header-social" aria-label="{{ labels.social }}">
+          <a href="https://www.facebook.com/people/Pe%C3%B1a-Flamenca-Los-Caracoles/100057343754399/" aria-label="{{ labels.facebook }}">
             <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
               <path fill="currentColor" d="M14 21v-8h2.7l.4-3H14V8c0-.9.3-1.5 1.6-1.5h1.7V3.8c-.3-.1-1.3-.2-2.5-.2-2.5 0-4.2 1.5-4.2 4.3V10H8v3h2.6v8z"/>
             </svg>
           </a>
-          <a href="https://www.instagram.com/loscaracolesbern" aria-label="Los Caracoles auf Instagram">
+          <a href="https://www.instagram.com/loscaracolesbern" aria-label="{{ labels.instagram }}">
             <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
               <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/>
               <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/>
@@ -74,16 +101,20 @@
           </a>
         </nav>
       </div>
+      <a class="language-switch" href="{{ alternatePath }}" lang="{{ i18n[alternateLang].htmlLang }}" hreflang="{{ i18n[alternateLang].htmlLang }}" aria-label="{{ alternateLabel }}">
+        <span class="language-name">{{ alternateLabel }}</span>
+        <span class="language-code" aria-hidden="true">{{ alternateLang | upcase }}</span>
+      </a>
     </div>
   </header>
 {{ content }}
   <footer>
     <div class="wrap foot">
-      <span>Peña Flamenca Los Caracoles · Bern</span>
+      <span>Peña Flamenca Los Caracoles · {{ labels.city }}</span>
       <div>
-        <a class="email-link" href="mailto:vorstand@loscaracoles.ch"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg> <span>Kontakt</span></a>
-        <a href="{{ "/impressum/" | url }}">Impressum</a>
-        <a href="{{ "/datenschutz/" | url }}">Datenschutz</a>
+        <a class="email-link" href="mailto:vorstand@loscaracoles.ch"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg> <span>{{ labels.contact }}</span></a>
+        <a href="{{ "/impressum/" | localePath: lang | url }}">{{ labels.legal }}</a>
+        <a href="{{ "/datenschutz/" | localePath: lang | url }}">{{ labels.privacy }}</a>
       </div>
     </div>
   </footer>

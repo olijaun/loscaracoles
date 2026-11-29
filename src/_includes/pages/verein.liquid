@@ -1,0 +1,61 @@
+{% assign labels = i18n[lang] | default: i18n.de %}
+{% assign copy = labels.pages.verein %}
+  <main id="inhalt" class="detail">
+    <section class="detail-intro" aria-labelledby="detail-title">
+      <div class="wrap">
+        <div class="detail-intro-grid">
+          <div>
+            <a class="back-link" href="{{ "/" | localePath: lang | url }}#verein">{{ copy.back }}</a>
+            <h1 id="detail-title">{{ copy.title }}</h1>
+            <p class="detail-lead">{{ copy.intro }}</p>
+          </div>
+          <img class="detail-intro-photo" src="{{ "/media/archive-2019-12-21-navidad-flamenca.webp" | url }}" alt="{{ copy.photoAlt }}" width="1100" height="660" decoding="async">
+        </div>
+        <dl class="milestones">
+          <div><dt>1990</dt><dd>{{ copy.milestone1990 }}</dd></div>
+          <div><dt>2002</dt><dd>{{ copy.milestone2002 }}</dd></div>
+          <div><dt>2015</dt><dd>{{ copy.milestone2015 }}</dd></div>
+        </dl>
+      </div>
+    </section>
+    <div class="wrap detail-grid">
+      <div class="detail-story">
+        <section aria-labelledby="geschichte">
+          <h2 id="geschichte">{{ copy.history }}</h2>
+          <p>{{ copy.historyOrigin }}</p>
+          <p>{{ copy.historyMerger }}</p>
+        </section>
+        <section aria-labelledby="konzerte">
+          <h2 id="konzerte">{{ copy.highlights }}</h2>
+          <p>{{ copy.highlightsIntro }}</p>
+          <ul class="artist-list">
+            <li>Pepe Habichuela</li><li>Mujer_klórica</li><li>Vicente Amigo</li>
+            <li>Miguel Ángel Cortés</li><li>Pedro Sierra</li><li>Antonio Rey</li>
+            <li>Maria José Pérez</li><li>Jose Parra</li><li>Manuel Liñán</li>
+            <li>Felipe Mato</li><li>Christina Benitez</li>
+          </ul>
+        </section>
+      </div>
+      <aside class="club-info" aria-labelledby="vorstand">
+        <h2 id="vorstand">{{ copy.board }}</h2>
+        <dl class="board">
+          <div class="board-president"><dt>Daniel Zihler</dt><dd>{{ copy.president }}</dd></div>
+          <div><dt>Thom Bickel</dt><dd>{{ copy.boardMember }}</dd></div>
+          <div><dt>Oliver Jaun</dt><dd>{{ copy.treasurer }}</dd></div>
+          <div><dt>Alfredo Palacios</dt><dd>{{ copy.vicePresident }}</dd></div>
+          <div><dt>Martha Palacios</dt><dd>{{ copy.boardMember }}</dd></div>
+          <div><dt>Andreas Stettler</dt><dd>{{ copy.boardMember }}</dd></div>
+        </dl>
+        <a class="text-link" href="https://www.loscaracoles.ch/wp-content/uploads/2019/03/statutenvereinloscaracoles_2018-1.pdf">{{ copy.statutes }}</a>
+      </aside>
+    </div>
+    <section id="mitmachen" class="join" aria-labelledby="mitglieder">
+      <div class="wrap club-grid">
+        <h2 id="mitglieder">{{ copy.join }}</h2>
+        <div>
+          <p>{{ copy.joinIntro }}</p>
+          <a class="button dark" href="{{ "/mitgliedschaft/" | localePath: lang | url }}">{{ copy.joinAction }}</a>
+        </div>
+      </div>
+    </section>
+  </main>

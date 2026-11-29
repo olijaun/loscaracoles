@@ -1,6 +1,16 @@
 ---
 title: "Antonio Rey"
 summary: "Der zweifache Latin-Grammy-Gewinner Antonio Rey verbindet virtuose Flamenco-Gitarre mit traditionellen Klängen und Einflüssen aus dem Jazz."
+summaryEs: "Antonio Rey, ganador de dos premios Latin Grammy, combina el virtuosismo de la guitarra flamenca con sonidos tradicionales e influencias del jazz."
+venueEs: "Aula del PROGR"
+bodyEs: |
+  Antonio Rey es uno de los guitarristas flamencos más destacados de su generación. Nacido en Madrid en 1981, el músico y compositor ha conquistado al público internacional con su técnica, su creatividad y su pasión por el flamenco. En 2020 y 2024 recibió el Latin Grammy al mejor álbum de música flamenca.
+
+  Debutó en los escenarios siendo muy joven. A lo largo de su carrera ha compartido escenario con artistas como Paco de Lucía, Vicente Amigo y Farruquito, y ha actuado en festivales y salas de todo el mundo.
+
+  Su música está arraigada en la tradición flamenca y explora nuevos caminos. Los ritmos intensos se mezclan con melodías llenas de sentimiento, armonías modernas e influencias del jazz.
+
+  Ven a disfrutar de una noche con uno de los grandes maestros de la guitarra flamenca actual.
 organizer: Los Caracoles
 eventDate: "2026-12-13"
 eventTime: "19:00"

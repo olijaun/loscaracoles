@@ -1,0 +1,37 @@
+{% assign labels = i18n[lang] | default: i18n.de %}
+{% assign copy = labels.pages.mitgliedschaft %}
+<main id="inhalt">
+  <section class="detail-intro" aria-labelledby="detail-title">
+    <div class="wrap detail-intro-grid">
+      <div>
+        <a class="back-link" href="{{ "/verein/" | localePath: lang | url }}">{{ copy.back }}</a>
+        <h1 id="detail-title">{{ copy.title }}</h1>
+        <p class="detail-lead">{{ copy.intro }}</p>
+      </div>
+      <img class="detail-intro-photo" src="{{ "/assets/mitmachen-vivencias.webp" | url }}" alt="{{ copy.photoAlt }}" width="800" height="615" decoding="async">
+    </div>
+  </section>
+  <div class="wrap detail-grid membership">
+    <section aria-labelledby="beitritt">
+      <h2 id="beitritt">{{ copy.join }}</h2>
+      <p>{{ copy.joinIntro }}</p>
+      <div class="membership-form">
+        <a class="button copper" data-membership-form data-frame-title="{{ copy.frameTitle }}" data-direct-label="{{ copy.directLabel }}" href="https://loscaracoles.webling.ch/forms/memberform/f8d8d52bd68a72746ff5">{{ copy.form }}</a>
+        <p>{{ copy.formIntro }} <a href="{{ "/datenschutz/" | localePath: lang | url }}#kontakt-mitgliedschaft">{{ copy.privacy }}</a></p>
+      </div>
+      <script type="module" src="{{ "/assets/membership-form.js" | url }}"></script>
+      <h3>{{ copy.individual }}</h3>
+      <p>{{ copy.individualIntro }}</p>
+      <h3>{{ copy.sponsor }}</h3>
+      <p>{{ copy.sponsorIntro }}</p>
+    </section>
+    <aside class="club-info" aria-labelledby="mitgliedschaft-verein">
+      <h2 id="mitgliedschaft-verein">{{ copy.support }}</h2>
+      <p>{{ copy.volunteer }}</p>
+      <p>{{ copy.sponsorContact }}</p>
+      <p><a class="text-link email-link" href="mailto:vorstand@loscaracoles.ch"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg> <span>{{ copy.boardContact }}</span></a></p>
+      <p>{{ copy.donate }}</p>
+      <p><strong>IBAN</strong><br>CH90 0900 0000 3001 5067 0</p>
+    </aside>
+  </div>
+</main>
