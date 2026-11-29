@@ -136,7 +136,7 @@ h3 { font-size: clamp(1.5rem, 1.25rem + 1vw, 2.2rem); line-height: 1.2; letter-s
 .section-photo-copy { max-inline-size: 52ch; }
 .section-photo-copy h2 { margin-bottom: .65em; }
 .section-photo { margin: 0; min-inline-size: 0; }
-.section-photo img {
+.section-photo img, .detail-intro-photo {
   display: block;
   width: 100%;
   height: auto;
@@ -146,8 +146,6 @@ h3 { font-size: clamp(1.5rem, 1.25rem + 1vw, 2.2rem); line-height: 1.2; letter-s
   border: 1px solid var(--copper);
   border-radius: .25rem;
 }
-.section-photo figcaption { margin-top: .45rem; font-size: .875rem; }
-.section-photo a { color: inherit; }
 @media (width > 760px) {
   .club .section-with-photo { grid-template-columns: 5fr 6fr; }
   .join .section-with-photo { grid-template-columns: 6fr 5fr; }
@@ -193,7 +191,9 @@ nav a[aria-current="page"] { color: var(--copper-light); text-decoration: underl
 
 .archive-link { display: inline-block; margin-top: 1.5rem; }
 .concert-body, .detail-story { max-inline-size: 65ch; }
-.event-intro-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); align-items: center; gap: clamp(1.5rem, 5vw, 4rem); }
+.detail-intro-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); align-items: center; gap: clamp(1.5rem, 5vw, 4rem); }
+.detail-intro-grid + .milestones { margin-top: 2.5rem; }
+.detail-intro-grid:has(> .detail-intro-photo) .detail-lead { margin-bottom: 0; }
 .event-facts {
   display: grid;
   grid-template-columns: max-content minmax(0, 1fr);
@@ -208,7 +208,7 @@ nav a[aria-current="page"] { color: var(--copper-light); text-decoration: underl
 .event-ticket { margin: 1.25rem 0 0; color: var(--copper-light); }
 .concert-image { display: block; width: 100%; max-width: 35rem; max-height: 29rem; object-fit: contain; object-position: center; justify-self: end; }
 @media (max-width: 48rem) {
-  .event-intro-grid { grid-template-columns: 1fr; }
+  .detail-intro-grid { grid-template-columns: 1fr; }
   .concert-image { max-width: 32rem; max-height: 26rem; justify-self: start; }
 }
 
