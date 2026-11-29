@@ -16,28 +16,34 @@ permalink: /index.html
     {% assign events = collections.concerts | upcoming: buildDate | slice: 0, 2 %}
     {% include "upcoming-section.liquid", preview: true %}
     <section id="verein" class="club" aria-labelledby="club-title">
-      <div class="wrap club-grid">
-        <div>
+      <div class="wrap club-grid section-with-photo">
+        <div class="section-photo-copy">
           <p class="label">Unser Verein</p>
           <h2 id="club-title">Eine Peña<br>für Bern.</h2>
-        </div>
-        <div class="club-copy">
           <p>Los Caracoles ist ein Treffpunkt für Menschen, die Flamenco und die spanische Kultur lieben. Wir laden Künstlerinnen und Künstler aus der Schweiz, Spanien und weiteren Ländern nach Bern ein.</p>
           <p>Seit dem Zusammenschluss mit flamencovivo 2015 gehört auch das gemeinsame Praktizieren von Flamenco zu unserem Vereinszweck.</p>
           <a class="text-link" href="{{ "/verein/" | url }}">Mehr über den Verein</a>
         </div>
+        <figure class="section-photo">
+          <img src="{{ "/assets/section-flamenco-dance.webp" | url }}" alt="Flamencotänzerin mit Live-Begleitung auf der Bühne" width="800" height="506" loading="lazy" decoding="async">
+          <figcaption>Foto <a href="https://commons.wikimedia.org/wiki/File:Flamenco_dancer.jpg">Karnivoros</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · verkleinert und für die Anzeige zugeschnitten</figcaption>
+        </figure>
       </div>
     </section>
     <section id="mitmachen" class="join" aria-labelledby="join-title">
-      <div class="wrap club-grid">
-        <div><h2 id="join-title">Mach mit.</h2></div>
-        <div>
+      <div class="wrap club-grid section-with-photo">
+        <div class="section-photo-copy">
+          <h2 id="join-title">Mach mit.</h2>
           <p>Werde Mitglied und unterstütze Flamenco in Bern.</p>
           <div class="actions">
             <a class="button dark" href="{{ "/mitgliedschaft/" | url }}">Mitglied werden</a>
           </div>
           <p class="volunteer-note">Möchtest du bei der Organisation von Konzerten oder bei anderen Vereinsaufgaben mithelfen? <a class="text-link" href="mailto:vorstand@loscaracoles.ch?subject=Im%20Verein%20mithelfen">Schreib dem Vorstand.</a></p>
         </div>
+        <figure class="section-photo">
+          <img src="{{ "/assets/section-flamenco-guitar.webp" | url }}" alt="Flamencogitarrist im roten Bühnenlicht" width="800" height="641" loading="lazy" decoding="async">
+          <figcaption>Foto <a href="https://commons.wikimedia.org/wiki/File:Flamenco_guitar_player.jpg">Rich Anderson</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a> · verkleinert und für die Anzeige zugeschnitten</figcaption>
+        </figure>
       </div>
     </section>
     <section id="newsletter" class="program" aria-labelledby="newsletter-title">
@@ -68,3 +74,4 @@ permalink: /index.html
       </div>
     </section>
   </main>
+  <script type="module" src="{{ "/assets/home-fade.js" | url }}?v=section-fade"></script>

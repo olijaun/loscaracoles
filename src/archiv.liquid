@@ -12,7 +12,7 @@ permalink: /archiv/index.html
       <h1>Veranstaltungsarchiv</h1>
     </div>
   </section>
-  <section class="program">
+  <section class="program event-cards">
     <div class="wrap">
       {% assign events = collections.concerts | past: buildDate %}
       {% if events.size > 0 %}

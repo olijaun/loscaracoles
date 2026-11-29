@@ -3,24 +3,19 @@
 <ul class="lineup event-list" role="list">
   {% for concert in events %}
     <li{% if upcoming %} data-concert-date="{{ concert.lastDate }}"{% endif %}>
-      {% if upcoming %}
-        <div class="event-cover">
-          {% if concert.data.image and concert.data.image != empty %}
-            <img src="{{ concert.data.image | url | escape }}" alt="{{ concert.data.imageAlt | default: "" | escape }}" loading="lazy" decoding="async">
-          {% endif %}
-          <time datetime="{{ concert.eventDate }}">
-            <svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align: -.125em">
-              <rect x="3" y="5" width="18" height="16" rx="2"/>
-              <path d="M7 3v4m10-4v4M3 10h18"/>
-              </svg>
-            {{ concert.eventDate | concertDate }}
-          </time>
-        </div>
-      {% endif %}
-      <div class="event-date-line"{% if upcoming %}{% unless concert.data.organizer and concert.data.organizer != empty %} hidden{% endunless %}{% endif %}>
-        {% unless upcoming %}
-          <time datetime="{{ concert.eventDate }}">{{ concert.eventDate | concertDate }}</time>
-        {% endunless %}
+      <div class="event-cover">
+        {% if concert.data.image and concert.data.image != empty %}
+          <img src="{{ concert.data.image | url | escape }}" alt="{{ concert.data.imageAlt | default: "" | escape }}" loading="lazy" decoding="async">
+        {% endif %}
+        <time datetime="{{ concert.eventDate }}">
+          <svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align: -.125em">
+            <rect x="3" y="5" width="18" height="16" rx="2"/>
+            <path d="M7 3v4m10-4v4M3 10h18"/>
+          </svg>
+          {{ concert.eventDate | concertDate }}
+        </time>
+      </div>
+      <div class="event-date-line"{% unless concert.data.organizer and concert.data.organizer != empty %} hidden{% endunless %}>
         {% if concert.data.organizer and concert.data.organizer != empty %}
           <span class="event-organizer">
             {{ concert.data.organizer | escape }}
@@ -31,11 +26,6 @@
         {% endif %}
       </div>
       <div class="event-copy">
-        {% unless upcoming %}
-          {% if concert.data.image and concert.data.image != empty %}
-            <img class="event-list-image" src="{{ concert.data.image | url | escape }}" alt="{{ concert.data.imageAlt | default: "" | escape }}" loading="lazy" decoding="async">
-          {% endif %}
-        {% endunless %}
         <{{ eventHeading }} class="event-title">
           <a href="{{ concert.url | url }}">{{ concert.data.title | escape }}</a>
         </{{ eventHeading }}>
