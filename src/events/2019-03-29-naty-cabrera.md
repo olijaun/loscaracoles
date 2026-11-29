@@ -9,6 +9,8 @@ venue: "Workshophus (Musigbörse)"
 address: "Rosenweg 37, 3007 Bern"
 latitude: "46.9358179"
 longitude: "7.4352708"
+image: /media/archive-2019-03-29-naty-cabrera.webp
+imageAlt: "Naty Cabrera beim Flamencotanz auf der Bühne"
 ---
 
 ## Mitwirkende

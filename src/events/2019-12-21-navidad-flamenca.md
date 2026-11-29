@@ -9,6 +9,8 @@ venue: "Workshophus (Musigbörse)"
 address: "Rosenweg 37, 3007 Bern"
 latitude: "46.9358179"
 longitude: "7.4352708"
+image: /media/archive-2019-12-21-navidad-flamenca.webp
+imageAlt: "Das Ensemble der Navidad Flamenca 2019"
 ---
 
 ## Mitwirkende

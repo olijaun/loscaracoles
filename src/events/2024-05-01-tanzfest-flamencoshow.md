@@ -1,0 +1,11 @@
+---
+title: "Tanzfest Flamenco Encuentro – Flamencoshow"
+summary: "Flamencoshow im Anschluss an den Flashmob in der Grossen Halle der Reitschule."
+organizer: "Fremdveranstaltung"
+eventDate: "2024-05-01"
+eventTime: "21:30"
+endTime: "22:30"
+venue: "Grosse Halle Reitschule"
+---
+
+[Archivierte Veranstaltungsseite](https://web.archive.org/web/20240422102510/https://www.loscaracoles.ch/veranstaltungen/tanzfest-encuentro-flamenco-flamencoshow/)
