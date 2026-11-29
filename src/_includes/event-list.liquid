@@ -29,7 +29,7 @@
         <{{ eventHeading }} class="event-title">
           <a href="{{ concert.url | url }}">{{ concert.data.title | escape }}</a>
         </{{ eventHeading }}>
-        <span>{{ concert.data.venue | escape }}{% if concert.data.eventTime and concert.data.eventTime != empty %} · {{ concert.data.eventTime | escape }} Uhr{% endif %}</span>
+        <span class="event-meta">{{ concert.data.venue | escape }}{% if concert.data.eventTime and concert.data.eventTime != empty %} · {{ concert.data.eventTime | escape }} Uhr{% endif %}</span>
         {% if concert.data.summary and concert.data.summary != empty %}
           <p class="event-summary">{{ concert.data.summary | escape }}</p>
         {% endif %}

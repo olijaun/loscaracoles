@@ -177,7 +177,7 @@ nav a[aria-current="page"] { color: var(--copper-light); text-decoration: underl
 .event-list li[hidden] { display: none; }
 .archive-link { display: inline-block; margin-top: 1.5rem; }
 .concert-body { max-width: 44rem; }
-.event-intro-grid { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); align-items: center; gap: clamp(1.5rem, 5vw, 4rem); }
+.event-intro-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); align-items: center; gap: clamp(1.5rem, 5vw, 4rem); }
 .event-facts {
   display: grid;
   grid-template-columns: max-content minmax(0, 1fr);
@@ -190,10 +190,10 @@ nav a[aria-current="page"] { color: var(--copper-light); text-decoration: underl
 .event-facts dd { margin: 0; overflow-wrap: anywhere; }
 .event-address, .event-end-time { display: block; }
 .event-ticket { margin: 1.25rem 0 0; color: var(--copper-light); }
-.concert-image { display: block; width: 100%; max-width: 32rem; max-height: 26rem; object-fit: contain; object-position: center; justify-self: end; }
+.concert-image { display: block; width: 100%; max-width: 35rem; max-height: 29rem; object-fit: contain; object-position: center; justify-self: end; }
 @media (max-width: 48rem) {
   .event-intro-grid { grid-template-columns: 1fr; }
-  .concert-image { justify-self: start; }
+  .concert-image { max-width: 32rem; max-height: 26rem; justify-self: start; }
 }
 @media (max-width: 520px) {
   .event-list li { grid-template-columns: 1fr; gap: .2rem; }
@@ -328,10 +328,13 @@ nav a[aria-current="page"] { color: var(--copper-light); text-decoration: underl
   margin-bottom: .85rem;
 }
 .home-events .event-list-image { width: 100%; }
+.event-meta { display: block; color: var(--wine); font-weight: 700; }
 .event-summary { margin: .55rem 0 0; }
 
 @media (max-width: 40rem) {
   .home-events .event-list { grid-template-columns: 1fr; }
+  .home-events .event-date-line { flex-direction: column; align-items: flex-start; }
+  .home-events .event-organizer { margin-inline-start: 0; }
 }
 
 @media (max-width: 24rem) {
@@ -352,3 +355,8 @@ nav a[aria-current="page"] { color: var(--copper-light); text-decoration: underl
   border: 1px solid var(--divider);
   background: white;
 }
+
+.email-link { display: inline-flex; align-items: baseline; gap: .35em; text-decoration: none; }
+.email-link svg { flex: none; align-self: center; }
+.email-link span { text-decoration: underline; text-underline-offset: .25em; }
+.email-link:hover span { text-decoration-thickness: 2px; }
