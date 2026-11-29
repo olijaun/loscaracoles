@@ -1,6 +1,6 @@
 ---
 title: "Cajon Flamenco Palmas und Compas Workshop"
-summary: "Cajon Flamenco Palmas und Compas Workshop mit German Papu und Alfredo Palacios Info und Anmeldung: www.flamencogitarre-unterricht.ch"
+summary: "Rhythmus-Workshop zu Cajón, Palmas und Compás mit German Papu und Alfredo Palacios."
 organizer: "Fremdveranstaltung"
 eventDate: "2017-05-28"
 eventTime: "11:00"

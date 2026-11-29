@@ -1,6 +1,6 @@
 ---
 title: "DOMENICA RODRIGUEZ Y SU AMIGAS DE SEVILLA"
-summary: "Weitere Informationen unter www.flamencotacon.ch"
+summary: "Domenica Rodríguez und ihre Begleitung aus Sevilla bringen Flamencotanz, Gesang und Gitarre in den Musikkeller der Dampfzentrale."
 organizer: "Los Caracoles"
 eventDate: "2005-11-26"
 eventTime: "21:00"

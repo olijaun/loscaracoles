@@ -1,6 +1,6 @@
 ---
 title: "ORTEGA / DENIA / GARFIA"
-summary: "- [Raquela Ortega - Casa Patas en vivo](<https://www.youtube.com/watch?v=6VdXTfWACNM>) - [Paco Garfia - Tangos](<https://www.youtube.com/watch?v=KIAmQuLC6ko&feature=related>) - [Carlos Dénia -…"
+summary: "Flamenco mit Carlos Dénia am Gesang, Raquela Ortega im Tanz und Paco Garfia an der Gitarre."
 organizer: "Los Caracoles"
 eventDate: "2012-02-25"
 eventTime: "20:30"

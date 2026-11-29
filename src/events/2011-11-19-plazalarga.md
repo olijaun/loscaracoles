@@ -1,6 +1,6 @@
 ---
 title: "PLAZALARGA"
-summary: "- [GRUPO FLAMENCO \"PLAZALARGA\"](<https://www.youtube.com/watch?v=T8T1N32HtDk>) - [El Indio \"Buleria\"](<https://www.youtube.com/watch?v=90tPix-mPo4>) - [Jose Cortes \"El…"
+summary: "Flamenco mit José Cortés «El Pirata», Macarena Mulero, José Cortés «El Indio» und Pancho Brañas."
 organizer: "Los Caracoles"
 eventDate: "2011-11-19"
 eventTime: "20:30"

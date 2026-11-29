@@ -1,6 +1,6 @@
 ---
 title: "Mª José Pérez y su grupo"
-summary: "- [Webseite Maria Jose Perez\"](<https://www.mariajoseperez.com/multimedia.html>) - [María José Pérez - Granainas](<https://www.youtube.com/watch?v=ESUqHdDwaN4>)"
+summary: "María José Pérez singt, Manuel Peralta Flores spielt Gitarre und Anamari García tanzt."
 organizer: "Los Caracoles"
 eventDate: "2012-01-28"
 eventTime: "20:30"

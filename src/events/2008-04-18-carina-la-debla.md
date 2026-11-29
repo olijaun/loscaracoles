@@ -1,6 +1,6 @@
 ---
 title: "CARINA LA DEBLA"
-summary: "Webseite: www.carina-la-debla.com"
+summary: "Flamencotanz mit Carina La Debla, begleitet von Quisco de Alcalá, Eduardo Trassierra und Andrej Vujicic."
 organizer: "Los Caracoles"
 eventDate: "2008-04-18"
 eventTime: "21:00"

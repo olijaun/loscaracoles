@@ -1,6 +1,6 @@
 ---
 title: "MADRID UNDERGROUND FLAMENCO"
-summary: "- [Pablo Ruben Maldonado CAUTIVO DE MI DESTINO](<https://www.youtube.com/watch?v=QJ7aPXv09Sk>) - [Webseite Pablo Ruben Maldonado](<https://www.pablorubenmaldonado.eu/>)"
+summary: "Flamenco mit Pablo Rubén Maldonado am Klavier, Sonia Cortés am Gesang, Luis Gallo an der Gitarre und El Guille an der Perkussion."
 organizer: "Los Caracoles"
 eventDate: "2015-03-20"
 eventTime: "20:30"

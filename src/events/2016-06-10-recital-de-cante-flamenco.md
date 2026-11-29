@@ -1,6 +1,6 @@
 ---
 title: "Recital de Cante Flamenco"
-summary: "- [ONO Webseite](<https://www.onobern.ch>)"
+summary: "Flamencogesang mit Rafael de Huelva, begleitet von Alfredo Palacios an der Gitarre und Ricardo Espinosa an der Perkussion."
 organizer: "Fremdveranstaltung"
 eventDate: "2016-06-10"
 eventTime: "19:00"

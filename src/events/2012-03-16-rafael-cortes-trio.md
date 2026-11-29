@@ -1,6 +1,6 @@
 ---
 title: "Rafael Cortés - Trio"
-summary: "- [Rafael Cortés -](<https://www.youtube.com/watch?v=359Bxg4Tp1w&feature=related>) - [Rafael Cortés - Webseite](<https://www.rafaelcortes.com>)"
+summary: "Flamenco mit Rafael Cortés und Juanfe Luengo an der Gitarre sowie David Huertas am Cajón."
 organizer: "Los Caracoles"
 eventDate: "2012-03-16"
 eventTime: "20:30"
@@ -10,7 +10,7 @@ admission: "CHF 30 · CHF 5 Ermässigung · für Mitglieder gratis"
 legacyId: "142"
 ---
 
-- [Rafael Cortés -](<https://www.youtube.com/watch?v=359Bxg4Tp1w&feature=related>)
+- [▶ Rafael Cortés auf YouTube ansehen](<https://www.youtube.com/watch?v=359Bxg4Tp1w&feature=related>)
 - [Rafael Cortés - Webseite](<https://www.rafaelcortes.com>)
 
 ## Mitwirkende

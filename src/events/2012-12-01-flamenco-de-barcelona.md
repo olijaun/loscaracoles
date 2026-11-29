@@ -1,6 +1,6 @@
 ---
 title: "FLAMENCO DE BARCELONA"
-summary: "- [Toni Muniz - Buleria](<https://www.youtube.com/watch?v=7OfERA4AiF8>) - [Angel Marquez + Paco Garifa](<https://www.youtube.com/watch?v=pjG-wbQoTmI>)"
+summary: "Toni Muñiz tanzt und spielt Cajón, Ángel Márquez singt und Paco Garifa spielt Gitarre."
 organizer: "Los Caracoles"
 eventDate: "2012-12-01"
 eventTime: "20:30"

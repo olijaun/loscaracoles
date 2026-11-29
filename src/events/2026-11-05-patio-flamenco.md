@@ -5,8 +5,12 @@ organizer: Los Caracoles
 eventDate: "2026-11-05"
 eventTime: "20:00"
 venue: "ONO Das Kulturlokal, Bern"
+image: /media/archive-2026-11-05-patio-flamenco.webp
+imageAlt: "Publikum und Ensemble im ONO beim Patio Flamenco"
 ---
 
 Konzert im Rahmen des 3. Berner Flamenco Festivals.
 
 [Zum Festivalprogramm](https://www.flamencofestivalbern.ch/)
+
+Foto: Michael Isler. [Festivalarchiv](https://www.flamencofestivalbern.ch/archiv/)

@@ -1,0 +1,21 @@
+---
+title: "Navidad Flamenca"
+summary: "Ein weihnachtlicher Flamencoabend mit Tanz, Gesang, Gitarre und Flöte im Workshophus."
+organizer: "Fremdveranstaltung"
+eventDate: "2019-12-21"
+eventTime: "20:00"
+endTime: "23:00"
+venue: "Workshophus (Musigbörse)"
+address: "Rosenweg 37, 3007 Bern"
+latitude: "46.9358179"
+longitude: "7.4352708"
+---
+
+## Mitwirkende
+
+- Alicia López und Rocío Fernández, Tanz
+- Rafael de Huelva, Gesang
+- Nick Perrin und Alfredo Palacios, Gitarre
+- Regula Küffer, Flöte
+
+[Archivierte Veranstaltungsseite](https://web.archive.org/web/20191119235758/https://www.loscaracoles.ch/veranstaltungen/navidad-flamenca/)

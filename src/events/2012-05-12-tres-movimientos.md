@@ -1,6 +1,6 @@
 ---
 title: "TRES MOVIMIENTOS"
-summary: "- [La Tobala y Pedro Sierra](<https://www.youtube.com/watch?v=CxsjswEu8Zc&feature=related>) - [La Tobala - Bulerias](<https://www.youtube.com/watch?v=n3QGLAxoBpk&feature=related>) - [Pedro Sierra - El Toque…"
+summary: "Pedro Sierra an der Gitarre, La Tobala am Gesang und Jardanay im Tanz."
 organizer: "Los Caracoles"
 eventDate: "2012-05-12"
 eventTime: "20:30"

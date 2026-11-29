@@ -5,8 +5,12 @@ organizer: Los Caracoles
 eventDate: "2026-11-07"
 eventTime: "20:00"
 venue: "Gaskessel Bern"
+image: /media/archive-2026-11-07-irene-alvarez-y-cia.webp
+imageAlt: "Publikum im Gaskessel vor dem Auftritt von Irene Álvarez y Cía"
 ---
 
 Konzert im Rahmen des 3. Berner Flamenco Festivals.
 
 [Zum Festivalprogramm](https://www.flamencofestivalbern.ch/)
+
+Foto: Michael Isler. [Festivalarchiv](https://www.flamencofestivalbern.ch/archiv/)
