@@ -45,16 +45,12 @@
     "titleEs": "Recursos generales",
     "links": [
       {
-        "label": "centroflamencojerez.com",
-        "url": "https://www.centroflamencojerez.com"
+        "label": "Centro Andaluz de Documentación del Flamenco",
+        "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/espacios/centro-andaluz-de-documentacion-del-flamenco"
       },
       {
         "label": "deflamenco.com",
         "url": "https://www.deflamenco.com"
-      },
-      {
-        "label": "flamenco-portal.de",
-        "url": "https://www.flamenco-portal.de"
       },
       {
         "label": "horizonte-festival.de",
@@ -94,7 +90,7 @@
       },
       {
         "label": "contrabando.ch",
-        "url": "https://www.contrabando.ch"
+        "url": "http://www.contrabando.ch/"
       },
       {
         "label": "flamenco-show.ch",
@@ -118,7 +114,7 @@
       },
       {
         "label": "cuadro-flamenco.ch",
-        "url": "https://www.cuadro-flamenco.ch"
+        "url": "http://cuadro-flamenco.ch/"
       },
       {
         "label": "lacuadrilla.ch",
@@ -134,10 +130,6 @@
     "title": "Kommerzielle Links",
     "titleEs": "Tiendas y servicios",
     "links": [
-      {
-        "label": "bailaflamenco.ch",
-        "url": "https://www.bailaflamenco.ch"
-      },
       {
         "label": "webtone.ch",
         "url": "https://www.webtone.ch"
