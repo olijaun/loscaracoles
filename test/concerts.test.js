@@ -42,3 +42,13 @@ test("an invalid calendar date identifies the event file", () => {
     /concert-0\.md: eventDate/
   );
 });
+
+test("a multi-day event uses the same last date in its listing and detail page", () => {
+  const [entry] = entries("2026-11-06");
+  entry.data.endDate = new Date("2026-11-08");
+  const events = collections.concerts({ getFilteredByTag: () => [entry] });
+
+  assert.equal(filters.eventDates(entry.data.eventDate, entry.data.endDate).last, events[0].lastDate);
+  assert.equal(filters.upcoming(events, "2026-11-08").length, 1);
+  assert.equal(filters.past(events, "2026-11-09").length, 1);
+});

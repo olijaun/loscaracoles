@@ -129,11 +129,6 @@ h1 em { color: var(--copper-light); }
 h2, .event-cards h1 { font-size: clamp(1.85rem, 1.45rem + 1.6vw, 3rem); line-height: 1.15; letter-spacing: -.015em; }
 h3 { font-size: clamp(1.5rem, 1.25rem + 1vw, 2.2rem); line-height: 1.2; letter-spacing: -.01em; margin-bottom: 1.3rem; }
 .text-link { font-weight: 700; }
-.lineup { list-style: none; padding: 0 clamp(1.15rem, 3vw, 2.5rem); margin: 0; background: var(--sand); display: grid; align-content: center; }
-.lineup li { display: grid; grid-template-columns: 6rem 1fr; align-items: baseline; gap: .75rem; padding-block: 1.15rem; }
-.lineup li + li { border-top: 1px solid var(--divider); }
-.lineup time { color: var(--wine); font-weight: 700; }
-.event-list .event-title { font: 700 1.2rem/1.2 var(--sans); letter-spacing: normal; margin: 0; }
 .club { background: var(--ink); color: var(--paper); }
 .club .label { color: var(--copper-light); }
 .club-grid { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 2.5rem; }
@@ -159,8 +154,8 @@ h3 { font-size: clamp(1.5rem, 1.25rem + 1vw, 2.2rem); line-height: 1.2; letter-s
   .join .section-photo { grid-area: 1 / 1; }
   .join .section-photo-copy { grid-area: 1 / 2; }
 }
-.club-copy, .join p { max-inline-size: 56ch; }
-.club-copy p:first-child, .join p { margin-top: 0; }
+.join p { max-inline-size: 56ch; }
+.join p { margin-top: 0; }
 .join { background: var(--copper-light); }
 .foot { padding-block: 1.8rem; font-size: 1rem; }
 @media (max-width: 760px) {
@@ -172,9 +167,7 @@ h3 { font-size: clamp(1.5rem, 1.25rem + 1vw, 2.2rem); line-height: 1.2; letter-s
     background-image: linear-gradient(0deg, #301713 3%, #301713ed 46%, #301713aa 68%, transparent 94%), url('guitarra-mobile.webp');
     background-position: center, 64% center;
   }
-  .club-grid { grid-template-columns: 1fr; }
-  .club-grid { gap: 1.5rem; }
-  .lineup li { grid-template-columns: 4.5rem 1fr; }
+  .club-grid { grid-template-columns: 1fr; gap: 1.5rem; }
 }
 
 nav a[aria-current="page"] { color: var(--copper-light); text-decoration: underline; }
@@ -198,9 +191,6 @@ nav a[aria-current="page"] { color: var(--copper-light); text-decoration: underl
   .milestones, .detail-grid { grid-template-columns: 1fr; }
 }
 
-.event-list { max-width: 54rem; }
-.event-list li { grid-template-columns: minmax(9rem, 13rem) 1fr; }
-.event-list li[hidden] { display: none; }
 .archive-link { display: inline-block; margin-top: 1.5rem; }
 .concert-body, .detail-story { max-inline-size: 65ch; }
 .event-intro-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); align-items: center; gap: clamp(1.5rem, 5vw, 4rem); }
@@ -220,9 +210,6 @@ nav a[aria-current="page"] { color: var(--copper-light); text-decoration: underl
 @media (max-width: 48rem) {
   .event-intro-grid { grid-template-columns: 1fr; }
   .concert-image { max-width: 32rem; max-height: 26rem; justify-self: start; }
-}
-@media (max-width: 520px) {
-  .event-list li { grid-template-columns: 1fr; gap: .2rem; }
 }
 
 .concert-map { margin-top: 2.5rem; }
@@ -244,10 +231,6 @@ nav a[aria-current="page"] { color: var(--copper-light); text-decoration: underl
 }
 .newsletter-names div { display: grid; gap: .35rem; }
 .newsletter-honeypot { position: absolute; left: -5000px; width: 1px; }
-
-.event-date-line { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .75rem; min-height: 1.75rem; }
-.event-organizer { display: inline-flex; align-items: center; gap: .5rem; margin-inline-start: auto; color: var(--wine); font-size: 1rem; font-weight: 600; }
-.event-organizer-logo { flex: none; border-radius: 50%; }
 
 .flamenco-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1.25rem; }
 .flamenco-links h2 { font-size: clamp(1.6rem, 3.2vw, 2.35rem); }
@@ -321,25 +304,27 @@ nav a[aria-current="page"] { color: var(--copper-light); text-decoration: underl
   padding-block: clamp(2.25rem, 4.5vw, 4rem);
   background: var(--sand);
 }
-.event-cards .event-list {
+.event-list {
+  display: grid;
+  list-style: none;
+  margin: 0;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   align-content: start;
   gap: 1rem;
-  max-width: none;
   padding: 0;
-  background: transparent;
 }
-.event-cards .event-list li {
+.event-list > li {
+  display: grid;
+  align-items: baseline;
   grid-template-columns: minmax(0, 1fr);
   grid-template-rows: auto auto 1fr;
   align-content: start;
-  gap: 0;
-  padding: 0;
   border: 1px solid var(--divider);
   border-radius: 1rem;
   background: var(--paper);
   box-shadow: 0 .35rem 1rem rgb(48 23 19 / 8%);
 }
+.event-list > li[hidden] { display: none; }
 .event-cover {
   position: relative;
   isolation: isolate;
@@ -368,22 +353,43 @@ nav a[aria-current="page"] { color: var(--copper-light); text-decoration: underl
   background: var(--paper);
   font-size: 1rem;
   font-variant-numeric: tabular-nums;
+  color: var(--wine);
+  font-weight: 700;
 }
-.event-cards .event-date-line {
-  min-height: 0;
+.event-organizer-line {
+  display: flex;
+  align-items: center;
   padding: .85rem clamp(1rem, 2.5vw, 1.5rem) 0;
 }
-.event-cards .event-date-line[hidden] { display: none; }
-.event-cards .event-organizer { flex-direction: row-reverse; margin-inline-start: 0; }
-.event-cards .event-copy { padding: .55rem clamp(1rem, 2.5vw, 1.5rem) 1.4rem; }
+.event-organizer {
+  display: inline-flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  gap: .5rem;
+  color: var(--wine);
+  font-size: 1rem;
+  font-weight: 600;
+}
+.event-organizer-logo { flex: none; border-radius: 50%; }
+.event-copy {
+  grid-row: 3;
+  padding: .55rem clamp(1rem, 2.5vw, 1.5rem) 1.4rem;
+}
+.event-title {
+  font-size: clamp(1.35rem, 1.15rem + .7vw, 1.8rem);
+  line-height: 1.2;
+  letter-spacing: normal;
+  margin: 0 0 .35rem;
+}
 
+/* A cached listing can contain hidden past events. Count only visible cards. */
 @media (width > 40rem) {
-  .event-cards .event-list:not(:has(> li:not([hidden]) ~ li:not([hidden]))) > li:not([hidden]) {
+  .event-list:not(:has(> li:not([hidden]) ~ li:not([hidden]))) > li:not([hidden]) {
     grid-column: 1 / -1;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     grid-template-rows: auto 1fr;
   }
-  .event-cards .event-list:not(:has(> li:not([hidden]) ~ li:not([hidden]))) .event-cover {
+  .event-list:not(:has(> li:not([hidden]) ~ li:not([hidden]))) .event-cover {
     grid-column: 1;
     grid-row: 1 / -1;
     align-self: stretch;
@@ -391,20 +397,16 @@ nav a[aria-current="page"] { color: var(--copper-light); text-decoration: underl
     aspect-ratio: auto;
     border-radius: calc(1rem - 1px) 0 0 calc(1rem - 1px);
   }
+  .event-list:not(:has(> li:not([hidden]) ~ li:not([hidden]))) .event-copy {
+    grid-column: 2;
+    grid-row: 2;
+  }
 }
-.event-cards .event-list .event-title {
-  font-family: var(--serif);
-  font-weight: 600;
-  font-size: clamp(1.35rem, 1.15rem + .7vw, 1.8rem);
-  line-height: 1.2;
-  margin-bottom: .35rem;
-}
-
 .event-meta { display: block; color: var(--wine); font-weight: 700; }
 .event-summary { max-inline-size: 62ch; margin: .55rem 0 0; }
 
 @media (max-width: 40rem) {
-  .event-cards .event-list { grid-template-columns: 1fr; }
+  .event-list { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 24rem) {

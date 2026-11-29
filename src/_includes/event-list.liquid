@@ -1,6 +1,6 @@
 {% assign eventHeading = "h2" %}
 {% if preview %}{% assign eventHeading = "h3" %}{% endif %}
-<ul class="lineup event-list" role="list">
+<ul class="event-list" role="list">
   {% for concert in events %}
     <li{% if upcoming %} data-concert-date="{{ concert.lastDate }}"{% endif %}>
       <div class="event-cover">
@@ -15,16 +15,16 @@
           {{ concert.eventDate | concertDate }}
         </time>
       </div>
-      <div class="event-date-line"{% unless concert.data.organizer and concert.data.organizer != empty %} hidden{% endunless %}>
-        {% if concert.data.organizer and concert.data.organizer != empty %}
+      {% if concert.data.organizer and concert.data.organizer != empty %}
+        <div class="event-organizer-line">
           <span class="event-organizer">
             {{ concert.data.organizer | escape }}
             {% if concert.data.organizer == "Los Caracoles" %}
               <img class="event-organizer-logo" src="{{ "/assets/logo69.webp" | url }}" alt="" width="28" height="28">
             {% endif %}
           </span>
-        {% endif %}
-      </div>
+        </div>
+      {% endif %}
       <div class="event-copy">
         <{{ eventHeading }} class="event-title">
           <a href="{{ concert.url | url }}">{{ concert.data.title | escape }}</a>

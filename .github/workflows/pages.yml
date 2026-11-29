@@ -35,7 +35,7 @@ jobs:
           node-version: "22"
       - uses: actions/configure-pages@v6
         id: pages
-      - run: npm install --no-audit --no-fund
+      - run: npm ci --no-audit --no-fund
       - run: npm test
       - run: npm run build
         env:
