@@ -1,6 +1,7 @@
 ---
-title: "Navidad Flamenca – Flamenco mit Weihnachtszauber"
-titleEs: "Navidad Flamenca – Flamenco con magia navideña"
+title: "Navidad Flamenca"
+subtitle: "Flamenco mit Weihnachtszauber"
+subtitleEs: "Flamenco con magia navideña"
 summary: "Die Show vereint Flamenco-Künstlerinnen und -Künstler aus Bern, Lausanne, Zürich und Lumino mit Gitarre, Gesang und Tanz."
 summaryEs: "El espectáculo reúne a artistas de Berna, Lausana, Zúrich y Lumino con guitarra, cante y baile."
 organizer: "Fremdveranstaltung"
@@ -13,6 +14,7 @@ address: "Spitalgasse 4, 3011 Bern"
 admission: "Normal CHF 36.90 · KulturLegi CHF 25.45 · SoliTicket CHF 47.30"
 admissionEs: "General CHF 36.90 · KulturLegi CHF 25.45 · Entrada solidaria CHF 47.30"
 image: /media/navidad-flamenca-2026.webp
+imageLayout: wide
 imageAlt: "Das Ensemble der Navidad Flamenca mit Gitarre und Gesang auf der Bühne"
 imageAltEs: "El elenco de Navidad Flamenca con guitarra y cante en el escenario"
 ticketUrl: https://eventfrog.ch/de/p/tanz/tanzshow/navidad-flamenca-flamenco-mit-weihnachtszauber-bern-7519023311885491392.html

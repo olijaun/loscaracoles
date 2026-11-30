@@ -1,5 +1,7 @@
 ---
 title: "Antonio Rey"
+subtitle: "Flamenco-Gitarrenkonzert"
+subtitleEs: "Concierto de guitarra flamenca"
 summary: "Der zweifache Latin-Grammy-Gewinner Antonio Rey verbindet virtuose Flamenco-Gitarre mit traditionellen Klängen und Einflüssen aus dem Jazz."
 summaryEs: "Antonio Rey, ganador de dos premios Latin Grammy, combina el virtuosismo de la guitarra flamenca con sonidos tradicionales e influencias del jazz."
 venueEs: "Aula del PROGR"

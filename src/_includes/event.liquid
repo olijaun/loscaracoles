@@ -9,9 +9,9 @@ layout: base.liquid
 {% if ticketUrl and ticketUrl != empty and isPast == false %}{% assign showTickets = true %}{% endif %}
 <main id="inhalt">
   <article>
-    <div class="detail-intro">
-      <div class="wrap{% if image and image != empty %} detail-intro-grid{% endif %}">
-        <div>
+    <div class="detail-intro event-header">
+      <div class="wrap event-intro">
+        <div class="event-intro-nav">
           {% if isPast %}
             <a class="back-link" href="{{ "/archiv/" | localePath: lang | url }}">{{ labels.eventArchiveLink }}</a>
           {% else %}
@@ -20,52 +20,73 @@ layout: base.liquid
           {% if organizer and organizer != empty %}
             <p class="label">{% if organizer == "Fremdveranstaltung" %}{{ labels.externalEvent }}{% else %}{{ organizer | escape }}{% endif %}</p>
           {% endif %}
-          <h1>{{ title | escape }}</h1>
-          <dl class="event-facts">
-            <dt>{{ labels.date }}</dt>
-            <dd><time datetime="{{ dates.first }}">{{ dates.first | concertDate: lang }}</time></dd>
-            {% if doorsTime and doorsTime != empty %}
-              <dt>{{ labels.doors }}</dt>
-              <dd><time datetime="{{ doorsTime | escape }}">{{ doorsTime | escape }}</time>{% if labels.timeSuffix != empty %}&nbsp;{{ labels.timeSuffix }}{% endif %}</dd>
-            {% endif %}
-            {% if eventTime and eventTime != empty %}
-              <dt>{{ labels.start }}</dt>
-              <dd><time datetime="{{ eventTime | escape }}">{{ eventTime | escape }}</time>{% if labels.timeSuffix != empty %}&nbsp;{{ labels.timeSuffix }}{% endif %}</dd>
-            {% endif %}
-            {% if dates.last != dates.first %}
-              <dt>{{ labels.end }}</dt>
-              <dd>
-                <time datetime="{{ dates.last }}">{{ dates.last | concertDate: lang }}</time>
-                {% if endTime and endTime != empty %}
-                  <span class="event-end-time"><time datetime="{{ endTime | escape }}">{{ endTime | escape }}</time>{% if labels.timeSuffix != empty %}&nbsp;{{ labels.timeSuffix }}{% endif %}</span>
-                {% endif %}
-              </dd>
-            {% elsif endTime and endTime != empty %}
-              <dt>{{ labels.end }}</dt>
-              <dd><time datetime="{{ endTime | escape }}">{{ endTime | escape }}</time>{% if labels.timeSuffix != empty %}&nbsp;{{ labels.timeSuffix }}{% endif %}</dd>
-            {% endif %}
-            <dt>{{ labels.venue }}</dt>
-            <dd>
-              {{ venue | escape }}
-              {% if address and address != empty %}
-                <span class="event-address">{{ address | escape }}</span>
+        </div>
+        <h1>{{ title | escape }}</h1>
+        {% if subtitle and subtitle != empty %}
+          <p class="event-subtitle">{{ subtitle | escape }}</p>
+        {% endif %}
+        <div class="event-intro-details{% if image and image != empty %} detail-intro-grid{% if imageLayout == "wide" %} event-intro-wide-image{% endif %}{% endif %}">
+          <div class="event-intro-copy">
+            <dl class="event-facts">
+              <div class="event-fact-wide event-fact-date">
+                <dt>{{ labels.date }}</dt>
+                <dd><time datetime="{{ dates.first }}">{{ dates.first | concertDate: lang }}</time></dd>
+              </div>
+              {% if doorsTime and doorsTime != empty %}
+                <div>
+                  <dt>{{ labels.doors }}</dt>
+                  <dd><time datetime="{{ doorsTime | escape }}">{{ doorsTime | escape }}</time>{% if labels.timeSuffix != empty %}&nbsp;{{ labels.timeSuffix }}{% endif %}</dd>
+                </div>
               {% endif %}
-            </dd>
-            {% if admission and admission != empty %}
-              <dt>{{ labels.admission }}</dt>
-              <dd>{{ admission | escape }}</dd>
+              {% if eventTime and eventTime != empty %}
+                <div>
+                  <dt>{{ labels.start }}</dt>
+                  <dd><time datetime="{{ eventTime | escape }}">{{ eventTime | escape }}</time>{% if labels.timeSuffix != empty %}&nbsp;{{ labels.timeSuffix }}{% endif %}</dd>
+                </div>
+              {% endif %}
+              {% if dates.last != dates.first %}
+                <div class="event-fact-wide">
+                  <dt>{{ labels.end }}</dt>
+                  <dd>
+                    <time datetime="{{ dates.last }}">{{ dates.last | concertDate: lang }}</time>
+                    {% if endTime and endTime != empty %}
+                      <span class="event-end-time"><time datetime="{{ endTime | escape }}">{{ endTime | escape }}</time>{% if labels.timeSuffix != empty %}&nbsp;{{ labels.timeSuffix }}{% endif %}</span>
+                    {% endif %}
+                  </dd>
+                </div>
+              {% elsif endTime and endTime != empty %}
+                <div>
+                  <dt>{{ labels.end }}</dt>
+                  <dd><time datetime="{{ endTime | escape }}">{{ endTime | escape }}</time>{% if labels.timeSuffix != empty %}&nbsp;{{ labels.timeSuffix }}{% endif %}</dd>
+                </div>
+              {% endif %}
+              <div class="event-fact-wide event-fact-venue">
+                <dt>{{ labels.venue }}</dt>
+                <dd>
+                  {{ venue | escape }}
+                  {% if address and address != empty %}
+                    <span class="event-address">{{ address | escape }}</span>
+                  {% endif %}
+                </dd>
+              </div>
+              {% if admission and admission != empty %}
+                <div class="event-fact-wide">
+                  <dt>{{ labels.admission }}</dt>
+                  <dd>{{ admission | escape | replace: "CHF ", "CHF&nbsp;" }}</dd>
+                </div>
+              {% endif %}
+            </dl>
+            {% if showTickets %}
+              <p class="event-ticket"><a class="text-link" href="{{ ticketUrl | escape }}">{{ labels.tickets }}</a></p>
             {% endif %}
-          </dl>
-          {% if showTickets %}
-            <p class="event-ticket"><a class="text-link" href="{{ ticketUrl | escape }}">{{ labels.tickets }}</a></p>
+          </div>
+          {% if image and image != empty %}
+            <img class="concert-image" src="{{ image | url | escape }}" alt="{{ imageAlt | default: "" | escape }}">
           {% endif %}
         </div>
-        {% if image and image != empty %}
-          <img class="concert-image" src="{{ image | url | escape }}" alt="{{ imageAlt | default: "" | escape }}">
-        {% endif %}
       </div>
     </div>
-    <div class="wrap program">
+    <div class="wrap program event-description">
       <div class="concert-body">
         {{ content }}
         {% if showTickets %}

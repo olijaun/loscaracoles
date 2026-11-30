@@ -9,6 +9,7 @@ section: concerts
 permalink: "{{ event.url | localePath: 'es' }}index.html"
 eleventyComputed:
   title: "{{ event.data | eventText: 'title', 'es' }}"
+  subtitle: "{{ event.data | eventText: 'subtitle', 'es' }}"
   description: "{{ event.data | eventText: 'summary', 'es' }}"
   eventDate: "{{ event.eventDate }}"
   endDate: "{{ event.lastDate }}"
@@ -23,6 +24,7 @@ eleventyComputed:
   admission: "{{ event.data | eventText: 'admission', 'es' }}"
   ticketUrl: "{{ event.data.ticketUrl }}"
   image: "{{ event.data.image }}"
+  imageLayout: "{{ event.data.imageLayout }}"
   imageAlt: "{{ event.data | eventText: 'imageAlt', 'es' }}"
 ---
 {{ event.data.bodyEs | renderContent: "md" }}
