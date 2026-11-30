@@ -7,7 +7,7 @@ eventTime: "20:00"
 doorsTime: "19:00"
 endTime: "21:30"
 venue: "ONO Das Kulturlokal"
-image: /media/archive-2025-11-07-flamenco-de-aqui.webp
+image: /media/events/archive-2025-11-07-flamenco-de-aqui.webp
 imageAlt: "Gesang und Gitarrenbegleitung beim Festivalabend Flamenco de aquí"
 eventDescription:
   de: |2+

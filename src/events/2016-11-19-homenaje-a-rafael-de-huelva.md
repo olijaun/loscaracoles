@@ -8,7 +8,7 @@ doorsTime: "19:00"
 venue: "Hotel-Restaurant Jardin, Bern"
 admission: "CHF 25 · CHF 5 Ermässigung · für Mitglieder CHF 15"
 legacyId: "211"
-image: /media/archive-2016-11-19-homenaje-a-rafael-de-huelva.webp
+image: /media/events/archive-2016-11-19-homenaje-a-rafael-de-huelva.webp
 imageAlt: "Mitwirkende bei der Hommage an Rafael de Huelva"
 eventDescription:
   de: |2+

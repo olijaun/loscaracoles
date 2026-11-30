@@ -5,7 +5,7 @@ organizer: "Los Caracoles"
 eventDate: "2019-02-09"
 eventTime: "20:00"
 venue: "Lorrainestrasse 4, Bern"
-image: /media/archive-2019-02-09-el-macareno-und-maria-ventura.webp
+image: /media/events/archive-2019-02-09-el-macareno-und-maria-ventura.webp
 imageAlt: "María Ventura und El Macareno mit Gitarren"
 eventDescription:
   de: |2+

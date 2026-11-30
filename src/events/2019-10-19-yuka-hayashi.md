@@ -10,7 +10,7 @@ address: "Rosenweg 37, 3007 Bern"
 latitude: "46.9358179"
 longitude: "7.4352708"
 admission: "CHF 30 · für Mitglieder CHF 25"
-image: /media/archive-2019-10-19-yuka-hayashi.webp
+image: /media/events/archive-2019-10-19-yuka-hayashi.webp
 imageAlt: "Yuka Hayashi tanzt in einem grünen Flamencokleid"
 eventDescription:
   de: |2+

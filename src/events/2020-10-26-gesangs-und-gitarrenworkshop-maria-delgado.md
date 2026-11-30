@@ -6,7 +6,7 @@ eventDate: "2020-10-26"
 endDate: "2020-12-14"
 venue: "Keller an der Lorrainestrasse"
 address: "Lorrainestrasse 4, 3013 Bern"
-image: /media/archive-2020-10-26-gesangs-und-gitarrenworkshop-maria-delgado.webp
+image: /media/events/archive-2020-10-26-gesangs-und-gitarrenworkshop-maria-delgado.webp
 imageAlt: "María Delgado beim Singen"
 eventDescription:
   de: |2+

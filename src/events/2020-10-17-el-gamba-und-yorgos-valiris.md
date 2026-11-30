@@ -6,7 +6,7 @@ eventDate: "2020-10-17"
 eventTime: "20:30"
 endTime: "22:30"
 venue: "Bern, genauer Veranstaltungsort nicht überliefert"
-image: /media/archive-2020-10-17-el-gamba-und-yorgos-valiris.webp
+image: /media/events/archive-2020-10-17-el-gamba-und-yorgos-valiris.webp
 imageAlt: "David Morán «El Gamba» klatscht Palmas"
 eventDescription:
   de: |2+

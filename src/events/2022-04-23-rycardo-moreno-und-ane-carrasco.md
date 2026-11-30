@@ -6,7 +6,7 @@ eventDate: "2022-04-23"
 eventTime: "20:30"
 endTime: "22:00"
 venue: "Mahogany Hall"
-image: /media/archive-2022-04-23-rycardo-moreno-und-ane-carrasco.webp
+image: /media/events/archive-2022-04-23-rycardo-moreno-und-ane-carrasco.webp
 imageAlt: "Rycardo Moreno spielt Flamencogitarre"
 eventDescription:
   de: |2+

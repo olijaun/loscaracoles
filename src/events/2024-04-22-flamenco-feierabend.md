@@ -7,7 +7,7 @@ eventTime: "19:00"
 endTime: "21:00"
 venue: "Lorrainestrasse 4, Bern"
 admission: "CHF 5 Raumbeitrag"
-image: /media/archive-2024-01-29-flamenco-feierabend.webp
+image: /media/events/archive-2024-01-29-flamenco-feierabend.webp
 imageAlt: "Nahaufnahme einer Flamencogitarre"
 eventDescription:
   de: |2+

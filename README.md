@@ -23,6 +23,7 @@ to check the event rules. Use `npm run build` for a one-off build.
 | Deployment and daily refresh | `.github/workflows/pages.yml` |
 
 Use the Markdown field names in `.pages.yml` when editing events by hand.
+Store event covers and inline event photos in `src/media/events/`.
 Keep existing event filenames to preserve their public links. When adding
 or renaming a field, check the CMS form, the shared event card, and the detail template.
 

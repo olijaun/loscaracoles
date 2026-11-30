@@ -10,7 +10,7 @@ address: "Rathausgasse 23, 3011 Bern"
 admission: "Eintritt frei · Kollekte"
 latitude: "46.9484017"
 longitude: "7.4508353"
-image: /media/archive-2019-03-21-flamenco-y-mas.webp
+image: /media/events/archive-2019-03-21-flamenco-y-mas.webp
 imageAlt: "Musiker auf der Bühne bei Flamenco y más"
 eventDescription:
   de: |2+

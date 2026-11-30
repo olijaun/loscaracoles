@@ -7,7 +7,7 @@ venue: "ONO Das Kulturlokal"
 address: "Kramgasse 6, 3011 Bern"
 latitude: "46.9481497"
 longitude: "7.4519649"
-image: /media/archive-2024-12-21-navidad-flamenca.webp
+image: /media/events/archive-2024-12-21-navidad-flamenca.webp
 imageAlt: "Ensemble bei der Navidad Flamenca 2024 auf der ONO-Bühne"
 eventDescription:
   de: |2+

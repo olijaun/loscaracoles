@@ -9,7 +9,7 @@ venue: "ONO Das Kulturlokal"
 address: "Kramgasse 6, 3011 Bern"
 latitude: "46.9481497"
 longitude: "7.4519649"
-image: /media/archive-2023-04-26-amir-john-haddad-rafael-de-utrera.webp
+image: /media/events/archive-2023-04-26-amir-john-haddad-rafael-de-utrera.webp
 imageAlt: "El Amir und Rafael de Utrera bei einem Bühnenauftritt"
 eventDescription:
   de: |2+

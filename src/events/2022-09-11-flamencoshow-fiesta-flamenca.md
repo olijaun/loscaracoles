@@ -5,7 +5,7 @@ organizer: "Fremdveranstaltung"
 eventDate: "2022-09-11"
 eventTime: "16:00"
 venue: "Kulturhof Schloss Köniz"
-image: /media/archive-2022-09-11-flamencoshow-fiesta-flamenca.webp
+image: /media/events/archive-2022-09-11-flamencoshow-fiesta-flamenca.webp
 imageAlt: "Werbebild zur Fiesta Flamenca mit Tänzerin und Kulturhof-Logo"
 eventDescription:
   de: |2+

@@ -6,7 +6,7 @@ eventDate: "2025-11-08"
 eventTime: "20:00"
 venue: "PROGR Bern"
 address: "Waisenhausplatz 30, 3011 Bern"
-image: /media/archive-2025-11-08-chicuelo-y-cia.webp
+image: /media/events/archive-2025-11-08-chicuelo-y-cia.webp
 imageAlt: "Chicuelo und sein Ensemble auf der Bühne im PROGR"
 eventDescription:
   de: |2+

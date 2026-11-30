@@ -8,7 +8,7 @@ doorsTime: "19:30"
 venue: "Flamenco-Tanzschule La Ursula"
 address: "Zieglerstrasse 26, 3007 Bern"
 admission: "Kollekte"
-image: /media/archive-2018-09-14-manuel-montero.webp
+image: /media/events/archive-2018-09-14-manuel-montero.webp
 imageAlt: "Manuel Montero spielt Gitarre auf der Bühne"
 eventDescription:
   de: |2+

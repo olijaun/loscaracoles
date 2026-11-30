@@ -108,6 +108,8 @@ content:
         label: Veranstaltungsbild
         type: image
         required: false
+        options:
+          path: src/media/events
       - name: imageAlt
         label: Alternativtext zum Bild
         description: "Beschreibe kurz, was das Bild vermittelt. Lass das Feld bei rein dekorativen Bildern leer. Wichtige Angaben eines Plakats gehören auch in die Beschreibung."
@@ -157,11 +159,13 @@ content:
             type: rich-text
             options:
               format: markdown
+              path: src/media/events
           - name: es
             label: Español
             type: rich-text
             options:
               format: markdown
+              path: src/media/events
 
 actions:
   - name: publish-site

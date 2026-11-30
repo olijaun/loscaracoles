@@ -20,7 +20,7 @@ venue: "Aula im PROGR"
 address: "Waisenhausplatz 30, 3011 Bern"
 latitude: "46.95036"
 longitude: "7.44385"
-image: /media/antonio-rey.webp
+image: /media/events/antonio-rey.webp
 imageAlt:
   de: Antonio Rey
 ticketUrl: https://eventfrog.ch/antonio-rey
@@ -36,7 +36,7 @@ eventDescription:
 
     **Beispiel:** [Tickets auf Eventfrog](https://eventfrog.ch/antonio-rey)
 
-    ![Archivbild zum Antonio-Rey-Konzert vom 1. Februar 2023](/media/archive-2023-02-01-antonio-rey.webp)
+    ![Archivbild zum Antonio-Rey-Konzert vom 1. Februar 2023](/media/events/archive-2023-02-01-antonio-rey.webp)
   es: |
     Antonio Rey es uno de los guitarristas flamencos más destacados de su generación. Nacido en Madrid en 1981, el músico y compositor ha conquistado al público internacional con su técnica, su creatividad y su pasión por el flamenco. En 2020 y 2024 recibió el Latin Grammy al mejor álbum de música flamenca.
 
@@ -48,5 +48,5 @@ eventDescription:
 
     **Ejemplo:** [Entradas en Eventfrog](https://eventfrog.ch/antonio-rey)
 
-    ![Imagen de archivo del concierto de Antonio Rey del 1 de febrero de 2023](/media/archive-2023-02-01-antonio-rey.webp)
+    ![Imagen de archivo del concierto de Antonio Rey del 1 de febrero de 2023](/media/events/archive-2023-02-01-antonio-rey.webp)
 ---

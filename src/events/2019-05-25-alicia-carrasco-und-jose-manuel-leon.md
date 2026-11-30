@@ -9,7 +9,7 @@ venue: "FlamencoKellerBern"
 address: "Rathausgasse 23, 3011 Bern"
 latitude: "46.9484017"
 longitude: "7.4508353"
-image: /media/archive-2019-05-25-alicia-carrasco-und-jose-manuel-leon.webp
+image: /media/events/archive-2019-05-25-alicia-carrasco-und-jose-manuel-leon.webp
 imageAlt: "Alicia Carrasco und José Manuel León auf der Bühne"
 eventDescription:
   de: |2+

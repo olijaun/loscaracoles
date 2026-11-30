@@ -16,7 +16,7 @@ address: "Spitalgasse 4, 3011 Bern"
 admission:
   de: "Normal CHF 36.90 · KulturLegi CHF 25.45 · SoliTicket CHF 47.30"
   es: "General CHF 36.90 · KulturLegi CHF 25.45 · Entrada solidaria CHF 47.30"
-image: /media/navidad-flamenca-2026.webp
+image: /media/events/navidad-flamenca-2026.webp
 imageLayout: wide
 imageAlt:
   de: "Das Ensemble der Navidad Flamenca mit Gitarre und Gesang auf der Bühne"

@@ -8,7 +8,7 @@ venue: "FlamencoKellerBern"
 address: "Rathausgasse 23, 3011 Bern"
 latitude: "46.9484017"
 longitude: "7.4508353"
-image: /media/archive-2020-01-11-el-marchena.webp
+image: /media/events/archive-2020-01-11-el-marchena.webp
 imageAlt: "Konzertflyer mit einem Foto des Sängers El Marchena"
 eventDescription:
   de: |2+

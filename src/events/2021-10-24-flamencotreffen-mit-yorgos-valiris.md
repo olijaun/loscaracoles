@@ -8,7 +8,7 @@ endTime: "20:00"
 venue: "Keller an der Lorrainestrasse"
 address: "Lorrainestrasse 4, Bern"
 admission: "Kollekte"
-image: /media/archive-2021-10-24-flamencotreffen-mit-yorgos-valiris.webp
+image: /media/events/archive-2021-10-24-flamencotreffen-mit-yorgos-valiris.webp
 imageAlt: "Yorgos Valiris mit seiner Flamencogitarre"
 eventDescription:
   de: |2+
