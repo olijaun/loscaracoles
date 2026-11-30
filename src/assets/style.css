@@ -169,14 +169,17 @@ h3 { font-size: clamp(1.5rem, 1.25rem + 1vw, 2.2rem); line-height: 1.2; letter-s
 }
 
 nav a[aria-current="page"] { color: var(--copper-light); text-decoration: underline; }
-.detail-intro { padding-block: clamp(2.5rem, 6vw, 5rem); background: var(--ink); color: var(--paper); }
+/* The header transition owns the top padding of the section that follows it. */
+.detail-intro + *, .hero + .event-cards { padding-block-start: clamp(1.5rem, 3vw, 2.75rem); }
+.detail-content { padding-block-end: clamp(3rem, 7vw, 6.5rem); }
+.detail-intro { padding-block: clamp(1.5rem, 4vw, 3.5rem); background: var(--ink); color: var(--paper); }
 .back-link { display: inline-block; margin-bottom: 2rem; color: var(--copper-light); }
-.detail-lead { max-inline-size: 56ch; font-size: clamp(1.2rem, 2vw, 1.55rem); margin-block: 1.5rem 2.5rem; }
+.detail-lead { max-inline-size: 56ch; font-size: clamp(1.2rem, 2vw, 1.55rem); margin-block: 1.5rem 0; }
 .milestones { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin: 0; }
 .milestones div { border-top: 1px solid var(--copper-light); padding-top: .8rem; }
 .milestones dt { font: 600 1.85rem var(--serif); color: var(--copper-light); margin-bottom: .35rem; }
 .milestones dd, .board dd { margin: 0; }
-.detail-grid { display: grid; grid-template-columns: minmax(0, 2fr) minmax(15rem, 1fr); align-items: start; gap: clamp(2rem, 6vw, 5rem); padding-block: clamp(3rem, 7vw, 6rem); }
+.detail-grid { display: grid; grid-template-columns: minmax(0, 2fr) minmax(15rem, 1fr); align-items: start; gap: clamp(2rem, 6vw, 5rem); padding-block-end: clamp(3rem, 7vw, 6rem); }
 .detail-grid h2 { font-size: clamp(1.65rem, 1.4rem + 1vw, 2.5rem); }
 .detail-story section + section { margin-top: 2.75rem; }
 .artist-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: .4rem 1.5rem; padding-left: 1.15rem; }
@@ -192,14 +195,11 @@ nav a[aria-current="page"] { color: var(--copper-light); text-decoration: underl
 
 .archive-link { display: inline-block; margin-top: 1.5rem; }
 .concert-body, .detail-story { max-inline-size: 65ch; }
-.event-description { padding-block-start: clamp(1.5rem, 3vw, 2.75rem); }
 .concert-body > :first-child { margin-block-start: 0; }
 .detail-intro-grid { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); align-items: start; gap: clamp(1.5rem, 5vw, 4rem); }
 .membership-intro-copy { container-type: inline-size; }
 .membership-intro-copy h1 { font-size: min(clamp(2.4rem, 1.8rem + 3vw, 4.75rem), 13cqi); }
 .detail-intro-grid + .milestones { margin-top: 2.5rem; }
-.detail-intro-grid:has(> .detail-intro-photo) .detail-lead { margin-bottom: 0; }
-.event-header { padding-block: clamp(1.5rem, 4vw, 3.5rem); }
 .event-intro-nav {
   display: flex;
   align-items: baseline;
@@ -352,9 +352,10 @@ nav a[aria-current="page"] { color: var(--copper-light); text-decoration: underl
 .map-link:hover { text-decoration-thickness: 2px; }
 
 .event-cards {
-  padding-block: clamp(2.25rem, 4.5vw, 4rem);
+  padding-block-end: clamp(2.25rem, 4.5vw, 4rem);
   background: var(--sand);
 }
+main > .event-cards:first-child { padding-block-start: clamp(2.25rem, 4.5vw, 4rem); }
 .event-list {
   display: grid;
   list-style: none;

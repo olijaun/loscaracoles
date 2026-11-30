@@ -10,7 +10,7 @@
       <img class="detail-intro-photo" src="{{ "/media/archive-2025-11-08-chicuelo-y-cia.webp" | url }}" alt="{{ copy.photoAlt }}" width="1024" height="576" decoding="async">
     </div>
   </section>
-  <div class="wrap program flamenco-links">
+  <div class="wrap detail-content flamenco-links">
     {% for group in flamencoLinks %}
       <section class="club-info" aria-labelledby="links-{{ forloop.index }}">
         <h2 id="links-{{ forloop.index }}">{{ group | eventText: "title", lang | escape }}</h2>

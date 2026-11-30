@@ -9,7 +9,7 @@ layout: base.liquid
 {% if ticketUrl and ticketUrl != empty and isPast == false %}{% assign showTickets = true %}{% endif %}
 <main id="inhalt">
   <article>
-    <div class="detail-intro event-header">
+    <div class="detail-intro">
       <div class="wrap event-intro">
         <div class="event-intro-details{% if image and image != empty %} detail-intro-grid{% if imageLayout == "wide" %} event-intro-wide-image{% endif %}{% endif %}">
           <div class="event-intro-copy">
@@ -86,7 +86,7 @@ layout: base.liquid
         </div>
       </div>
     </div>
-    <div class="wrap program event-description">
+    <div class="wrap detail-content">
       <div class="concert-body">
         {{ content }}
         {% if showTickets %}
