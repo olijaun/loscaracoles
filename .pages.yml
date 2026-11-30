@@ -16,8 +16,10 @@ content:
     view:
       primary: title
       fields: [title, eventDate, venue, organizer]
-      sort: eventDate
-      order: desc
+      sort: [eventDate]
+      default:
+        sort: eventDate
+        order: desc
     fields:
       - name: title
         label: Veranstaltungstitel
