@@ -27,8 +27,8 @@ Keep existing event filenames to preserve their public links. When adding
 or renaming a field, check the CMS form, the shared event card, and the detail template.
 
 The Spanish site starts at `/es/` and uses the same layouts and event data.
-In Pages CMS, use the language menu within an event to edit its German and
-Spanish text. Both descriptions have a rich-text toolbar and are saved as
+In Pages CMS, use the Deutsch and Español fields within an event to edit its
+translations. Both descriptions have a rich-text toolbar and are saved as
 Markdown under `eventDescription.de` and `eventDescription.es`. Enter shared
 details such as the date and ticket link once. A Spanish description publishes
 a Spanish detail page while the event is upcoming. Otherwise, the Spanish

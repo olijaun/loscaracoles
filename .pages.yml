@@ -4,22 +4,12 @@ media:
   rename: random
   extensions: [jpg, jpeg, png, webp]
 
-i18n:
-  default: de
-  locales:
-    - code: de
-      label: Deutsch
-    - code: es
-      label: Español
-
 content:
   - name: events
     label: Veranstaltungen
     type: collection
     path: src/events
     format: yaml-frontmatter
-    i18n:
-      scheme: fields
     filename: "{eventDate}-{primary}.md"
     exclude: [events.11tydata.js]
     subfolders: false
@@ -35,15 +25,29 @@ content:
         required: true
       - name: subtitle
         label: Untertitel
-        type: string
-        localized: true
+        type: object
+        fields:
+          - name: de
+            label: Deutsch
+            type: string
+          - name: es
+            label: Español
+            type: string
       - name: summary
         label: Kurzbeschreibung
         description: "Ein bis zwei kurze Sätze für die Veranstaltungsliste."
-        type: text
-        localized: true
-        options:
-          maxlength: 220
+        type: object
+        fields:
+          - name: de
+            label: Deutsch
+            type: text
+            options:
+              maxlength: 220
+          - name: es
+            label: Español
+            type: text
+            options:
+              maxlength: 220
       - name: organizer
         label: Veranstalter
         type: select
@@ -105,8 +109,14 @@ content:
       - name: imageAlt
         label: Alternativtext zum Bild
         description: "Beschreibe kurz, was das Bild vermittelt. Lass das Feld bei rein dekorativen Bildern leer. Wichtige Angaben eines Plakats gehören auch in die Beschreibung."
-        type: string
-        localized: true
+        type: object
+        fields:
+          - name: de
+            label: Deutsch
+            type: string
+          - name: es
+            label: Español
+            type: string
       - name: ticketUrl
         label: Ticketlink
         description: "Optional. Falls vorhanden, vollständige URL mit https:// eingeben."
@@ -116,20 +126,40 @@ content:
       - name: admission
         label: Eintritt
         description: "Optional. Preise oder Ermässigungen, zum Beispiel CHF 25 · für Mitglieder gratis."
-        type: string
-        localized: true
+        type: object
+        fields:
+          - name: de
+            label: Deutsch
+            type: string
+          - name: es
+            label: Español
+            type: string
       - name: venueLabel
         label: Abweichende Bezeichnung des Veranstaltungsorts
         description: "Optional. Ohne eigene Bezeichnung wird der gemeinsame Veranstaltungsort angezeigt."
-        type: string
-        localized: true
+        type: object
+        fields:
+          - name: de
+            label: Deutsch
+            type: string
+          - name: es
+            label: Español
+            type: string
       - name: eventDescription
         label: Beschreibung
         description: "Die deutsche Beschreibung ist der Haupttext. Eine spanische Beschreibung veröffentlicht für einen kommenden Termin auch eine spanische Detailseite."
-        type: rich-text
-        localized: true
-        options:
-          format: markdown
+        type: object
+        fields:
+          - name: de
+            label: Deutsch
+            type: rich-text
+            options:
+              format: markdown
+          - name: es
+            label: Español
+            type: rich-text
+            options:
+              format: markdown
       - name: body
         label: Bisherige deutsche Beschreibung
         description: "Dieses Feld enthält den bestehenden Text älterer Veranstaltungen. Verwende für neue Veranstaltungen das Feld Beschreibung."
