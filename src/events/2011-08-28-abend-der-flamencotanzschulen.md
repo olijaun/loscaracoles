@@ -8,18 +8,20 @@ doorsTime: "16:00"
 venue: "Kulturhof -Schloss Köniz, Mühlernstr.11,3098 Köniz"
 admission: "CHF 25 · CHF 5 Ermässigung · für Mitglieder gratis"
 legacyId: "136"
+eventDescription:
+  de: |2+
+
+    Ein Abend für alle, die sehen, hören und erleben wollen, was ihre Freunde und Bekannten, Familienmitglieder und flamenco-begeisterten Mitmenschen  vom Flamenco tänzerisch zu erzählen haben und mit welchem Elan und welchem Engagement sie diese Freude an der Flamenco-Kunst auf der  Bühne vertreten...
+
+    Auf der Bühne stehen für einmal nicht professionelle Tänzerinnen und Tänzer, sondern die Schüler der in Bern unterrichtenden Flamencotanzlehrerinnen- und Lehrer. Sie zeigen, was eine Aficionada oder ein Aficionado (FlamencoliebhaberIn) in so und so langer Zeit lernen kann und umsetzen kann. Das Rezept dazu: Spaß an der Freude und Liebe zu Poesie und  Einmaligkeit des Flamenco.
+
+    Kommen Sie und lassen Sie sich verzaubern und anstecken von der Freude (oder dem Schmerz – je nach Thema des Tanzes) des tief-bunten UNESCO-Weltkulturerbes Flamenco, an dessen Kunst-Werk viele Völker der Welt mitgearbeitet haben und mitarbeiten; mitfühlen, mitsingen, mitspielen, mittanzen und weiter kreieren: Vamos Ya!
+
+    ## Mitwirkende
+
+    - Rafael de Huelva (Gesang)
+    - Pedro Navarro (Gesang, Cajon)
+    - Alfredo Palacios (Gitarre)
+    - Richard Haller (Gitarre)
+    - Schülerinnen aus den Flamencotanzschulen
 ---
-
-Ein Abend für alle, die sehen, hören und erleben wollen, was ihre Freunde und Bekannten, Familienmitglieder und flamenco-begeisterten Mitmenschen  vom Flamenco tänzerisch zu erzählen haben und mit welchem Elan und welchem Engagement sie diese Freude an der Flamenco-Kunst auf der  Bühne vertreten...
-
-Auf der Bühne stehen für einmal nicht professionelle Tänzerinnen und Tänzer, sondern die Schüler der in Bern unterrichtenden Flamencotanzlehrerinnen- und Lehrer. Sie zeigen, was eine Aficionada oder ein Aficionado (FlamencoliebhaberIn) in so und so langer Zeit lernen kann und umsetzen kann. Das Rezept dazu: Spaß an der Freude und Liebe zu Poesie und  Einmaligkeit des Flamenco.
-
-Kommen Sie und lassen Sie sich verzaubern und anstecken von der Freude (oder dem Schmerz – je nach Thema des Tanzes) des tief-bunten UNESCO-Weltkulturerbes Flamenco, an dessen Kunst-Werk viele Völker der Welt mitgearbeitet haben und mitarbeiten; mitfühlen, mitsingen, mitspielen, mittanzen und weiter kreieren: Vamos Ya!
-
-## Mitwirkende
-
-- Rafael de Huelva (Gesang)
-- Pedro Navarro (Gesang, Cajon)
-- Alfredo Palacios (Gitarre)
-- Richard Haller (Gitarre)
-- Schülerinnen aus den Flamencotanzschulen

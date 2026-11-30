@@ -9,19 +9,21 @@ endTime: "21:30"
 venue: "ONO Das Kulturlokal"
 image: /media/archive-2025-11-07-flamenco-de-aqui.webp
 imageAlt: "Gesang und Gitarrenbegleitung beim Festivalabend Flamenco de aquí"
+eventDescription:
+  de: |2+
+
+    ## Mitwirkende
+
+    - Isabel Amaya, Tanz
+    - Alicia López, Tanz
+    - Naty Cabrera, Tanz
+    - Juan Granados, Gesang
+    - Alfredo Palacios, Gitarre
+    - Germán «Papu» Gigena, Perkussion
+
+    [Eintrag in der Berner Kulturagenda](https://www.bka.ch/event/2-flamenco-festival-bern-flamenco-de-aqui)
+
+    [Programm im Festivalarchiv](https://www.flamencofestivalbern.ch/archiv/)
+
+    Foto aus dem [Festivalarchiv](https://www.flamencofestivalbern.ch/archiv/)
 ---
-
-## Mitwirkende
-
-- Isabel Amaya, Tanz
-- Alicia López, Tanz
-- Naty Cabrera, Tanz
-- Juan Granados, Gesang
-- Alfredo Palacios, Gitarre
-- Germán «Papu» Gigena, Perkussion
-
-[Eintrag in der Berner Kulturagenda](https://www.bka.ch/event/2-flamenco-festival-bern-flamenco-de-aqui)
-
-[Programm im Festivalarchiv](https://www.flamencofestivalbern.ch/archiv/)
-
-Foto aus dem [Festivalarchiv](https://www.flamencofestivalbern.ch/archiv/)

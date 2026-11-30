@@ -5,10 +5,12 @@ organizer: "Los Caracoles"
 eventDate: "2000-10-21"
 venue: "Musikkeller Dampfzentrale Bern"
 legacyId: "11"
+eventDescription:
+  de: |2+
+
+    ## Mitwirkende
+
+    - Rocío González, Tanz
+    - Rafael Segura, Gesang
+    - Antonio Moreno Cortés, Gitarre
 ---
-
-## Mitwirkende
-
-- Rocío González, Tanz
-- Rafael Segura, Gesang
-- Antonio Moreno Cortés, Gitarre

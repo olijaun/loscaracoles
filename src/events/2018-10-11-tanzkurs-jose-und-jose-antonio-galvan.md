@@ -7,6 +7,8 @@ eventTime: "17:30"
 endDate: "2018-10-14"
 venue: "FlamencoKellerBern"
 address: "Rathausgasse 23, 3011 Bern"
----
+eventDescription:
+  de: |2+
 
-[Ankündigung im archivierten Veranstaltungskalender](https://web.archive.org/web/20180905211252/http://www.loscaracoles.ch/veranstaltungen/weitere.php)
+    [Ankündigung im archivierten Veranstaltungskalender](https://web.archive.org/web/20180905211252/http://www.loscaracoles.ch/veranstaltungen/weitere.php)
+---

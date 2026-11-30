@@ -8,12 +8,14 @@ doorsTime: "20:30"
 venue: "Musikkeller Dampfzentrale"
 admission: "CHF 30 · CHF 5 Ermässigung · für Mitglieder gratis"
 legacyId: "95"
+eventDescription:
+  de: |2+
+
+    "Cortecitas" geboren in Cordoba und aufgewachsen in Puente - Genil. Sänger der Compania von Joaquin Cortes. Gewinner etlicher Preise stellt seine 3 Cd " mi forma de vivir" vor!
+
+    ## Mitwirkende
+
+    - Churro de la Chicuela ( Gesang)
+    - Paco Cortes ( Cajon)
+    - El Macareno ( Gitarre)
 ---
-
-"Cortecitas" geboren in Cordoba und aufgewachsen in Puente - Genil. Sänger der Compania von Joaquin Cortes. Gewinner etlicher Preise stellt seine 3 Cd " mi forma de vivir" vor!
-
-## Mitwirkende
-
-- Churro de la Chicuela ( Gesang)
-- Paco Cortes ( Cajon)
-- El Macareno ( Gitarre)

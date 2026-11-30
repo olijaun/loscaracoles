@@ -5,11 +5,13 @@ organizer: "Los Caracoles"
 eventDate: "2000-11-18"
 venue: "Musikkeller Dampfzentrale Bern"
 legacyId: "9"
+eventDescription:
+  de: |2+
+
+    ## Mitwirkende
+
+    - Ursula Moreno, Tanz
+    - Paco de la Línea, Gesang
+    - Antonio Andrade, Gitarre
+    - David Huertas Bravo, Perkussion
 ---
-
-## Mitwirkende
-
-- Ursula Moreno, Tanz
-- Paco de la Línea, Gesang
-- Antonio Andrade, Gitarre
-- David Huertas Bravo, Perkussion

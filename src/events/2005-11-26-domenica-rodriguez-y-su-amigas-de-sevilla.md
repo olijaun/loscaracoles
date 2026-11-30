@@ -8,10 +8,12 @@ doorsTime: "20:30"
 venue: "Musikkeller Dampfzentrale Bern"
 admission: "CHF 28 · CHF 5 Ermässigung · für Mitglieder gratis"
 legacyId: "67"
+eventDescription:
+  de: |2+
+
+    Weitere Informationen unter www.flamencotacon.ch
+
+    ## Mitwirkende
+
+    - Domenica Rodriguez, Tanz,  Juan Garcia + Richard Haller, Gitarre, Marilo Escalante + Isabel Alvare, Gesang.
 ---
-
-Weitere Informationen unter www.flamencotacon.ch
-
-## Mitwirkende
-
-- Domenica Rodriguez, Tanz,  Juan Garcia + Richard Haller, Gitarre, Marilo Escalante + Isabel Alvare, Gesang.

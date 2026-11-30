@@ -10,6 +10,8 @@ address: "Lorrainestrasse 4, Bern"
 admission: "Kollekte"
 image: /media/archive-2021-10-24-flamencotreffen-mit-yorgos-valiris.webp
 imageAlt: "Yorgos Valiris mit seiner Flamencogitarre"
----
+eventDescription:
+  de: |2+
 
-[Archivierte Veranstaltungsseite](https://web.archive.org/web/20211028203749/https://www.loscaracoles.ch/veranstaltungen/flamencotreffen-mit-yorgos-valiris/)
+    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20211028203749/https://www.loscaracoles.ch/veranstaltungen/flamencotreffen-mit-yorgos-valiris/)
+---

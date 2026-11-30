@@ -8,8 +8,10 @@ doorsTime: "20:30"
 venue: "Musikkeller Dampfzentrale Bern"
 admission: "CHF 28 · CHF 5 Ermässigung · für Mitglieder gratis"
 legacyId: "77"
+eventDescription:
+  de: |2+
+
+    ## Mitwirkende
+
+    - Elena Vicini, (Tanz ) Rafael de Huelva und Alba Guerreo Manzano (Gesang)  Alfredo Palacios, Felipe Jean - Mairet, ( Gitarre )
 ---
-
-## Mitwirkende
-
-- Elena Vicini, (Tanz ) Rafael de Huelva und Alba Guerreo Manzano (Gesang)  Alfredo Palacios, Felipe Jean - Mairet, ( Gitarre )

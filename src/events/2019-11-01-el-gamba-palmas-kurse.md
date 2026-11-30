@@ -10,6 +10,8 @@ venue: "FlamencoKellerBern"
 address: "Rathausgasse 23, 3011 Bern"
 latitude: "46.9484017"
 longitude: "7.4508353"
----
+eventDescription:
+  de: |2+
 
-[Archivierte Veranstaltungsseite](https://web.archive.org/web/20191119225413/https://www.loscaracoles.ch/veranstaltungen/el-gamba-november-2019/)
+    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20191119225413/https://www.loscaracoles.ch/veranstaltungen/el-gamba-november-2019/)
+---

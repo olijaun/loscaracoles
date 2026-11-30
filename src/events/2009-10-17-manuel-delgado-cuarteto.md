@@ -8,16 +8,18 @@ doorsTime: "19:30"
 venue: "Vidmarhallen"
 admission: "CHF 35 · CHF 5 Ermässigung · für Mitglieder gratis"
 legacyId: "118"
+eventDescription:
+  de: |2+
+
+    Endlich nach fünf Jahren ist Manuel Delgado wieder mal unser Gast in der Peña Flamenca Los Caracoles! Wir freuen uns sehr zumal er immer mit sehr guten Künstlern unterwegs ist.
+    Mehr Informationen
+
+    - [www.manuel-delgado.com](<https://www.manuel-delgado.com>)
+
+    ## Mitwirkende
+
+    - Jose Cortes ( Gesang )
+    - Aurelia Vidal (Tanz)
+    - Manuel Delgado ( Gitarre )
+    - Miguel Sanchez ( Perkussion )
 ---
-
-Endlich nach fünf Jahren ist Manuel Delgado wieder mal unser Gast in der Peña Flamenca Los Caracoles! Wir freuen uns sehr zumal er immer mit sehr guten Künstlern unterwegs ist.
-Mehr Informationen
-
-- [www.manuel-delgado.com](<https://www.manuel-delgado.com>)
-
-## Mitwirkende
-
-- Jose Cortes ( Gesang )
-- Aurelia Vidal (Tanz)
-- Manuel Delgado ( Gitarre )
-- Miguel Sanchez ( Perkussion )

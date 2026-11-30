@@ -8,11 +8,13 @@ doorsTime: "20:30"
 venue: "Dampfzentrale Bern"
 admission: "CHF 28 · CHF 5 Ermässigung · für Mitglieder gratis"
 legacyId: "52"
+eventDescription:
+  de: |2+
+
+    Nachdem wegen Terminschwierigkeiten ein bereits seit längerer Zeit geplanter Auftritt im Rahmen unserer Konzertreihe einige Male ins Wasser gefallen ist, hat es diesmal geklappt: Die Gruppe um Ana La China, deren Konzert am Muiskfestival in Freiburg i.U. Furore gemacht hat, kommt zu uns nach Bern! Viel Vergnügen zu diesem Top-Event!
+
+    ## Mitwirkende
+
+    - Ana La China, Tanz, Manuel Carmona (El Huele Bien), Gesang, Etienne Mayerat (Niño de los Alpes), Gitarre
+    - Marta, Perkussion
 ---
-
-Nachdem wegen Terminschwierigkeiten ein bereits seit längerer Zeit geplanter Auftritt im Rahmen unserer Konzertreihe einige Male ins Wasser gefallen ist, hat es diesmal geklappt: Die Gruppe um Ana La China, deren Konzert am Muiskfestival in Freiburg i.U. Furore gemacht hat, kommt zu uns nach Bern! Viel Vergnügen zu diesem Top-Event!
-
-## Mitwirkende
-
-- Ana La China, Tanz, Manuel Carmona (El Huele Bien), Gesang, Etienne Mayerat (Niño de los Alpes), Gitarre
-- Marta, Perkussion

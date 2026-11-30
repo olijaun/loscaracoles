@@ -8,11 +8,13 @@ endTime: "22:00"
 venue: "Mahogany Hall"
 image: /media/archive-2022-04-23-rycardo-moreno-und-ane-carrasco.webp
 imageAlt: "Rycardo Moreno spielt Flamencogitarre"
+eventDescription:
+  de: |2+
+
+    ## Mitwirkende
+
+    - Rycardo Moreno, Gitarre
+    - Ané Carrasco, Perkussion
+
+    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20220128190846/https://www.loscaracoles.ch/veranstaltungen/rycardo-moreno-und-ane-carrasco/)
 ---
-
-## Mitwirkende
-
-- Rycardo Moreno, Gitarre
-- Ané Carrasco, Perkussion
-
-[Archivierte Veranstaltungsseite](https://web.archive.org/web/20220128190846/https://www.loscaracoles.ch/veranstaltungen/rycardo-moreno-und-ane-carrasco/)

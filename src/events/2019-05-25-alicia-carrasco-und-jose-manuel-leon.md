@@ -11,11 +11,13 @@ latitude: "46.9484017"
 longitude: "7.4508353"
 image: /media/archive-2019-05-25-alicia-carrasco-und-jose-manuel-leon.webp
 imageAlt: "Alicia Carrasco und José Manuel León auf der Bühne"
+eventDescription:
+  de: |2+
+
+    ## Mitwirkende
+
+    - Alicia Carrasco, Gesang
+    - José Manuel León, Gitarre
+
+    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20190716024611/https://www.loscaracoles.ch/veranstaltungen/alicia-carrasco-y-jose-manuel-leon/)
 ---
-
-## Mitwirkende
-
-- Alicia Carrasco, Gesang
-- José Manuel León, Gitarre
-
-[Archivierte Veranstaltungsseite](https://web.archive.org/web/20190716024611/https://www.loscaracoles.ch/veranstaltungen/alicia-carrasco-y-jose-manuel-leon/)

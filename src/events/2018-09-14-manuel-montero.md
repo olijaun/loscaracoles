@@ -10,8 +10,10 @@ address: "Zieglerstrasse 26, 3007 Bern"
 admission: "Kollekte"
 image: /media/archive-2018-09-14-manuel-montero.webp
 imageAlt: "Manuel Montero spielt Gitarre auf der Bühne"
+eventDescription:
+  de: |2+
+
+    Am folgenden Tag leitete Manuel Montero an der Lorrainestrasse 4 einen Gitarrenworkshop zu seinem Lehrbuch.
+
+    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20180905212137/http://www.loscaracoles.ch/veranstaltungen/konzert-manuel-montero.php)
 ---
-
-Am folgenden Tag leitete Manuel Montero an der Lorrainestrasse 4 einen Gitarrenworkshop zu seinem Lehrbuch.
-
-[Archivierte Veranstaltungsseite](https://web.archive.org/web/20180905212137/http://www.loscaracoles.ch/veranstaltungen/konzert-manuel-montero.php)

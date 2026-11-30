@@ -8,8 +8,10 @@ doorsTime: "19:30"
 venue: "Saal Restaurant Jardin Bern"
 admission: "CHF 25 · CHF 5 Ermässigung · für Mitglieder gratis"
 legacyId: "73"
+eventDescription:
+  de: |2+
+
+    ## Mitwirkende
+
+    - "Schülerinnen" verschiedener Berner Flamenco - Tanzschulen
 ---
-
-## Mitwirkende
-
-- "Schülerinnen" verschiedener Berner Flamenco - Tanzschulen

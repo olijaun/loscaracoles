@@ -8,6 +8,8 @@ endTime: "22:30"
 venue: "Bern, genauer Veranstaltungsort nicht überliefert"
 image: /media/archive-2020-10-17-el-gamba-und-yorgos-valiris.webp
 imageAlt: "David Morán «El Gamba» klatscht Palmas"
----
+eventDescription:
+  de: |2+
 
-[Archivierte Veranstaltungsseite](https://web.archive.org/web/20200925235038/https://www.loscaracoles.ch/veranstaltungen/el-gamba-und-yorgos-valiris/)
+    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20200925235038/https://www.loscaracoles.ch/veranstaltungen/el-gamba-und-yorgos-valiris/)
+---

@@ -7,11 +7,13 @@ eventTime: "19:00"
 venue: "Escuela de baile Flamenco La Ursula"
 address: "Zieglerstrasse 26, 3007 Bern"
 admission: "CHF 25"
+eventDescription:
+  de: |2+
+
+    Gastgeberinnen: La Ursula & Cristina de Jerez
+
+    „Sevillanas-Disco“ in der Caseta an der Zieglerstrasse ab 19 Uhr, sowie Barbetrieb und zusätzlich zur vollen Stunde Crashkurse. \
+    Wir laden ein mit Flamenokleidung teilzunehmen, selbstverständlich seid ihr auch in Alltagskleidung willkommen. \
+    Unkostenbeitrag: CHF 25.00 \
+    Anmeldung erwünscht: [flamencolaursula@gmail.com](mailto:flamencolaursula@gmail.com)
 ---
-
-Gastgeberinnen: La Ursula & Cristina de Jerez
-
-„Sevillanas-Disco“ in der Caseta an der Zieglerstrasse ab 19 Uhr, sowie Barbetrieb und zusätzlich zur vollen Stunde Crashkurse. \
-Wir laden ein mit Flamenokleidung teilzunehmen, selbstverständlich seid ihr auch in Alltagskleidung willkommen. \
-Unkostenbeitrag: CHF 25.00 \
-Anmeldung erwünscht: [flamencolaursula@gmail.com](mailto:flamencolaursula@gmail.com)

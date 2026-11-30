@@ -9,6 +9,8 @@ venue: "FlamencoKellerBern"
 address: "Rathausgasse 23, 3011 Bern"
 latitude: "46.9484017"
 longitude: "7.4508353"
----
+eventDescription:
+  de: |2+
 
-[Archivierte Veranstaltungsseite](https://web.archive.org/web/20201030105608/https://www.loscaracoles.ch/veranstaltungen/compas-flamenco-workshop-mit-el-gamba-de-jerez/)
+    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20201030105608/https://www.loscaracoles.ch/veranstaltungen/compas-flamenco-workshop-mit-el-gamba-de-jerez/)
+---

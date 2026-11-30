@@ -32,8 +32,8 @@ translations. Both descriptions have a rich-text toolbar and are saved as
 Markdown under `eventDescription.de` and `eventDescription.es`. Enter shared
 details such as the date and ticket link once. A Spanish description publishes
 a Spanish detail page while the event is upcoming. Otherwise, the Spanish
-listing links to the German detail page. Older events can keep their German
-Markdown body under **Bisherige deutsche Beschreibung**.
+listing links to the German detail page. For archived events, use the same German
+description field.
 
 ## GitHub Pages setup
 

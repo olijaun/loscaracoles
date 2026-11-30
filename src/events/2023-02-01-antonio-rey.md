@@ -12,8 +12,10 @@ latitude: "46.9481497"
 longitude: "7.4519649"
 image: /media/archive-2023-02-01-antonio-rey.webp
 imageAlt: "Antonio Rey mit seiner Flamencogitarre"
+eventDescription:
+  de: |2+
+
+    Antonio Rey gastierte mit seiner Flamencogitarre bei Los Caracoles. Für sein Album «Flamenco sin Fronteras» hatte er 2020 einen Latin Grammy erhalten.
+
+    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20230201134045/https://www.loscaracoles.ch/veranstaltungen/antonio-rey/)
 ---
-
-Antonio Rey gastierte mit seiner Flamencogitarre bei Los Caracoles. Für sein Album «Flamenco sin Fronteras» hatte er 2020 einen Latin Grammy erhalten.
-
-[Archivierte Veranstaltungsseite](https://web.archive.org/web/20230201134045/https://www.loscaracoles.ch/veranstaltungen/antonio-rey/)

@@ -7,10 +7,12 @@ eventTime: "20:00"
 venue: "ONO Das Kulturlokal, Bern"
 image: /media/archive-2026-11-06-flamenco-de-aqui.webp
 imageAlt: "Besucherinnen und Besucher vor dem ONO beim Berner Flamenco Festival"
+eventDescription:
+  de: |2+
+
+    Konzert im Rahmen des 3. Berner Flamenco Festivals.
+
+    [Zum Festivalprogramm](https://www.flamencofestivalbern.ch/)
+
+    Foto: Michael Isler. [Festivalarchiv](https://www.flamencofestivalbern.ch/archiv/)
 ---
-
-Konzert im Rahmen des 3. Berner Flamenco Festivals.
-
-[Zum Festivalprogramm](https://www.flamencofestivalbern.ch/)
-
-Foto: Michael Isler. [Festivalarchiv](https://www.flamencofestivalbern.ch/archiv/)

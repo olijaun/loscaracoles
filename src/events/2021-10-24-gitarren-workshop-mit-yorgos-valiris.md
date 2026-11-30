@@ -9,6 +9,8 @@ venue: "Keller an der Lorrainestrasse"
 address: "Lorrainestrasse 4, Bern"
 image: /media/archive-2021-10-24-flamencotreffen-mit-yorgos-valiris.webp
 imageAlt: "Yorgos Valiris mit seiner Flamencogitarre"
----
+eventDescription:
+  de: |2+
 
-[Archivierte Veranstaltungsseite](https://web.archive.org/web/20211028203014/https://www.loscaracoles.ch/veranstaltungen/gitarren-workshop-mit-yorgos-valiris/)
+    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20211028203014/https://www.loscaracoles.ch/veranstaltungen/gitarren-workshop-mit-yorgos-valiris/)
+---

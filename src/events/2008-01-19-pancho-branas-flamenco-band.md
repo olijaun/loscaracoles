@@ -8,13 +8,15 @@ doorsTime: "20:00"
 venue: "Musikkeller Dampfzentrale"
 admission: "CHF 30 · CHF 5 Ermässigung · für Mitglieder gratis"
 legacyId: "93"
+eventDescription:
+  de: |2+
+
+    Pancho Branas ist in Spanien ein gefragter Studiomusiker! Er lebt und arbeitet in Granada und wird speziell für diesen Abend seine Flamencogruppe aus Andalusien mitbringen.
+
+    ## Mitwirkende
+
+    - Pancho Brañas ( Perkussion)
+    - Maria Luisa Ramirez  ( Gesang)
+    - Dolores Susana Tamarit  ( Tanz )
+    - Raul Mannola ( Gitarre )
 ---
-
-Pancho Branas ist in Spanien ein gefragter Studiomusiker! Er lebt und arbeitet in Granada und wird speziell für diesen Abend seine Flamencogruppe aus Andalusien mitbringen.
-
-## Mitwirkende
-
-- Pancho Brañas ( Perkussion)
-- Maria Luisa Ramirez  ( Gesang)
-- Dolores Susana Tamarit  ( Tanz )
-- Raul Mannola ( Gitarre )

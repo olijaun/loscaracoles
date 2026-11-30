@@ -9,14 +9,16 @@ endTime: "21:45"
 venue: "ONO Das Kulturlokal"
 address: "Kramgasse 6, 3011 Bern"
 admission: "CHF 35 · CHF 30 für AHV, IV und Personen in Ausbildung"
+eventDescription:
+  de: |2+
+
+    ## Mitwirkende
+
+    - La Malita, Tanz
+    - Rafael Perea, Gesang
+    - Emiliano Nanni, Gitarre
+
+    [Veranstaltung in der Berner Kulturagenda](https://www.bka.ch/event/la-malita-y-su-cuadro)
+
+    [Ursprünglicher Veranstaltungseintrag auf Eventfrog](https://eventfrog.ch/de/p/konzerte/world-ethno/la-malita-y-su-cuadro-flamenco-7421506196748638108.html)
 ---
-
-## Mitwirkende
-
-- La Malita, Tanz
-- Rafael Perea, Gesang
-- Emiliano Nanni, Gitarre
-
-[Veranstaltung in der Berner Kulturagenda](https://www.bka.ch/event/la-malita-y-su-cuadro)
-
-[Ursprünglicher Veranstaltungseintrag auf Eventfrog](https://eventfrog.ch/de/p/konzerte/world-ethno/la-malita-y-su-cuadro-flamenco-7421506196748638108.html)

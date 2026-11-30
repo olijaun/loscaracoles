@@ -7,6 +7,8 @@ eventTime: "18:00"
 venue: "Lorrainestrasse 4, Bern"
 latitude: "46.9549634"
 longitude: "7.4455585"
----
+eventDescription:
+  de: |2+
 
-[Archivierte Veranstaltungsseite](https://web.archive.org/web/20240613234551/https://www.loscaracoles.ch/veranstaltungen/encuentro-flamenco-los-caracoles/)
+    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20240613234551/https://www.loscaracoles.ch/veranstaltungen/encuentro-flamenco-los-caracoles/)
+---

@@ -13,13 +13,15 @@ latitude: "46.9484017"
 longitude: "7.4508353"
 image: /media/archive-2019-03-21-flamenco-y-mas.webp
 imageAlt: "Musiker auf der Bühne bei Flamenco y más"
+eventDescription:
+  de: |2+
+
+    ## Programm
+
+    - 4. April: Taraf de Berne
+    - 11. April: Larsen Genovese, Nick Perrin, Emre Aydin und Rocío Fernández
+    - 18. April: Regula Küffer, Nick Perrin, Emre Aydin und Rocío Fernández
+    - 25. April: Latin-Perkussionsworkshop mit Ricardo Pérez
+
+    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20190821043618/https://www.loscaracoles.ch/veranstaltungen/flamenco-y-mas-2/)
 ---
-
-## Programm
-
-- 4. April: Taraf de Berne
-- 11. April: Larsen Genovese, Nick Perrin, Emre Aydin und Rocío Fernández
-- 18. April: Regula Küffer, Nick Perrin, Emre Aydin und Rocío Fernández
-- 25. April: Latin-Perkussionsworkshop mit Ricardo Pérez
-
-[Archivierte Veranstaltungsseite](https://web.archive.org/web/20190821043618/https://www.loscaracoles.ch/veranstaltungen/flamenco-y-mas-2/)

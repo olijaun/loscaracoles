@@ -8,10 +8,12 @@ doorsTime: "19:30"
 venue: "Vidmarhallen , Könizstrasse 161, 3097 Bern"
 admission: "CHF 20 · CHF 5 Ermässigung · für Mitglieder gratis"
 legacyId: "98"
+eventDescription:
+  de: |2+
+
+    ## Mitwirkende
+
+    - Susanne Gribi, Anna Ehrhardt, Cornelia Friedli, Ranja Schmid,Fiona Schwerdtel, Astrid Schwerdtel,Rahel Kämpf,Samira Walliser,Anna Lina Müller,Janna Frei,Yelena Nuñez,Laura Grottolo, Maira Nett, Aline Schürch, Anna Shao, Isabel Zeller, Johana Steinmann,Geraldine Walther, Donatella Fiala, Salomé Horber, Seraina Waldis,cinzia salvatore  ( Tanz)
+
+    - Rafael de Huelva,( Gesang) Felipe Jean-Mairet (Gitarre), Alfredo Palacios (Gitarre) Pedro Navarro ( Gesang, Perkussion)
 ---
-
-## Mitwirkende
-
-- Susanne Gribi, Anna Ehrhardt, Cornelia Friedli, Ranja Schmid,Fiona Schwerdtel, Astrid Schwerdtel,Rahel Kämpf,Samira Walliser,Anna Lina Müller,Janna Frei,Yelena Nuñez,Laura Grottolo, Maira Nett, Aline Schürch, Anna Shao, Isabel Zeller, Johana Steinmann,Geraldine Walther, Donatella Fiala, Salomé Horber, Seraina Waldis,cinzia salvatore  ( Tanz)
-
-- Rafael de Huelva,( Gesang) Felipe Jean-Mairet (Gitarre), Alfredo Palacios (Gitarre) Pedro Navarro ( Gesang, Perkussion)

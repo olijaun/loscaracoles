@@ -11,13 +11,15 @@ latitude: "46.9481497"
 longitude: "7.4519649"
 image: /media/archive-2023-04-26-amir-john-haddad-rafael-de-utrera.webp
 imageAlt: "El Amir und Rafael de Utrera bei einem Bühnenauftritt"
+eventDescription:
+  de: |2+
+
+    ## Mitwirkende
+
+    - Amir John Haddad «El Amir», Gitarre
+    - Rafael de Utrera, Gesang
+
+    [▶ El Amir und Rafael de Utrera auf YouTube ansehen](https://www.youtube.com/watch?v=e7xR5fC6cBk)
+
+    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20230330043116/https://www.loscaracoles.ch/veranstaltungen/amir-john-haddad-rafael-de-utrera/)
 ---
-
-## Mitwirkende
-
-- Amir John Haddad «El Amir», Gitarre
-- Rafael de Utrera, Gesang
-
-[▶ El Amir und Rafael de Utrera auf YouTube ansehen](https://www.youtube.com/watch?v=e7xR5fC6cBk)
-
-[Archivierte Veranstaltungsseite](https://web.archive.org/web/20230330043116/https://www.loscaracoles.ch/veranstaltungen/amir-john-haddad-rafael-de-utrera/)

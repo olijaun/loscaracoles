@@ -11,13 +11,15 @@ latitude: "46.9358179"
 longitude: "7.4352708"
 image: /media/archive-2019-03-29-naty-cabrera.webp
 imageAlt: "Naty Cabrera beim Flamencotanz auf der Bühne"
+eventDescription:
+  de: |2+
+
+    ## Mitwirkende
+
+    - Naty Cabrera, Tanz
+    - Isabel Amaya, Gesang
+    - Jesús de Joaquín, Gitarre
+    - Germán «Papu» Gigena, Perkussion
+
+    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20190716015635/https://www.loscaracoles.ch/veranstaltungen/naty-cabrera-2/)
 ---
-
-## Mitwirkende
-
-- Naty Cabrera, Tanz
-- Isabel Amaya, Gesang
-- Jesús de Joaquín, Gitarre
-- Germán «Papu» Gigena, Perkussion
-
-[Archivierte Veranstaltungsseite](https://web.archive.org/web/20190716015635/https://www.loscaracoles.ch/veranstaltungen/naty-cabrera-2/)

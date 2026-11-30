@@ -11,12 +11,14 @@ latitude: "46.9481497"
 longitude: "7.4519649"
 image: /media/archive-2022-03-31-recital-de-cante-flamenco.webp
 imageAlt: "Gruppenbild von Rafael de Huelva, Elena Vicini und Alfredo Palacios in verfremdeten Farben"
+eventDescription:
+  de: |2+
+
+    ## Mitwirkende
+
+    - Rafael de Huelva, Gesang
+    - Elena Vicini, Tanz
+    - Alfredo Palacios, Gitarre
+
+    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20220526204037/https://www.loscaracoles.ch/veranstaltungen/recital-de-cante-flamenco/)
 ---
-
-## Mitwirkende
-
-- Rafael de Huelva, Gesang
-- Elena Vicini, Tanz
-- Alfredo Palacios, Gitarre
-
-[Archivierte Veranstaltungsseite](https://web.archive.org/web/20220526204037/https://www.loscaracoles.ch/veranstaltungen/recital-de-cante-flamenco/)

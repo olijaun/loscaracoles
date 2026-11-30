@@ -6,10 +6,12 @@ eventDate: "2017-03-26"
 eventTime: "12:00"
 venue: "Bubenbergplatz 8, 3011 Bern"
 legacyId: "229"
+eventDescription:
+  de: |2+
+
+    Rhythmus-Training für Tänzerinnen, Gitarristen, Sänger und alle die, die ihr Wissen im Compás, der Palmas-Begleitung und den verschiedenen Palos flamencos vertiefen möchten.
+
+    ## Mitwirkende
+
+    - German Papu, Alfredo Palacios
 ---
-
-Rhythmus-Training für Tänzerinnen, Gitarristen, Sänger und alle die, die ihr Wissen im Compás, der Palmas-Begleitung und den verschiedenen Palos flamencos vertiefen möchten.
-
-## Mitwirkende
-
-- German Papu, Alfredo Palacios

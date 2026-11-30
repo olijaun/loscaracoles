@@ -7,14 +7,16 @@ eventTime: "21:00"
 venue: "Flamencokeller Münstergasse 39 Bern"
 admission: "CHF 10 · für Mitglieder gratis"
 legacyId: "54"
+eventDescription:
+  de: |2+
+
+    Münstergasse
+
+    ## Mitwirkende
+
+    - Es spielen Musiker der Berner Flamencoszene!
+
+    ## Weitere Hinweise
+
+    Der Anlass findet im alten Los Caracoles Keller statt, Münstergasse 39.
 ---
-
-Münstergasse
-
-## Mitwirkende
-
-- Es spielen Musiker der Berner Flamencoszene!
-
-## Weitere Hinweise
-
-Der Anlass findet im alten Los Caracoles Keller statt, Münstergasse 39.

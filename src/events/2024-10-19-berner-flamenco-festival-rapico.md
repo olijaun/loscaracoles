@@ -9,14 +9,16 @@ endTime: "22:00"
 venue: "ONO Das Kulturlokal"
 image: /media/archive-2024-10-18-berner-flamenco-festival-eroeffnung.webp
 imageAlt: "Logo des Berner Flamenco Festivals"
+eventDescription:
+  de: |2+
+
+    ## Mitwirkende
+
+    - José Carmona «Rapico», Tanz
+    - Enrique Bermúdez «Piculabe», Gesang
+    - Carlos Jiménez, Gitarre
+
+    [Eintrag in der Berner Kulturagenda](https://www.bka.ch/event/1-flamenco-festival-bern-1)
+
+    [Programm im Festivalarchiv](https://www.flamencofestivalbern.ch/archiv/)
 ---
-
-## Mitwirkende
-
-- José Carmona «Rapico», Tanz
-- Enrique Bermúdez «Piculabe», Gesang
-- Carlos Jiménez, Gitarre
-
-[Eintrag in der Berner Kulturagenda](https://www.bka.ch/event/1-flamenco-festival-bern-1)
-
-[Programm im Festivalarchiv](https://www.flamencofestivalbern.ch/archiv/)

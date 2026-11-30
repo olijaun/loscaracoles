@@ -92,11 +92,10 @@ layout: base.liquid
     </div>
     <div class="wrap detail-content">
       <div class="concert-body">
-        {% assign germanDescription = eventDescription.de | strip %}
-        {% if lang != "es" and germanDescription != empty %}
-          {{ eventDescription.de | renderContent: "md" }}
-        {% else %}
+        {% if lang == "es" %}
           {{ content }}
+        {% elsif eventDescription.de %}
+          {{ eventDescription.de | renderContent: "md" }}
         {% endif %}
         {% if showTickets %}
           <p><a class="button copper" href="{{ ticketUrl | escape }}">{{ labels.tickets }}</a></p>

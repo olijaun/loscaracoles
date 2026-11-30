@@ -8,14 +8,16 @@ eventTime: "21:30"
 doorsTime: "21:00"
 admission: "CHF 25 · CHF 5 Ermässigung · für Mitglieder gratis"
 legacyId: "2"
+eventDescription:
+  de: |2+
+
+    Carmen de Torres bringt eine Portion von der im November noch warmen andalusischen Sonne ins sandstein-graugrüne, neblige Bern.
+
+    ## Mitwirkende
+
+    - Carmen de Torres, Tanz
+    - Manuela Kämpf, Tanz
+    - Rafael de Huelva, Gesang
+    - José Luis Silva "El Morito", Gitarre
+    - Ricardo Espinosa, Perkussion
 ---
-
-Carmen de Torres bringt eine Portion von der im November noch warmen andalusischen Sonne ins sandstein-graugrüne, neblige Bern.
-
-## Mitwirkende
-
-- Carmen de Torres, Tanz
-- Manuela Kämpf, Tanz
-- Rafael de Huelva, Gesang
-- José Luis Silva "El Morito", Gitarre
-- Ricardo Espinosa, Perkussion

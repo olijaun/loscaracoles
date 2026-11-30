@@ -162,13 +162,6 @@ content:
             type: rich-text
             options:
               format: markdown
-      - name: body
-        label: Bisherige deutsche Beschreibung
-        description: "Dieses Feld enthält den bestehenden Text älterer Veranstaltungen. Verwende für neue Veranstaltungen das Feld Beschreibung."
-        type: rich-text
-        options:
-          format: markdown
-          media: false
 
 actions:
   - name: publish-site

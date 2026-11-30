@@ -11,13 +11,15 @@ latitude: "46.9358179"
 longitude: "7.4352708"
 image: /media/archive-2019-12-21-navidad-flamenca.webp
 imageAlt: "Das Ensemble der Navidad Flamenca 2019"
+eventDescription:
+  de: |2+
+
+    ## Mitwirkende
+
+    - Alicia López und Rocío Fernández, Tanz
+    - Rafael de Huelva, Gesang
+    - Nick Perrin und Alfredo Palacios, Gitarre
+    - Regula Küffer, Flöte
+
+    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20191119235758/https://www.loscaracoles.ch/veranstaltungen/navidad-flamenca/)
 ---
-
-## Mitwirkende
-
-- Alicia López und Rocío Fernández, Tanz
-- Rafael de Huelva, Gesang
-- Nick Perrin und Alfredo Palacios, Gitarre
-- Regula Küffer, Flöte
-
-[Archivierte Veranstaltungsseite](https://web.archive.org/web/20191119235758/https://www.loscaracoles.ch/veranstaltungen/navidad-flamenca/)

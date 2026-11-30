@@ -8,11 +8,13 @@ doorsTime: "20:30"
 venue: "Musikkeller Dampfzentrale"
 admission: "CHF 30 · CHF 5 Ermässigung · für Mitglieder gratis"
 legacyId: "94"
+eventDescription:
+  de: |2+
+
+    ## Mitwirkende
+
+    - Sylvia und Antonio Perujo ( Tanz)
+    - Manuel Carmona " El huele bien" ( Gesang)
+    - Etien Mayerat "El Niño de los Alpes"(Gitarre )
+    - Alfredo Palacios ( Gitarre )
 ---
-
-## Mitwirkende
-
-- Sylvia und Antonio Perujo ( Tanz)
-- Manuel Carmona " El huele bien" ( Gesang)
-- Etien Mayerat "El Niño de los Alpes"(Gitarre )
-- Alfredo Palacios ( Gitarre )

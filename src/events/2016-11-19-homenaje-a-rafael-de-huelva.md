@@ -10,11 +10,13 @@ admission: "CHF 25 · CHF 5 Ermässigung · für Mitglieder CHF 15"
 legacyId: "211"
 image: /media/archive-2016-11-19-homenaje-a-rafael-de-huelva.webp
 imageAlt: "Mitwirkende bei der Hommage an Rafael de Huelva"
+eventDescription:
+  de: |2+
+
+    ## Mitwirkende
+
+    - Mariano Martin, Elena Vicini, Isabel Amaya, Antonio Perujo, Sylvia Perujo, Jorge San Telmo, Leonor Moro, Ricardo Espinosa, Natividad Herrerias, Rafael de Huelva, Francisca Badertscher, Vera Kisters, Amaya Kollbrunner, Jürg Gerster, Felipe Jean-Mairet, Franzisk Badertscher, Rocio de Flores, Alicia Lopez, Rafael Segura und mehr.
+    - Organisation: Los Caracoles, Jürg Gerster, Jose Sanchez, Philippe Jean-Mairet, Alfredo Palacios
+
+    Foto aus dem Vereinsarchiv
 ---
-
-## Mitwirkende
-
-- Mariano Martin, Elena Vicini, Isabel Amaya, Antonio Perujo, Sylvia Perujo, Jorge San Telmo, Leonor Moro, Ricardo Espinosa, Natividad Herrerias, Rafael de Huelva, Francisca Badertscher, Vera Kisters, Amaya Kollbrunner, Jürg Gerster, Felipe Jean-Mairet, Franzisk Badertscher, Rocio de Flores, Alicia Lopez, Rafael Segura und mehr.
-- Organisation: Los Caracoles, Jürg Gerster, Jose Sanchez, Philippe Jean-Mairet, Alfredo Palacios
-
-Foto aus dem Vereinsarchiv

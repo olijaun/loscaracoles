@@ -7,18 +7,20 @@ eventTime: "20:00"
 venue: "Keller an der Lorrainestrasse"
 address: "Lorrainestrasse 4, 3013 Bern"
 admission: "Kollekte"
+eventDescription:
+  de: |2+
+
+    Ab 18:30 Getränke & Snacks \
+    Anmeldung erwünscht, \
+    aber nicht erfordelich, Kollekte \
+    vorstand@loscaracoles.ch
+
+    ## Mitwirkende
+
+    - Livio Gianola, Gitarre
+    - Oscar de los Reyes, Tanz
+    - Francesco Perrota, Perkussion
+    - Stefano Lanza, Querflöte
+
+    [Konzertkalender von Alfredo Palacios](https://www.alfredopalacios.ch/flamenco-konzerte/)
 ---
-
-Ab 18:30 Getränke & Snacks \
-Anmeldung erwünscht, \
-aber nicht erfordelich, Kollekte \
-vorstand@loscaracoles.ch
-
-## Mitwirkende
-
-- Livio Gianola, Gitarre
-- Oscar de los Reyes, Tanz
-- Francesco Perrota, Perkussion
-- Stefano Lanza, Querflöte
-
-[Konzertkalender von Alfredo Palacios](https://www.alfredopalacios.ch/flamenco-konzerte/)

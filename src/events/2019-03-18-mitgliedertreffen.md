@@ -7,6 +7,8 @@ eventTime: "19:00"
 venue: "Keller an der Lorrainestrasse"
 address: "Lorrainestrasse 4, 3013 Bern"
 admission: "Eintritt frei"
----
+eventDescription:
+  de: |2+
 
-[Archivierte Veranstaltungsseite](https://web.archive.org/web/20190716024436/https://www.loscaracoles.ch/veranstaltungen/mitgliedertreffen/)
+    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20190716024436/https://www.loscaracoles.ch/veranstaltungen/mitgliedertreffen/)
+---

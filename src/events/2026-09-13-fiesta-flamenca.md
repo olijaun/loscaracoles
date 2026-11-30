@@ -6,15 +6,17 @@ eventDate: "2026-09-13"
 eventTime: "17:00"
 venue: "Kulturhof Schloss Köniz"
 address: "Muhlernstrasse 11, 3098 Köniz"
+eventDescription:
+  de: |2+
+
+    Reine Flamenco-Leidenschaft mit dem Flamenco Studio Manuela (Kinder, Jugendliche und Erwachsene). Ein energiegeladener Abend voller andalusischer Rhythmen, ausdrucksstarkem Tanz mit Fächern und Tüchern sowie Live-Musik von Nick Perrin (Gitarre) und Mariana Marín (Gesang). \
+    Lasst euch von der Emotion des Flamencos mitreissen!
+
+    Tickets: [www.kulturhof.ch](https://www.kulturhof.ch)
+
+    ## Mitwirkende
+
+    - Flamenco Studio Manuela, Tanz
+    - Nick Perrin, Gitarre
+    - Mariana Marín, Gesang
 ---
-
-Reine Flamenco-Leidenschaft mit dem Flamenco Studio Manuela (Kinder, Jugendliche und Erwachsene). Ein energiegeladener Abend voller andalusischer Rhythmen, ausdrucksstarkem Tanz mit Fächern und Tüchern sowie Live-Musik von Nick Perrin (Gitarre) und Mariana Marín (Gesang). \
-Lasst euch von der Emotion des Flamencos mitreissen!
-
-Tickets: [www.kulturhof.ch](https://www.kulturhof.ch)
-
-## Mitwirkende
-
-- Flamenco Studio Manuela, Tanz
-- Nick Perrin, Gitarre
-- Mariana Marín, Gesang

@@ -5,6 +5,8 @@ organizer: "Los Caracoles"
 eventDate: "2020-04-18"
 eventTime: "20:00"
 venue: "Online über Jitsi"
----
+eventDescription:
+  de: |2+
 
-[Archivierte Veranstaltungsseite](https://web.archive.org/web/20200924134901/https://www.loscaracoles.ch/veranstaltungen/online-vivencias/)
+    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20200924134901/https://www.loscaracoles.ch/veranstaltungen/online-vivencias/)
+---

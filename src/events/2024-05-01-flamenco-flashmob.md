@@ -6,6 +6,8 @@ eventDate: "2024-05-01"
 eventTime: "21:00"
 endTime: "21:30"
 venue: "Grosse Halle Reitschule"
----
+eventDescription:
+  de: |2+
 
-[Archivierte Veranstaltungsseite](https://web.archive.org/web/20240422104232/https://www.loscaracoles.ch/veranstaltungen/tanzfest-flamenco-encuentro-flamenco-flashmob/)
+    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20240422104232/https://www.loscaracoles.ch/veranstaltungen/tanzfest-flamenco-encuentro-flamenco-flashmob/)
+---
