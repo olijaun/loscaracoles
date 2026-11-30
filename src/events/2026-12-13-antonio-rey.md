@@ -33,10 +33,6 @@ eventDescription:
     Seine Musik ist tief in der Flamenco-Tradition verwurzelt, geht aber immer wieder neue Wege. Kraftvolle Rhythmen treffen auf gefühlvolle Melodien, traditionelle Klänge auf moderne Harmonien und Einflüsse aus dem Jazz.
 
     Lass dich von seiner Musik mitreissen und erlebe einen unvergesslichen Abend mit einem der grossen Meister der modernen Flamenco-Gitarre!
-
-    **Beispiel:** [Tickets auf Eventfrog](https://eventfrog.ch/antonio-rey)
-
-    ![Archivbild zum Antonio-Rey-Konzert vom 1. Februar 2023](/media/events/archive-2023-02-01-antonio-rey.webp)
   es: |
     Antonio Rey es uno de los guitarristas flamencos más destacados de su generación. Nacido en Madrid en 1981, el músico y compositor ha conquistado al público internacional con su técnica, su creatividad y su pasión por el flamenco. En 2020 y 2024 recibió el Latin Grammy al mejor álbum de música flamenca.
 
@@ -45,8 +41,4 @@ eventDescription:
     Su música está arraigada en la tradición flamenca y explora nuevos caminos. Los ritmos intensos se mezclan con melodías llenas de sentimiento, armonías modernas e influencias del jazz.
 
     Ven a disfrutar de una noche con uno de los grandes maestros de la guitarra flamenca actual.
-
-    **Ejemplo:** [Entradas en Eventfrog](https://eventfrog.ch/antonio-rey)
-
-    ![Imagen de archivo del concierto de Antonio Rey del 1 de febrero de 2023](/media/events/archive-2023-02-01-antonio-rey.webp)
 ---
