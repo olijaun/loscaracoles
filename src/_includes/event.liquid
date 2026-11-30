@@ -11,22 +11,22 @@ layout: base.liquid
   <article>
     <div class="detail-intro event-header">
       <div class="wrap event-intro">
-        <div class="event-intro-nav">
-          {% if isPast %}
-            <a class="back-link" href="{{ "/archiv/" | localePath: lang | url }}">{{ labels.eventArchiveLink }}</a>
-          {% else %}
-            <a class="back-link" href="{{ "/events/" | localePath: lang | url }}">{{ labels.events }}</a>
-          {% endif %}
-          {% if organizer and organizer != empty %}
-            <p class="label">{% if organizer == "Fremdveranstaltung" %}{{ labels.externalEvent }}{% else %}{{ organizer | escape }}{% endif %}</p>
-          {% endif %}
-        </div>
-        <h1>{{ title | escape }}</h1>
-        {% if subtitle and subtitle != empty %}
-          <p class="event-subtitle">{{ subtitle | escape }}</p>
-        {% endif %}
         <div class="event-intro-details{% if image and image != empty %} detail-intro-grid{% if imageLayout == "wide" %} event-intro-wide-image{% endif %}{% endif %}">
           <div class="event-intro-copy">
+            <div class="event-intro-nav">
+              {% if isPast %}
+                <a class="back-link" href="{{ "/archiv/" | localePath: lang | url }}">{{ labels.eventArchiveLink }}</a>
+              {% else %}
+                <a class="back-link" href="{{ "/events/" | localePath: lang | url }}">{{ labels.events }}</a>
+              {% endif %}
+              {% if organizer and organizer != empty %}
+                <p class="label">{% if organizer == "Fremdveranstaltung" %}{{ labels.externalEvent }}{% else %}{{ organizer | escape }}{% endif %}</p>
+              {% endif %}
+            </div>
+            <h1>{{ title | escape }}</h1>
+            {% if subtitle and subtitle != empty %}
+              <p class="event-subtitle">{{ subtitle | escape }}</p>
+            {% endif %}
             <dl class="event-facts">
               <div class="event-fact-wide event-fact-date">
                 <dt>{{ labels.date }}</dt>
