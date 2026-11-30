@@ -84,23 +84,31 @@ content:
         description: "Uhrzeit in Bern, zum Beispiel 18:30"
         type: string
         pattern: '^([01][0-9]|2[0-3]):[0-5][0-9]$'
+      - name: venueRef
+        label: Gespeicherter Veranstaltungsort
+        description: "Optional. Bei einer Auswahl werden Name, Adresse und Kartenposition des gespeicherten Orts verwendet."
+        type: reference
+        options:
+          collection: venues
+          value: "{path}"
+          label: "{primary}"
       - name: venue
-        label: Veranstaltungsort
+        label: Veranstaltungsort (manuell)
+        description: "Ausfüllen, wenn kein gespeicherter Veranstaltungsort ausgewählt ist."
         type: string
-        required: true
       - name: address
         label: Adresse
-        description: "Strasse, Hausnummer, PLZ und Ort. Für Schweizer Adressen wird die Karte automatisch gefunden."
+        description: "Für einen manuellen Veranstaltungsort. Strasse, Hausnummer, PLZ und Ort."
         type: string
       - name: latitude
         label: Breitengrad für die Karte
-        description: "Optional. Beide Koordinaten eingeben, um die Kartenposition festzulegen."
+        description: "Optional für einen manuellen Veranstaltungsort. Beide Koordinaten eingeben."
         required: false
         type: string
         pattern: '^(-?[0-9]+(\.[0-9]+)?)?$'
       - name: longitude
         label: Längengrad für die Karte
-        description: "Optional. Beide Koordinaten eingeben, um die Kartenposition festzulegen."
+        description: "Optional für einen manuellen Veranstaltungsort. Beide Koordinaten eingeben."
         required: false
         type: string
         pattern: '^(-?[0-9]+(\.[0-9]+)?)?$'
@@ -149,6 +157,17 @@ content:
           - name: es
             label: Español
             type: string
+      - name: directions
+        label: Anreisehinweise
+        description: "Optional. Zum Beispiel Tram- oder Bushaltestelle, Fussweg oder Eingang."
+        type: object
+        fields:
+          - name: de
+            label: Deutsch
+            type: text
+          - name: es
+            label: Español
+            type: text
       - name: eventDescription
         label: Beschreibung
         description: "Die deutsche Beschreibung ist der Haupttext. Eine spanische Beschreibung veröffentlicht für einen kommenden Termin auch eine spanische Detailseite."
@@ -166,6 +185,51 @@ content:
             options:
               format: markdown
               path: src/media/events
+
+  - name: venues
+    label: Veranstaltungsorte
+    type: collection
+    path: src/_data/venues
+    format: json
+    filename: "{primary}.json"
+    subfolders: false
+    view:
+      primary: name
+      fields: [name, address]
+    fields:
+      - name: name
+        label: Name
+        type: string
+        required: true
+      - name: nameEs
+        label: Spanischer Name
+        type: string
+      - name: address
+        label: Adresse
+        type: string
+        required: true
+      - name: latitude
+        label: Breitengrad
+        description: "Optional. Beide Koordinaten eingeben, um die Kartenposition festzulegen."
+        type: string
+        pattern: '^(-?[0-9]+(\.[0-9]+)?)?$'
+      - name: longitude
+        label: Längengrad
+        description: "Optional. Beide Koordinaten eingeben, um die Kartenposition festzulegen."
+        type: string
+        pattern: '^(-?[0-9]+(\.[0-9]+)?)?$'
+
+      - name: directions
+        label: Anreisehinweise
+        description: "Optionale Standardhinweise für Veranstaltungen an diesem Ort."
+        type: object
+        fields:
+          - name: de
+            label: Deutsch
+            type: text
+          - name: es
+            label: Español
+            type: text
 
 actions:
   - name: publish-site

@@ -63,7 +63,12 @@ A manual workflow run can refresh the site and archive whenever needed.
 3. Select **Veranstaltungen**, create an entry, fill out the form and save. The save
    commits a Markdown file and triggers a site build.
 
-Enter the event date and venue. Start time, end time, end date, image, and ticket
+Enter the event date and select **Gespeicherter Veranstaltungsort**, or enter a
+venue and address manually. Add reusable locations under **Veranstaltungsorte**.
+An event that references a saved venue uses its current address and map
+coordinates. Keep the venue filename stable because it identifies the record.
+
+Start time, end time, end date, image, and ticket
 link are optional. Use 24-hour times such as `20:00`. For a multi-day event, fill
 in the end date. Add alt text if the image conveys information.
 

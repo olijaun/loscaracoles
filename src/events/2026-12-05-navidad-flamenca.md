@@ -11,8 +11,7 @@ eventDate: "2026-12-05"
 doorsTime: "19:00"
 eventTime: "20:00"
 endTime: "22:30"
-venue: "Sous Soul"
-address: "Spitalgasse 4, 3011 Bern"
+venueRef: src/_data/venues/sous-soul.json
 admission:
   de: "Normal CHF 36.90 · KulturLegi CHF 25.45 · SoliTicket CHF 47.30"
   es: "General CHF 36.90 · KulturLegi CHF 25.45 · Entrada solidaria CHF 47.30"

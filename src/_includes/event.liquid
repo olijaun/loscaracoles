@@ -1,6 +1,7 @@
 ---
 layout: base.liquid
 ---
+{% assign location = event.data.eventLocation | default: eventLocation | localizeEventLocation: lang %}
 {% assign labels = i18n[lang] | default: i18n.de %}
 {% assign localizedSubtitle = subtitle | localizedText: lang %}
 {% assign localizedAdmission = admission | localizedText: lang %}
@@ -61,16 +62,16 @@ layout: base.liquid
               <div class="event-fact-wide event-fact-venue">
                 <dt>{{ labels.venue }}</dt>
                 <dd>
-                  {{ venue | escape }}
-                  {% if address and address != empty %}
-                    <span class="event-address">{{ address | escape }}</span>
+                  {{ location.venue | escape }}
+                  {% if location.address and location.address != empty %}
+                    <span class="event-address">{{ location.address | escape }}</span>
                   {% endif %}
                 </dd>
               </div>
               {% if organizer and organizer != empty %}
                 <div class="event-fact-wide">
                   <dt>{{ labels.eventOrganizer }}</dt>
-                  <dd>{% if organizer == "Fremdveranstaltung" %}{{ labels.externalEvent }}{% else %}{{ organizer | escape }}{% endif %}</dd>
+                  <dd>{{ organizer | organizerLabel: labels.externalEvent | escape }}</dd>
                 </div>
               {% endif %}
               {% if localizedAdmission and localizedAdmission != empty %}

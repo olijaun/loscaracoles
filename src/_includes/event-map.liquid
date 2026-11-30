@@ -1,24 +1,28 @@
 {% assign labels = i18n[lang] | default: i18n.de %}
-{% assign mapLatitude = latitude %}
-{% assign mapLongitude = longitude %}
+{% assign mapLatitude = location.latitude %}
+{% assign mapLongitude = location.longitude %}
 {% if mapLatitude == nil or mapLongitude == nil or mapLatitude == empty or mapLongitude == empty %}
-  {% assign location = address | lookupAddress %}
-  {% assign mapLatitude = location.latitude %}
-  {% assign mapLongitude = location.longitude %}
+  {% assign geocoded = location.address | lookupAddress %}
+  {% assign mapLatitude = geocoded.latitude %}
+  {% assign mapLongitude = geocoded.longitude %}
 {% endif %}
 {% assign hasMap = false %}
 {% if mapLatitude and mapLongitude and mapLatitude != empty and mapLongitude != empty %}
   {% assign hasMap = true %}
 {% endif %}
-{% assign directionsAddress = address | default: "" %}
-{% if directionsAddress != empty or hasMap %}
+{% assign directionsAddress = location.address | default: "" %}
+{% assign arrivalText = location.directions | default: "" %}
+{% if directionsAddress != empty or hasMap or arrivalText != empty %}
   <section class="concert-map" aria-labelledby="anreise">
     <h2 id="anreise">{{ labels.directions }}</h2>
-    {% assign directionsVenue = venue | default: "" %}
+    {% if arrivalText != empty %}
+      <p>{{ arrivalText | escape | newline_to_br }}</p>
+    {% endif %}
+    {% assign directionsVenue = location.venue | default: "" %}
     {% if directionsVenue != empty or directionsAddress != empty %}
       <p>
-        {% if venue and venue != empty %}<strong>{{ venue | escape }}</strong>{% endif %}
-        {% if address and address != empty %}<span class="event-address">{{ address | escape }}</span>{% endif %}
+        {% if directionsVenue != empty %}<strong>{{ directionsVenue | escape }}</strong>{% endif %}
+        {% if directionsAddress != empty %}<span class="event-address">{{ directionsAddress | escape }}</span>{% endif %}
       </p>
     {% endif %}
     {% if hasMap %}
@@ -30,15 +34,15 @@
         <button class="map-link" type="button" hidden>{{ labels.showMap }}</button>
         <p data-map-notice hidden>{{ labels.mapNotice }}</p>
         <template>
-          <iframe title="OpenStreetMap: {{ venue | escape }}" referrerpolicy="no-referrer"
+          <iframe title="OpenStreetMap: {{ directionsVenue | escape }}" referrerpolicy="no-referrer"
             src="https://www.openstreetmap.org/export/embed.html?bbox={{ west }},{{ south }},{{ east }},{{ north }}&amp;layer=mapnik&amp;marker={{ mapLatitude | escape }},{{ mapLongitude | escape }}"></iframe>
         </template>
       </div>
       <script type="module" src="{{ "/assets/event-map.js" | url }}"></script>
       <p><a href="https://www.openstreetmap.org/?mlat={{ mapLatitude | escape }}&amp;mlon={{ mapLongitude | escape }}#map=17/{{ mapLatitude | escape }}/{{ mapLongitude | escape }}">{{ labels.mapLink }}</a>
         · <a href="https://www.openstreetmap.org/copyright">{{ labels.mapCredit }}</a></p>
-    {% else %}
-      <p><a href="https://www.openstreetmap.org/search?query={{ address | url_encode }}">{{ labels.mapSearch }}</a></p>
+    {% elsif directionsAddress != empty %}
+      <p><a href="https://www.openstreetmap.org/search?query={{ directionsAddress | url_encode }}">{{ labels.mapSearch }}</a></p>
     {% endif %}
   </section>
 {% endif %}

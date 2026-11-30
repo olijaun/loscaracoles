@@ -6,8 +6,6 @@ subtitle:
 summary:
   de: "Der zweifache Latin-Grammy-Gewinner Antonio Rey verbindet virtuose Flamenco-Gitarre mit traditionellen Klängen und Einflüssen aus dem Jazz."
   es: "Antonio Rey, ganador de dos premios Latin Grammy, combina el virtuosismo de la guitarra flamenca con sonidos tradicionales e influencias del jazz."
-venueLabel:
-  es: "Aula del PROGR"
 organizer: Los Caracoles
 eventDate: "2026-12-13"
 eventTime: "19:00"
@@ -16,10 +14,7 @@ doorsTime: "18:30"
 admission:
   de: "CHF 40 für Mitglieder · CHF 45 für Nichtmitglieder"
   es: "CHF 40 para socios · CHF 45 para no socios"
-venue: "Aula im PROGR"
-address: "Waisenhausplatz 30, 3011 Bern"
-latitude: "46.95036"
-longitude: "7.44385"
+venueRef: src/_data/venues/progr-aula.json
 image: /media/events/antonio-rey.webp
 imageAlt:
   de: Antonio Rey

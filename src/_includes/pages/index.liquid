@@ -1,6 +1,6 @@
 {% assign labels = i18n[lang] | default: i18n.de %}
 {% assign copy = labels.pages.index %}
-  <main id="inhalt">
+  <main id="inhalt" class="home">
     <section class="hero" aria-labelledby="intro">
       <div class="wrap hero-inner">
         <p class="label">Peña Flamenca Los Caracoles</p>
@@ -33,7 +33,7 @@
           <div class="actions">
             <a class="button dark" href="{{ "/mitgliedschaft/" | localePath: lang | url }}">{{ copy.joinAction }}</a>
           </div>
-          <p class="volunteer-note">{{ copy.volunteerIntro }} <a class="text-link" href="mailto:vorstand@loscaracoles.ch?subject={{ copy.volunteerSubject | url_encode | replace: '+', '%20' }}">{{ copy.volunteerAction }}</a></p>
+          <p class="volunteer-note">{{ copy.volunteerIntro }} <a class="text-link" href="mailto:{{ contact.boardEmail | escape }}?subject={{ copy.volunteerSubject | url_encode | replace: '+', '%20' }}">{{ copy.volunteerAction }}</a></p>
         </div>
         <figure class="section-photo">
           <img src="{{ "/assets/mitmachen-vivencias.webp" | url }}" alt="{{ copy.joinPhotoAlt }}" width="800" height="615" loading="lazy" decoding="async">

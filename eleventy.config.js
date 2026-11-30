@@ -2,7 +2,8 @@ import { EleventyRenderPlugin } from "@11ty/eleventy";
 import { lookupAddress } from "./lib/address-map.js";
 import { bernDate } from "./src/assets/concert-date.js";
 import { eventDates, formatEventDate, sortEvents } from "./lib/events.js";
-import { eventText, hasSpanishEvent, localizedText, localePath } from "./lib/localization.js";
+import { eventText, hasSpanishEvent, localizedText, localePath, organizerLabel } from "./lib/localization.js";
+import { localizeEventLocation } from "./lib/venues.js";
 
 export default function (config) {
   config.addPlugin(EleventyRenderPlugin);
@@ -28,6 +29,8 @@ export default function (config) {
   config.addFilter("eventDates", eventDates);
   config.addFilter("localePath", localePath);
   config.addFilter("eventText", eventText);
+  config.addFilter("localizeEventLocation", localizeEventLocation);
+  config.addFilter("organizerLabel", organizerLabel);
   config.addFilter("localizedText", localizedText);
   config.addFilter("hasSpanishEvent", hasSpanishEvent);
 

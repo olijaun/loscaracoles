@@ -1,0 +1,11 @@
+{
+  "name": "Aula im PROGR",
+  "nameEs": "Aula del PROGR",
+  "address": "Waisenhausplatz 30, 3011 Bern",
+  "latitude": "46.95036",
+  "longitude": "7.44385",
+  "directions": {
+    "de": "Vom Bahnhof Bern erreichst du den PROGR zu Fuss in etwa fünf Minuten. Der Zugang zur Aula führt über den Innenhof.",
+    "es": "Desde la estación de Berna se llega al PROGR en unos cinco minutos a pie. Se accede al Aula por el patio interior."
+  }
+}

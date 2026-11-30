@@ -115,9 +115,46 @@ nav a:hover, nav a:focus-visible { color: var(--copper-light); text-decoration: 
 .hero-inner { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; min-height: 30rem; padding-block: 3rem; }
 .label { margin: 0 0 1rem; font-size: .875rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
 .hero .label { color: var(--copper-light); }
-h1, h2, h3 { font-family: var(--serif); font-weight: 600; margin: 0; text-wrap: balance; }
-h1 { font-size: clamp(2.4rem, 1.8rem + 3vw, 4.75rem); line-height: 1.1; letter-spacing: -.025em; }
-h1 em { color: var(--copper-light); }
+/* Headings and their layout-specific variants */
+h1, h2, h3 {
+  font-family: var(--serif);
+  font-weight: 600;
+  margin: 0;
+  text-wrap: balance;
+}
+h1 {
+  --page-title-size: clamp(2.25rem, 1.65rem + 2.9vw, 4.25rem);
+  font-size: var(--page-title-size);
+  line-height: 1.1;
+  letter-spacing: -.025em;
+}
+h2 {
+  font-size: clamp(1.65rem, 1.4rem + 1vw, 2.5rem);
+  line-height: 1.15;
+  letter-spacing: -.015em;
+}
+h3 {
+  font-size: clamp(1.4rem, 1.2rem + .8vw, 2rem);
+  line-height: 1.2;
+  letter-spacing: -.01em;
+  margin-bottom: 1.3rem;
+}
+
+.hero h1 { font-size: clamp(2.4rem, 1.8rem + 3vw, 4.75rem); }
+.hero h1 em { color: var(--copper-light); }
+.home h2 { font-size: clamp(1.85rem, 1.45rem + 1.6vw, 3rem); }
+.event-intro h1 { hyphens: auto; }
+.membership-intro-copy h1 { font-size: min(var(--page-title-size), 13cqi); }
+.section-photo-copy h2, .concert-body h2 { margin-bottom: .65em; }
+.membership h3 { margin: 2rem 0 .6rem; }
+
+.event-title {
+  font-size: clamp(1.35rem, 1.15rem + .7vw, 1.8rem);
+  line-height: 1.2;
+  letter-spacing: normal;
+  margin: 0 0 .35rem;
+}
+
 .intro { max-inline-size: 36ch; font-size: inherit; margin: 1.6rem 0 1.75rem; }
 .button { display: inline-block; padding: .8rem 1.2rem; font-weight: 700; text-decoration: none; }
 .copper { color: var(--paper); background: var(--copper); }
@@ -126,15 +163,12 @@ h1 em { color: var(--copper-light); }
 .dark:hover { background: var(--wine); }
 .program, .club, .join { padding-block: clamp(3rem, 7vw, 6.5rem); }
 .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-bottom: 1.8rem; flex-wrap: wrap; }
-h2, .event-cards h1 { font-size: clamp(1.85rem, 1.45rem + 1.6vw, 3rem); line-height: 1.15; letter-spacing: -.015em; }
-h3 { font-size: clamp(1.5rem, 1.25rem + 1vw, 2.2rem); line-height: 1.2; letter-spacing: -.01em; margin-bottom: 1.3rem; }
 .text-link { font-weight: 700; }
 .club { background: var(--ink); color: var(--paper); }
 .club .label { color: var(--copper-light); }
 .club-grid { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 2.5rem; }
 .section-with-photo { gap: clamp(1.75rem, 5vw, 5rem); }
 .section-photo-copy { max-inline-size: 52ch; }
-.section-photo-copy h2 { margin-bottom: .65em; }
 .section-photo { margin: 0; min-inline-size: 0; }
 .section-photo img, .detail-intro-photo {
   display: block;
@@ -180,7 +214,6 @@ nav a[aria-current="page"] { color: var(--copper-light); text-decoration: underl
 .milestones dt { font: 600 1.85rem var(--serif); color: var(--copper-light); margin-bottom: .35rem; }
 .milestones dd, .board dd { margin: 0; }
 .detail-grid { display: grid; grid-template-columns: minmax(0, 2fr) minmax(15rem, 1fr); align-items: start; gap: clamp(2rem, 6vw, 5rem); padding-block-end: clamp(3rem, 7vw, 6rem); }
-.detail-grid h2 { font-size: clamp(1.65rem, 1.4rem + 1vw, 2.5rem); }
 .detail-story section + section { margin-top: 2.75rem; }
 .artist-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: .4rem 1.5rem; padding-left: 1.15rem; }
 .club-info { background: var(--sand); padding: clamp(1.4rem, 3vw, 2.5rem); }
@@ -198,13 +231,8 @@ nav a[aria-current="page"] { color: var(--copper-light); text-decoration: underl
 .concert-body > :first-child { margin-block-start: 0; }
 .detail-intro-grid { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); align-items: start; gap: clamp(1.5rem, 5vw, 4rem); }
 .membership-intro-copy { container-type: inline-size; }
-.membership-intro-copy h1 { font-size: min(clamp(2.4rem, 1.8rem + 3vw, 4.75rem), 13cqi); }
 .detail-intro-grid + .milestones { margin-top: 2.5rem; }
 .event-intro-copy > .back-link { margin-bottom: 1.1rem; font-size: 1rem; }
-.event-intro h1 {
-  font-size: clamp(2.25rem, 1.65rem + 2.9vw, 4.25rem);
-  hyphens: auto;
-}
 .event-intro-details { gap: clamp(1.4rem, 4vw, 3rem); }
 .event-intro-details:not(.detail-intro-grid) { max-inline-size: 45rem; }
 .event-intro-copy { min-inline-size: 0; }
@@ -243,10 +271,8 @@ nav a[aria-current="page"] { color: var(--copper-light); text-decoration: underl
 }
 
 .concert-map { margin-top: 2.5rem; }
-.concert-map h2 { font-size: clamp(1.65rem, 1.4rem + 1vw, 2.5rem); margin-bottom: 1rem; }
 .concert-map iframe { display: block; width: 100%; height: clamp(16rem, 45vw, 23rem); border: 1px solid var(--divider); }
 
-.membership h3 { font-size: clamp(1.55rem, 3vw, 2.3rem); margin: 2rem 0 .6rem; }
 
 .newsletter-form { display: grid; gap: .75rem; }
 .newsletter-form label { display: block; font-weight: 700; }
@@ -263,7 +289,6 @@ nav a[aria-current="page"] { color: var(--copper-light); text-decoration: underl
 .newsletter-honeypot { position: absolute; left: -5000px; width: 1px; }
 
 .flamenco-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1.25rem; }
-.flamenco-links h2 { font-size: clamp(1.6rem, 3.2vw, 2.35rem); }
 .flamenco-links ul { margin: 1rem 0 0; padding-inline-start: 1.15rem; overflow-wrap: anywhere; }
 .flamenco-links li + li { margin-top: .45rem; }
 
@@ -420,12 +445,6 @@ main > .event-cards:first-child { padding-block-start: clamp(2.25rem, 4.5vw, 4re
 .event-copy {
   grid-row: 3;
   padding: .55rem clamp(1rem, 2.5vw, 1.5rem) 1.4rem;
-}
-.event-title {
-  font-size: clamp(1.35rem, 1.15rem + .7vw, 1.8rem);
-  line-height: 1.2;
-  letter-spacing: normal;
-  margin: 0 0 .35rem;
 }
 
 /* A cached listing can contain hidden past events. Count only visible cards. */
