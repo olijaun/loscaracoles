@@ -200,17 +200,7 @@ nav a[aria-current="page"] { color: var(--copper-light); text-decoration: underl
 .membership-intro-copy { container-type: inline-size; }
 .membership-intro-copy h1 { font-size: min(clamp(2.4rem, 1.8rem + 3vw, 4.75rem), 13cqi); }
 .detail-intro-grid + .milestones { margin-top: 2.5rem; }
-.event-intro-nav {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: .35rem 1.25rem;
-  margin-bottom: 1.1rem;
-}
-.event-intro-nav :is(.back-link, .label) { margin: 0; }
-.event-intro-nav .back-link { font-size: 1rem; }
-.event-intro-nav .label { color: var(--copper-light); }
+.event-intro-copy > .back-link { margin-bottom: 1.1rem; font-size: 1rem; }
 .event-intro h1 {
   font-size: clamp(2.25rem, 1.65rem + 2.9vw, 4.25rem);
   hyphens: auto;
@@ -250,7 +240,6 @@ nav a[aria-current="page"] { color: var(--copper-light); text-decoration: underl
 }
 @media (max-width: 48rem) {
   .detail-intro-grid { grid-template-columns: 1fr; }
-  .event-intro-nav { justify-content: flex-start; }
 }
 
 .concert-map { margin-top: 2.5rem; }

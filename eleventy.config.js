@@ -2,7 +2,7 @@ import { EleventyRenderPlugin } from "@11ty/eleventy";
 import { lookupAddress } from "./lib/address-map.js";
 import { bernDate } from "./src/assets/concert-date.js";
 import { eventDates, formatEventDate, sortEvents } from "./lib/events.js";
-import { eventText, localePath } from "./lib/localization.js";
+import { eventText, hasSpanishEvent, localizedText, localePath } from "./lib/localization.js";
 
 export default function (config) {
   config.addPlugin(EleventyRenderPlugin);
@@ -11,9 +11,12 @@ export default function (config) {
   config.addGlobalData("buildDate", () => bernDate());
 
   config.addCollection("concerts", (api) => sortEvents(api.getFilteredByTag("concert")));
-  config.addCollection("spanishEvents", (api) =>
-    sortEvents(api.getFilteredByTag("concert").filter(({ data }) => data.bodyEs?.trim()))
-  );
+  config.addCollection("spanishEvents", (api) => {
+    const today = bernDate();
+    return sortEvents(api.getFilteredByTag("concert")).filter(({ data, lastDate }) =>
+      hasSpanishEvent(data.eventDescription, lastDate, today)
+    );
+  });
 
   config.addFilter("upcoming", (concerts, today) =>
     concerts.filter((concert) => concert.lastDate >= today)
@@ -25,6 +28,8 @@ export default function (config) {
   config.addFilter("eventDates", eventDates);
   config.addFilter("localePath", localePath);
   config.addFilter("eventText", eventText);
+  config.addFilter("localizedText", localizedText);
+  config.addFilter("hasSpanishEvent", hasSpanishEvent);
 
   return {
     dir: { input: "src", output: "_site" },

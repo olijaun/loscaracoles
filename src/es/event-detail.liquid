@@ -27,4 +27,4 @@ eleventyComputed:
   imageLayout: "{{ event.data.imageLayout }}"
   imageAlt: "{{ event.data | eventText: 'imageAlt', 'es' }}"
 ---
-{{ event.data.bodyEs | renderContent: "md" }}
+{{ event.data.eventDescription.es | renderContent: "md" }}

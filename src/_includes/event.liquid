@@ -2,6 +2,9 @@
 layout: base.liquid
 ---
 {% assign labels = i18n[lang] | default: i18n.de %}
+{% assign localizedSubtitle = subtitle | localizedText: lang %}
+{% assign localizedAdmission = admission | localizedText: lang %}
+{% assign localizedImageAlt = imageAlt | localizedText: lang %}
 {% assign dates = eventDate | eventDates: endDate %}
 {% assign isPast = false %}
 {% if dates.last < buildDate %}{% assign isPast = true %}{% endif %}
@@ -13,19 +16,14 @@ layout: base.liquid
       <div class="wrap event-intro">
         <div class="event-intro-details{% if image and image != empty %} detail-intro-grid{% if imageLayout == "wide" %} event-intro-wide-image{% endif %}{% endif %}">
           <div class="event-intro-copy">
-            <div class="event-intro-nav">
-              {% if isPast %}
-                <a class="back-link" href="{{ "/archiv/" | localePath: lang | url }}">{{ labels.eventArchiveLink }}</a>
-              {% else %}
-                <a class="back-link" href="{{ "/events/" | localePath: lang | url }}">{{ labels.events }}</a>
-              {% endif %}
-              {% if organizer and organizer != empty %}
-                <p class="label">{% if organizer == "Fremdveranstaltung" %}{{ labels.externalEvent }}{% else %}{{ organizer | escape }}{% endif %}</p>
-              {% endif %}
-            </div>
+            {% if isPast %}
+              <a class="back-link" href="{{ "/archiv/" | localePath: lang | url }}">{{ labels.eventArchiveLink }}</a>
+            {% else %}
+              <a class="back-link" href="{{ "/events/" | localePath: lang | url }}">{{ labels.events }}</a>
+            {% endif %}
             <h1>{{ title | escape }}</h1>
-            {% if subtitle and subtitle != empty %}
-              <p class="event-subtitle">{{ subtitle | escape }}</p>
+            {% if localizedSubtitle and localizedSubtitle != empty %}
+              <p class="event-subtitle">{{ localizedSubtitle | escape }}</p>
             {% endif %}
             <dl class="event-facts">
               <div class="event-fact-wide event-fact-date">
@@ -69,10 +67,16 @@ layout: base.liquid
                   {% endif %}
                 </dd>
               </div>
-              {% if admission and admission != empty %}
+              {% if organizer and organizer != empty %}
+                <div class="event-fact-wide">
+                  <dt>{{ labels.eventOrganizer }}</dt>
+                  <dd>{% if organizer == "Fremdveranstaltung" %}{{ labels.externalEvent }}{% else %}{{ organizer | escape }}{% endif %}</dd>
+                </div>
+              {% endif %}
+              {% if localizedAdmission and localizedAdmission != empty %}
                 <div class="event-fact-wide">
                   <dt>{{ labels.admission }}</dt>
-                  <dd>{{ admission | escape | replace: "CHF ", "CHF&nbsp;" }}</dd>
+                  <dd>{{ localizedAdmission | escape | replace: "CHF ", "CHF&nbsp;" }}</dd>
                 </div>
               {% endif %}
             </dl>
@@ -81,14 +85,19 @@ layout: base.liquid
             {% endif %}
           </div>
           {% if image and image != empty %}
-            <img class="concert-image" src="{{ image | url | escape }}" alt="{{ imageAlt | default: "" | escape }}">
+            <img class="concert-image" src="{{ image | url | escape }}" alt="{{ localizedImageAlt | default: "" | escape }}">
           {% endif %}
         </div>
       </div>
     </div>
     <div class="wrap detail-content">
       <div class="concert-body">
-        {{ content }}
+        {% assign germanDescription = eventDescription.de | strip %}
+        {% if lang != "es" and germanDescription != empty %}
+          {{ eventDescription.de | renderContent: "md" }}
+        {% else %}
+          {{ content }}
+        {% endif %}
         {% if showTickets %}
           <p><a class="button copper" href="{{ ticketUrl | escape }}">{{ labels.tickets }}</a></p>
         {% endif %}

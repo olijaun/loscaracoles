@@ -8,13 +8,12 @@
 {% endif %}
 {% assign hasTranslation = true %}
 {% if eventDate and lang != "es" %}
-  {% assign spanishBody = bodyEs | strip %}
-  {% if spanishBody == empty %}{% assign hasTranslation = false %}{% endif %}
+  {% assign dates = eventDate | eventDates: endDate %}
+  {% assign hasTranslation = eventDescription | hasSpanishEvent: dates.last, buildDate %}
 {% endif %}
 {% if hasTranslation %}
   {% assign alternatePath = page.url | localePath: alternateLang | url %}
 {% else %}
-  {% assign dates = eventDate | eventDates: endDate %}
   {% if dates.last < buildDate %}
     {% assign alternatePath = "/es/archiv/" | url %}
   {% else %}
@@ -26,8 +25,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  {% capture eventDescription %}{% if eventDate %}{{ title }} {{ labels.datePreposition }} {{ eventDate | concertDate: lang }}{% if venue %} · {{ venue }}{% endif %}. {{ labels.eventDescription }}{% endif %}{% endcapture %}
-  {% assign pageDescription = description | default: eventDescription | default: labels.siteDescription %}
+  {% capture eventDescriptionFallback %}{% if eventDate %}{{ title }} {{ labels.datePreposition }} {{ eventDate | concertDate: lang }}{% if venue %} · {{ venue }}{% endif %}. {{ labels.eventDescription }}{% endif %}{% endcapture %}
+  {% assign shareImageAlt = imageAlt | localizedText: lang %}
+  {% assign pageDescription = description | default: eventDescriptionFallback | default: labels.siteDescription %}
   {% capture pageTitle %}{{ title }} · Los Caracoles{% endcapture %}
   <meta name="description" content="{{ pageDescription | escape }}">
   <meta name="theme-color" content="#301713">
@@ -53,12 +53,12 @@
     <meta property="og:description" content="{{ pageDescription | escape }}">
     <meta property="og:url" content="{{ publicUrl | escape }}">
     <meta property="og:image" content="{{ shareImage | escape }}">
-    {% if imageAlt %}
-      <meta property="og:image:alt" content="{{ imageAlt | escape }}">
+    {% if shareImageAlt %}
+      <meta property="og:image:alt" content="{{ shareImageAlt | escape }}">
     {% endif %}
     <meta name="twitter:card" content="summary_large_image">
   {% endif %}
-  <link rel="stylesheet" href="{{ "/assets/style.css" | url }}?v=shared-header-gap">
+  <link rel="stylesheet" href="{{ "/assets/style.css" | url }}?v=event-organizer-label">
   {% if page.url == "/" or page.url == "/es/" %}
     <link rel="preload" as="image" href="{{ "/assets/guitarra-mobile.webp" | url }}" media="(max-width: 760px)" fetchpriority="high">
     <link rel="preload" as="image" href="{{ "/assets/guitarra.webp" | url }}" media="(width > 760px)" fetchpriority="high">

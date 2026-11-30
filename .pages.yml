@@ -4,12 +4,22 @@ media:
   rename: random
   extensions: [jpg, jpeg, png, webp]
 
+i18n:
+  default: de
+  locales:
+    - code: de
+      label: Deutsch
+    - code: es
+      label: Español
+
 content:
   - name: events
     label: Veranstaltungen
     type: collection
     path: src/events
     format: yaml-frontmatter
+    i18n:
+      scheme: fields
     filename: "{eventDate}-{primary}.md"
     exclude: [events.11tydata.js]
     subfolders: false
@@ -23,11 +33,15 @@ content:
         label: Veranstaltungstitel
         type: string
         required: true
+      - name: subtitle
+        label: Untertitel
+        type: string
+        localized: true
       - name: summary
         label: Kurzbeschreibung
         description: "Ein bis zwei kurze Sätze für die Veranstaltungsliste."
         type: text
-        required: true
+        localized: true
         options:
           maxlength: 220
       - name: organizer
@@ -92,6 +106,7 @@ content:
         label: Alternativtext zum Bild
         description: "Beschreibe kurz, was das Bild vermittelt. Lass das Feld bei rein dekorativen Bildern leer. Wichtige Angaben eines Plakats gehören auch in die Beschreibung."
         type: string
+        localized: true
       - name: ticketUrl
         label: Ticketlink
         description: "Optional. Falls vorhanden, vollständige URL mit https:// eingeben."
@@ -102,30 +117,23 @@ content:
         label: Eintritt
         description: "Optional. Preise oder Ermässigungen, zum Beispiel CHF 25 · für Mitglieder gratis."
         type: string
-      - name: titleEs
-        label: Spanischer Titel
-        description: "Optional. Leer lassen, wenn der Titel in beiden Sprachen gleich ist."
+        localized: true
+      - name: venueLabel
+        label: Abweichende Bezeichnung des Veranstaltungsorts
+        description: "Optional. Ohne eigene Bezeichnung wird der gemeinsame Veranstaltungsort angezeigt."
         type: string
-      - name: summaryEs
-        label: Spanische Kurzbeschreibung
-        type: text
-      - name: venueEs
-        label: Spanische Bezeichnung des Veranstaltungsorts
-        type: string
-      - name: admissionEs
-        label: Spanische Eintrittsinformationen
-        type: string
-      - name: imageAltEs
-        label: Spanischer Alternativtext zum Bild
-        type: string
-      - name: bodyEs
-        label: Spanische Beschreibung
-        description: "Optional. Markdown. Wenn dieses Feld ausgefüllt ist, wird eine spanische Detailseite veröffentlicht."
-        type: text
-      - name: body
+        localized: true
+      - name: eventDescription
         label: Beschreibung
+        description: "Die deutsche Beschreibung ist der Haupttext. Eine spanische Beschreibung veröffentlicht für einen kommenden Termin auch eine spanische Detailseite."
         type: rich-text
-        required: true
+        localized: true
+        options:
+          format: markdown
+      - name: body
+        label: Bisherige deutsche Beschreibung
+        description: "Dieses Feld enthält den bestehenden Text älterer Veranstaltungen. Verwende für neue Veranstaltungen das Feld Beschreibung."
+        type: rich-text
         options:
           format: markdown
           media: false

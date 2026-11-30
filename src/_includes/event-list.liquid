@@ -5,8 +5,8 @@
   {% for concert in events %}
     {% assign cardLang = lang %}
     {% if lang == "es" %}
-      {% assign spanishBody = concert.data.bodyEs | strip %}
-      {% if spanishBody == empty %}{% assign cardLang = "de" %}{% endif %}
+      {% assign hasSpanish = concert.data.eventDescription | hasSpanishEvent: concert.lastDate, buildDate %}
+      {% unless hasSpanish %}{% assign cardLang = "de" %}{% endunless %}
     {% endif %}
     {% assign eventUrl = concert.url | localePath: cardLang | url %}
     {% assign eventTitle = concert.data | eventText: "title", cardLang | escape %}
