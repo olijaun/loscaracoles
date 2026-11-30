@@ -8,11 +8,15 @@
       {% assign spanishBody = concert.data.bodyEs | strip %}
       {% if spanishBody == empty %}{% assign cardLang = "de" %}{% endif %}
     {% endif %}
+    {% assign eventUrl = concert.url | localePath: cardLang | url %}
+    {% assign eventTitle = concert.data | eventText: "title", cardLang | escape %}
     {% assign localizedSummary = concert.data | eventText: "summary", cardLang %}
     <li{% if upcoming %} data-concert-date="{{ concert.lastDate }}"{% endif %}>
       <div class="event-cover">
         {% if concert.data.image and concert.data.image != empty %}
-          <img src="{{ concert.data.image | url | escape }}" alt="{{ concert.data | eventText: "imageAlt", lang | default: "" | escape }}" loading="lazy" decoding="async">
+          <a class="event-cover-link" href="{{ eventUrl }}"{% if lang == "es" and cardLang == "de" %} hreflang="de-CH" lang="de-CH"{% endif %} aria-label="{{ eventTitle }}">
+            <img src="{{ concert.data.image | url | escape }}" alt="{{ concert.data | eventText: "imageAlt", lang | default: "" | escape }}" loading="lazy" decoding="async">
+          </a>
         {% endif %}
         <time datetime="{{ concert.eventDate }}">
           <svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align: -.125em">
@@ -34,7 +38,7 @@
       {% endif %}
       <div class="event-copy"{% if lang == "es" and cardLang == "de" %} lang="de-CH"{% endif %}>
         <{{ eventHeading }} class="event-title">
-          <a href="{{ concert.url | localePath: cardLang | url }}"{% if lang == "es" and cardLang == "de" %} hreflang="de-CH"{% endif %}>{{ concert.data | eventText: "title", cardLang | escape }}</a>
+          <a href="{{ eventUrl }}"{% if lang == "es" and cardLang == "de" %} hreflang="de-CH"{% endif %}>{{ eventTitle }}</a>
         </{{ eventHeading }}>
         <span class="event-meta">{{ concert.data | eventText: "venue", lang | escape }}{% if concert.data.eventTime and concert.data.eventTime != empty %} · {{ concert.data.eventTime | escape }}{% if labels.timeSuffix != empty %}&nbsp;{{ labels.timeSuffix }}{% endif %}{% endif %}</span>
         {% if localizedSummary and localizedSummary != empty %}
