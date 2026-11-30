@@ -20,7 +20,7 @@ venue: "Aula im PROGR"
 address: "Waisenhausplatz 30, 3011 Bern"
 latitude: "46.95036"
 longitude: "7.44385"
-image: /assets/antonio-rey.webp
+image: /media/antonio-rey.webp
 imageAlt:
   de: Antonio Rey
 ticketUrl: https://eventfrog.ch/antonio-rey
