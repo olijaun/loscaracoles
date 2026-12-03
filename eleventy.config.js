@@ -30,6 +30,19 @@ export default function (config) {
     concerts.filter((concert) => concert.lastDate >= today)
   );
   config.addFilter("past", pastEvents);
+  config.addFilter("archiveSearchJson", (events) => JSON.stringify(events.map((event) => {
+    const { data, eventDate, url } = event;
+    const { venue, address } = localizeEventLocation(data.eventLocation) ?? {};
+    return {
+      url: url.replace(/^\//, ""),
+      date: eventDate,
+      title: eventText(data, "title", "de"),
+      venue,
+      address,
+      summary: eventText(data, "summary", "de"),
+      description: data.eventDescription?.de?.replace(/\]\(<?https?:[^)]+\)/gi, "]"),
+    };
+  })));
   config.addFilter("archiveYearIndex", (events, pageSize) => {
     const links = new Map();
     const starts = {};

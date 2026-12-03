@@ -228,6 +228,14 @@ nav a[aria-current="page"] { color: var(--copper-light); text-decoration: underl
 
 .archive-link { display: inline-block; margin-top: 1.5rem; }
 .archive-pagination { margin-top: 1.5rem; }
+.archive-search:not([hidden]) { display: flex; flex-wrap: wrap; align-items: end; gap: .75rem; margin-bottom: 1.25rem; }
+.archive-search label { display: grid; gap: .25rem; font-weight: 600; }
+.archive-search label:first-child { flex: 1 1 15rem; }
+.archive-search :is(input, select) { min-height: 2.75rem; width: 100%; padding: .5rem; font: inherit; }
+[data-archive-search-results] ul { padding-inline-start: 1.25rem; }
+[data-archive-search-results] li + li { margin-top: .65rem; }
+[data-archive-search-results] a { font-weight: 700; }
+.archive-search-meta { display: block; font-size: 1rem; }
 .archive-years { gap: 0 1rem; margin-bottom: 1rem; }
 :is(.archive-years, .archive-pagination) a { text-decoration: underline; }
 .concert-body, .detail-story { max-inline-size: 65ch; }

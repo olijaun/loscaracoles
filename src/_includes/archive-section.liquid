@@ -13,25 +13,30 @@
         <p>Las reseñas de los eventos pasados están disponibles en alemán.</p>
       {% endif %}
       {% if events.size > 0 %}
-        <nav class="archive-years" aria-label="{{ labels.archiveYears }}">
-          {% for entry in archiveIndex.links %}
-            <a href="{{ pagination.hrefs[entry.page] | url }}#{{ entry.id }}">{{ entry.year }}</a>
-          {% endfor %}
-        </nav>
-        {% include "event-list.liquid" %}
-      {% else %}
-        <p>{{ labels.noPast }}</p>
+        {% include "archive-search.liquid" %}
       {% endif %}
-      {% if pagination.href.previous or pagination.href.next %}
-        <nav class="archive-pagination" aria-label="{{ labels.archive }}">
-          {% if pagination.href.previous %}
-            <a rel="prev" href="{{ pagination.href.previous | url }}">{{ labels.archivePrevious }}</a>
-          {% endif %}
-          {% if pagination.href.next %}
-            <a rel="next" href="{{ pagination.href.next | url }}">{{ labels.archiveNext }}</a>
-          {% endif %}
-        </nav>
-      {% endif %}
+      <div data-archive-browse>
+        {% if events.size > 0 %}
+          <nav class="archive-years" aria-label="{{ labels.archiveYears }}">
+            {% for entry in archiveIndex.links %}
+              <a href="{{ pagination.hrefs[entry.page] | url }}#{{ entry.id }}">{{ entry.year }}</a>
+            {% endfor %}
+          </nav>
+          {% include "event-list.liquid" %}
+        {% else %}
+          <p>{{ labels.noPast }}</p>
+        {% endif %}
+        {% if pagination.href.previous or pagination.href.next %}
+          <nav class="archive-pagination" aria-label="{{ labels.archive }}">
+            {% if pagination.href.previous %}
+              <a rel="prev" href="{{ pagination.href.previous | url }}">{{ labels.archivePrevious }}</a>
+            {% endif %}
+            {% if pagination.href.next %}
+              <a rel="next" href="{{ pagination.href.next | url }}">{{ labels.archiveNext }}</a>
+            {% endif %}
+          </nav>
+        {% endif %}
+      </div>
     </div>
   </section>
 </main>

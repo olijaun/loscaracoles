@@ -1,0 +1,26 @@
+<form class="archive-search" role="search" aria-label="{{ labels.archiveSearch }}" data-archive-search data-index="{{ "/archive-search.json" | url }}" hidden>
+  <label>
+    {{ labels.archiveSearch }}
+    <input name="query" type="search" placeholder="{{ labels.archiveSearchPlaceholder }}">
+  </label>
+  <label>
+    {{ labels.archiveSearchYear }}
+    <select name="year">
+      <option value="">{{ labels.archiveAllYears }}</option>
+      {% for entry in archiveIndex.links %}
+        <option value="{{ entry.year }}">{{ entry.year }}</option>
+      {% endfor %}
+    </select>
+  </label>
+  <button class="button dark" type="submit">{{ labels.archiveSearchButton }}</button>
+</form>
+<p data-archive-search-status role="status"
+  data-loading="{{ labels.archiveSearchLoading }}"
+  data-empty="{{ labels.archiveSearchEmpty }}"
+  data-error="{{ labels.archiveSearchError }}"
+  data-count="{{ labels.archiveSearchCount }}" hidden></p>
+<div data-archive-search-results hidden>
+  <ul></ul>
+  <button class="button dark" type="button" hidden>{{ labels.archiveSearchMore }}</button>
+</div>
+<script type="module" src="{{ "/assets/archive-search.js" | url }}"></script>
