@@ -7,7 +7,10 @@ eventTime: "21:30"
 endTime: "22:30"
 venue: "Grosse Halle Reitschule"
 eventDescription:
-  de: |2+
+  de: |
+    Mehr Infos zum Anlass unter:
+
+    www.flamencoencuentro.ch
 
     [Archivierte Veranstaltungsseite](https://web.archive.org/web/20240422102510/https://www.loscaracoles.ch/veranstaltungen/tanzfest-encuentro-flamenco-flamencoshow/)
 ---

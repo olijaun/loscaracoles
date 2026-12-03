@@ -8,7 +8,12 @@ venue: "Lorrainestrasse 4, Bern"
 latitude: "46.9549634"
 longitude: "7.4455585"
 eventDescription:
-  de: |2+
+  de: |
+    Los Caracoles lädt alle FlamencoliebhaberInnen zum sommerlichen Outdoor-Flamencotreffen ein!
+
+    Grill – Konzert – gemütliches Zusammensein
+
+    Safe the date -> Details folgen
 
     [Archivierte Veranstaltungsseite](https://web.archive.org/web/20240613234551/https://www.loscaracoles.ch/veranstaltungen/encuentro-flamenco-los-caracoles/)
 ---

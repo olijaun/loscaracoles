@@ -14,7 +14,18 @@ longitude: "7.4508353"
 image: /media/events/archive-2019-03-21-flamenco-y-mas.webp
 imageAlt: "Musiker auf der Bühne bei Flamenco y más"
 eventDescription:
-  de: |2+
+  de: |
+    Konzerte im FlamencokellerBern, Rathausgasse 23
+
+    Eintritt frei, Kollekte
+
+    **4.4.2019: Taraf de Berne**
+
+    **11.4.2019: Larsen Genovese, Nick Perrin, Emre Aydin, Rocío Fernández**
+
+    **18.4.2019: Regula Küffer, Nick Perrin, Emre Aydin, Rocío Fernández**
+
+    **25.4.2019: Latin-Perkussionsworkshop mit Ricardo Pérez**
 
     ## Programm
 

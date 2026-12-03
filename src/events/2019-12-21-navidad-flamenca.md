@@ -12,7 +12,18 @@ longitude: "7.4352708"
 image: /media/events/archive-2019-12-21-navidad-flamenca.webp
 imageAlt: "Das Ensemble der Navidad Flamenca 2019"
 eventDescription:
-  de: |2+
+  de: |
+    **Navidad Flamenca**\
+     **Flamencozauber und heimelige Weihnachtsstimmung.**
+
+    Alicia López (Tanz)\
+     Rocío Fernández (Tanz)\
+     Rafael de Huelva (Gesang)\
+     Nick Perrin (Gitarre)\
+     Alfredo Palacios (Gitarre)\
+     Regula Küffer (Flöte)
+
+    **Reservationen:** [flamencogitarre-unterricht.ch/flamenco-show/navidad-flamenca/](<https://www.flamencogitarre-unterricht.ch/flamenco-show/navidad-flamenca/>)
 
     ## Mitwirkende
 

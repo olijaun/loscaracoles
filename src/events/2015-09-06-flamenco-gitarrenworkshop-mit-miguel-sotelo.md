@@ -7,4 +7,7 @@ eventTime: "13:00"
 venue: "Taller Flamenco, Rathausgasse 34, 3011 Bern"
 admission: "für Mitglieder CHF 90"
 legacyId: "181"
+eventDescription:
+  de: |
+    [INFO / ANMELDUNG](https://www.flamencogitarre-unterricht.ch)
 ---

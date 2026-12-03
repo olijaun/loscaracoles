@@ -8,7 +8,8 @@ venue: "Kulturhof Schloss Köniz"
 image: /media/events/archive-2022-09-11-flamencoshow-fiesta-flamenca.webp
 imageAlt: "Werbebild zur Fiesta Flamenca mit Tänzerin und Kulturhof-Logo"
 eventDescription:
-  de: |2+
+  de: |
+    Zusammen mit den beiden hervorragenden Musikern Nick Perrin (Gitarre) und Mariana Marin (Gesang) legen die Schülerinnen und Schüler des Flamenco Studio Manuela eine farbige Tanzshow voller spannenden Rhythmen auf das Schlossschüür-Parkett. Wehende Flamencokleider, authentische Musik und rassige Choreografien sorgen für Spanien-Feeling pur. Ein Augen- und Ohrenschmaus! Olé y hasta pronto!
 
     ## Mitwirkende
 

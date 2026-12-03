@@ -13,5 +13,24 @@ longitude: "7.4508353"
 eventDescription:
   de: |2+
 
+    Konzerte im FlamencokellerBern, Rathausgasse 23. Jeweils donnerstags 20.30. Eintritt frei, Kollekte.
+
+    ## 9.5.2019
+
+    Colectivo Flamenco mit Mato Saavedra (Gesang), Franziska Badertscher, Ladina Bucher, Alicia López und Rocío Fernández (Tanz).
+
+    ## 16.5.2019
+
+    Colectivo Flamenco mit Mato Saavedra (Gesang), Alicia López und Rocío Fernández (Tanz).
+
+    ## 13.6.2019
+
+    KUEFFERPERRINSCHIAVANOGIGENA
+
+    - Regula Küffer, Flöte
+    - Nick Perrin, Gitarre
+    - Antonio Schiavano, Bass
+    - Germán Papu Gigena, Perkussion
+
     [Archivierte Veranstaltungsseite](https://web.archive.org/web/20190716015643/https://www.loscaracoles.ch/veranstaltungen/flamenco-y-mas-3/)
 ---
