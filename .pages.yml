@@ -129,6 +129,11 @@ content:
           - name: es
             label: Español
             type: string
+      - name: instagramUrl
+        label: Instagram-Beitrag
+        description: "Optional. Link zu einem öffentlichen Beitrag oder Reel, für den Einbettungen erlaubt sind."
+        type: string
+        pattern: '^(https://www\.instagram\.com/(p|reel)/[A-Za-z0-9_-]+/?)?$'
       - name: ticketUrl
         label: Ticketlink
         description: "Optional. Falls vorhanden, vollständige URL mit https:// eingeben."

@@ -18,6 +18,7 @@ venueRef: src/_data/venues/progr-aula.json
 image: /media/events/antonio-rey.webp
 imageAlt:
   de: Antonio Rey
+instagramUrl: https://www.instagram.com/p/DgcaowGxorv/
 ticketUrl: https://eventfrog.ch/antonio-rey
 eventDescription:
   de: |

@@ -270,7 +270,8 @@ nav a[aria-current="page"] { color: var(--copper-light); text-decoration: underl
   .detail-intro-grid { grid-template-columns: 1fr; }
 }
 
-.concert-map { margin-top: 2.5rem; }
+.concert-map, .event-instagram { margin-top: 2.5rem; }
+.event-instagram iframe { display: block; width: 100%; max-width: 34rem; height: 38rem; border: 1px solid var(--divider); }
 .concert-map iframe { display: block; width: 100%; height: clamp(16rem, 45vw, 23rem); border: 1px solid var(--divider); }
 
 

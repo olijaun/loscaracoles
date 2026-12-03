@@ -30,15 +30,17 @@
       {% assign north = mapLatitude | plus: 0.0018 %}
       {% assign west = mapLongitude | minus: 0.003 %}
       {% assign east = mapLongitude | plus: 0.003 %}
-      <div data-event-map>
+      <div data-event-embed>
         <button class="map-link" type="button" hidden>{{ labels.showMap }}</button>
-        <p data-map-notice hidden>{{ labels.mapNotice }}</p>
+        <p data-embed-notice hidden>{{ labels.mapNotice }}</p>
         <template>
           <iframe title="OpenStreetMap: {{ directionsVenue | escape }}" referrerpolicy="no-referrer"
             src="https://www.openstreetmap.org/export/embed.html?bbox={{ west }},{{ south }},{{ east }},{{ north }}&amp;layer=mapnik&amp;marker={{ mapLatitude | escape }},{{ mapLongitude | escape }}"></iframe>
         </template>
       </div>
-      <script type="module" src="{{ "/assets/event-map.js" | url }}"></script>
+      {% if instagramPost == empty %}
+        <script type="module" src="{{ "/assets/event-embed.js" | url }}"></script>
+      {% endif %}
       <p><a href="https://www.openstreetmap.org/?mlat={{ mapLatitude | escape }}&amp;mlon={{ mapLongitude | escape }}#map=17/{{ mapLatitude | escape }}/{{ mapLongitude | escape }}">{{ labels.mapLink }}</a>
         · <a href="https://www.openstreetmap.org/copyright">{{ labels.mapCredit }}</a></p>
     {% elsif directionsAddress != empty %}

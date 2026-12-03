@@ -1,0 +1,12 @@
+<section class="event-instagram" aria-labelledby="event-instagram-title">
+  <h2 id="event-instagram-title">Instagram</h2>
+  <div data-event-embed>
+    <button class="map-link" type="button" hidden>{{ labels.showInstagram }}</button>
+    <p data-embed-notice hidden>{{ labels.instagramNotice }}</p>
+    <template>
+      <iframe title="{{ labels.showInstagram | escape }}" referrerpolicy="no-referrer" src="{{ instagramPost | append: 'embed/' | escape }}"></iframe>
+    </template>
+  </div>
+  <p><a href="{{ instagramPost | escape }}">{{ labels.instagramLink }}</a></p>
+  <script type="module" src="{{ "/assets/event-embed.js" | url }}"></script>
+</section>

@@ -2,6 +2,7 @@
 layout: base.liquid
 ---
 {% assign location = event.data.eventLocation | default: eventLocation | localizeEventLocation: lang %}
+{% assign instagramPost = instagramUrl | instagramPost %}
 {% assign labels = i18n[lang] | default: i18n.de %}
 {% assign localizedSubtitle = subtitle | localizedText: lang %}
 {% assign localizedAdmission = admission | localizedText: lang %}
@@ -98,6 +99,7 @@ layout: base.liquid
         {% elsif eventDescription.de %}
           {{ eventDescription.de | renderContent: "md" }}
         {% endif %}
+        {% if instagramPost != empty %}{% include "event-instagram.liquid" %}{% endif %}
         {% if showTickets %}
           <p><a class="button copper" href="{{ ticketUrl | escape }}">{{ labels.tickets }}</a></p>
         {% endif %}

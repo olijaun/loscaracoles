@@ -26,6 +26,10 @@ export default function (config) {
     concerts.filter((concert) => concert.lastDate < today).reverse()
   );
   config.addFilter("concertDate", formatEventDate);
+  config.addFilter("instagramPost", (url) => {
+    const path = /^https:\/\/www\.instagram\.com\/((?:p|reel)\/[\w-]+)\/?$/.exec(url?.trim())?.[1];
+    return path ? `https://www.instagram.com/${path}/` : "";
+  });
   config.addFilter("eventDates", eventDates);
   config.addFilter("localePath", localePath);
   config.addFilter("eventText", eventText);

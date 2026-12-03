@@ -18,6 +18,7 @@ eleventyComputed:
   endTime: "{{ event.data.endTime }}"
   organizer: "{{ event.data.organizer }}"
   admission: "{{ event.data | eventText: 'admission', 'es' }}"
+  instagramUrl: "{{ event.data.instagramUrl }}"
   ticketUrl: "{{ event.data.ticketUrl }}"
   image: "{{ event.data.image }}"
   imageLayout: "{{ event.data.imageLayout }}"
