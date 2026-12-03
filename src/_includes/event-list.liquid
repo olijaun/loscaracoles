@@ -12,7 +12,8 @@
     {% assign eventTitle = concert.data | eventText: "title", cardLang | escape %}
     {% assign location = concert.data.eventLocation | localizeEventLocation: lang %}
     {% assign localizedSummary = concert.data | eventText: "summary", cardLang %}
-    <li{% if upcoming %} data-concert-date="{{ concert.lastDate }}"{% endif %}>
+    {% assign yearAnchor = archiveIndex.starts[concert.url] %}
+    <li{% if yearAnchor %} id="{{ yearAnchor }}"{% endif %}{% if upcoming %} data-concert-date="{{ concert.lastDate }}"{% endif %}>
       <div class="event-cover">
         {% if concert.data.image and concert.data.image != empty %}
           <a class="event-cover-link" href="{{ eventUrl }}"{% if lang == "es" and cardLang == "de" %} hreflang="de-CH" lang="de-CH"{% endif %} aria-label="{{ eventTitle }}">

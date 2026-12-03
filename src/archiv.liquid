@@ -3,6 +3,11 @@ layout: base.liquid
 title: Veranstaltungsarchiv
 description: Vergangene Flamenco-Veranstaltungen von Los Caracoles in Bern. Stöbere in Konzertdaten, Spielorten und Besetzungen.
 section: concerts
-permalink: /archiv/index.html
+pagination:
+  data: collections.pastEvents
+  size: 24
+  alias: events
+  generatePageOnEmptyData: true
+permalink: "/archiv/{% if pagination.pageNumber > 0 %}seite/{{ pagination.pageNumber | plus: 1 }}/{% endif %}index.html"
 ---
 {% include "archive-section.liquid" %}

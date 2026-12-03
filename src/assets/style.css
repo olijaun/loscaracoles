@@ -97,7 +97,7 @@ footer { background: var(--wine); }
 .brand small { font-size: .875rem; font-weight: 600; color: var(--copper-light); }
 nav, .foot div, .actions { display: flex; flex-wrap: wrap; align-items: center; gap: clamp(1rem, 3vw, 2.5rem); }
 nav a { display: inline-flex; align-items: center; min-height: 2.75rem; font-size: 1rem; font-weight: 600; text-decoration: none; }
-nav a:hover, nav a:focus-visible { color: var(--copper-light); text-decoration: underline; }
+.header-menu nav a:hover, .header-menu nav a:focus-visible { color: var(--copper-light); text-decoration: underline; }
 .hero {
   color: var(--paper);
   background: var(--ink);
@@ -227,6 +227,9 @@ nav a[aria-current="page"] { color: var(--copper-light); text-decoration: underl
 }
 
 .archive-link { display: inline-block; margin-top: 1.5rem; }
+.archive-pagination { margin-top: 1.5rem; }
+.archive-years { gap: 0 1rem; margin-bottom: 1rem; }
+:is(.archive-years, .archive-pagination) a { text-decoration: underline; }
 .concert-body, .detail-story { max-inline-size: 65ch; }
 .concert-body > :first-child { margin-block-start: 0; }
 .detail-intro-grid { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); align-items: start; gap: clamp(1.5rem, 5vw, 4rem); }
@@ -392,6 +395,7 @@ main > .event-cards:first-child { padding-block-start: clamp(2.25rem, 4.5vw, 4re
   box-shadow: 0 .35rem 1rem rgb(48 23 19 / 8%);
 }
 .event-list > li[hidden] { display: none; }
+.event-list > li[id] { scroll-margin-top: 1rem; }
 .event-cover {
   position: relative;
   isolation: isolate;

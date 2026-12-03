@@ -3,6 +3,11 @@ layout: base.liquid
 title: Archivo de eventos
 description: Consulta las fechas, salas y artistas de los eventos pasados de Los Caracoles en Berna.
 section: concerts
-permalink: /es/archiv/index.html
+pagination:
+  data: collections.pastEvents
+  size: 24
+  alias: events
+  generatePageOnEmptyData: true
+permalink: "/es/archiv/{% if pagination.pageNumber > 0 %}seite/{{ pagination.pageNumber | plus: 1 }}/{% endif %}index.html"
 ---
 {% include "archive-section.liquid" %}

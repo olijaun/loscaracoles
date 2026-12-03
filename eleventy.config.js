@@ -5,6 +5,10 @@ import { eventDates, formatEventDate, sortEvents } from "./lib/events.js";
 import { eventText, hasSpanishEvent, localizedText, localePath, organizerLabel } from "./lib/localization.js";
 import { localizeEventLocation } from "./lib/venues.js";
 
+function pastEvents(events, today) {
+  return events.filter((event) => event.lastDate < today).reverse();
+}
+
 export default function (config) {
   config.addPlugin(EleventyRenderPlugin);
   config.addLiquidFilter("lookupAddress", lookupAddress);
@@ -12,6 +16,9 @@ export default function (config) {
   config.addGlobalData("buildDate", () => bernDate());
 
   config.addCollection("concerts", (api) => sortEvents(api.getFilteredByTag("concert")));
+  config.addCollection("pastEvents", (api) =>
+    pastEvents(sortEvents(api.getFilteredByTag("concert")), bernDate())
+  );
   config.addCollection("spanishEvents", (api) => {
     const today = bernDate();
     return sortEvents(api.getFilteredByTag("concert")).filter(({ data, lastDate }) =>
@@ -22,9 +29,19 @@ export default function (config) {
   config.addFilter("upcoming", (concerts, today) =>
     concerts.filter((concert) => concert.lastDate >= today)
   );
-  config.addFilter("past", (concerts, today) =>
-    concerts.filter((concert) => concert.lastDate < today).reverse()
-  );
+  config.addFilter("past", pastEvents);
+  config.addFilter("archiveYearIndex", (events, pageSize) => {
+    const links = new Map();
+    const starts = {};
+    for (const [index, event] of events.entries()) {
+      const year = event.eventDate.slice(0, 4);
+      if (links.has(year)) continue;
+      const id = `year-${year}`;
+      links.set(year, { year, id, page: Math.floor(index / pageSize) });
+      starts[event.url] = id;
+    }
+    return { links: [...links.values()], starts };
+  });
   config.addFilter("concertDate", formatEventDate);
   config.addFilter("instagramPost", (url) => {
     const path = /^https:\/\/www\.instagram\.com\/((?:p|reel)\/[\w-]+)\/?$/.exec(url?.trim())?.[1];
