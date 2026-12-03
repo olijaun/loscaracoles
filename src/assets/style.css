@@ -269,7 +269,9 @@ nav a[aria-current="page"] { color: var(--copper-light); text-decoration: underl
 .event-address { font-size: 1rem; }
 .event-address, .event-end-time { display: block; }
 .event-ticket { margin: 1rem 0 0; color: var(--copper-light); }
-.concert-image { display: block; width: auto; height: auto; max-width: 100%; max-height: 26rem; border-radius: .4rem; justify-self: center; }
+.concert-image-link { display: inline-block; min-inline-size: 0; max-inline-size: 100%; cursor: zoom-in; }
+.detail-intro-grid > .concert-image-link { justify-self: center; }
+.concert-image { display: block; width: auto; height: auto; max-width: 100%; max-height: 26rem; border-radius: .4rem; }
 @media (width > 48rem) {
   .concert-image { max-height: 30rem; }
 }

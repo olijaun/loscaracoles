@@ -87,24 +87,33 @@ layout: base.liquid
             {% endif %}
           </div>
           {% if image and image != empty %}
-            <img class="concert-image" src="{{ image | url | escape }}" alt="{{ localizedImageAlt | default: "" | escape }}">
+            {% assign imageUrl = image | url | escape %}
+            <a class="concert-image-link" href="{{ imageUrl }}"{% if localizedImageAlt == nil or localizedImageAlt == empty %} aria-label="{{ labels.openEventImage }}"{% endif %}>
+              <img class="concert-image" src="{{ imageUrl }}" alt="{{ localizedImageAlt | default: "" | escape }}">
+            </a>
           {% endif %}
         </div>
       </div>
     </div>
     <div class="wrap detail-content">
-      <div class="concert-body">
+      {% capture eventBody %}
         {% if lang == "es" %}
           {{ content }}
         {% elsif eventDescription.de %}
           {{ eventDescription.de | renderContent: "md" }}
         {% endif %}
+      {% endcapture %}
+      <div class="concert-body"{% if eventBody contains "<img" %} data-event-photo-label="{{ labels.openEventImage }}"{% endif %}>
+        {{ eventBody }}
         {% if instagramPost != empty %}{% include "event-instagram.liquid" %}{% endif %}
         {% if showTickets %}
           <p><a class="button copper" href="{{ ticketUrl | escape }}">{{ labels.tickets }}</a></p>
         {% endif %}
         {% include "event-map.liquid" %}
       </div>
+      {% if eventBody contains "<img" %}
+        <script type="module" src="{{ "/assets/event-photo-links.js" | url }}"></script>
+      {% endif %}
     </div>
   </article>
 </main>
