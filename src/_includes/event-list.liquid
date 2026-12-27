@@ -17,13 +17,8 @@
       <div class="event-cover">
         {% if concert.data.image and concert.data.image != empty %}
           <a class="event-cover-link" href="{{ eventUrl }}"{% if lang == "es" and cardLang == "de" %} hreflang="de-CH" lang="de-CH"{% endif %} aria-label="{{ eventTitle }}">
-            {% assign sources = concert.data.image | cardSources %}
-            <img src="{{ concert.data.image | url | escape }}"
-              {% if sources.size > 0 %}
-                srcset="{% for candidate in sources %}{{ candidate.url | url | escape }} {{ candidate.width }}w{% unless forloop.last %}, {% endunless %}{% endfor %}"
-                sizes="auto, (max-width: 40rem) calc(100vw - 2.5rem), (max-width: 760px) calc(50vw - 1.75rem), min(50vw - 4rem, 37rem)"
-              {% endif %}
-              alt="{{ concert.data | eventText: "imageAlt", lang | default: "" | escape }}"{{ concert.data.image | imageDimensions }} loading="lazy" decoding="async">
+            {% assign coverAlt = concert.data | eventText: "imageAlt", lang %}
+            {% render "responsive-image.liquid", src: concert.data.image, alt: coverAlt, sizes: "(max-width: 40rem) calc(100vw - 2.5rem), (max-width: 760px) calc(50vw - 1.75rem), min(50vw - 4rem, 37rem)" %}
           </a>
         {% endif %}
         <time datetime="{{ concert.eventDate }}">
