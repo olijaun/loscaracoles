@@ -11,7 +11,7 @@ legacyId: "140"
 eventDescription:
   de: |2+
 
-    - [Webseite Maria Jose Perez"](<https://www.mariajoseperez.com/multimedia.html>)
+    - [María José Pérez – Porträt der Universidad Complutense de Madrid](<https://www.ucm.es/cultura/m%C2%AA-jose-perez>)
     - [María José Pérez - Granainas](<https://www.youtube.com/watch?v=ESUqHdDwaN4>)
 
     ## Mitwirkende

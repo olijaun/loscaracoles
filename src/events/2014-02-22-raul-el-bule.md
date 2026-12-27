@@ -38,6 +38,6 @@ eventDescription:
 
     - [Raul el Bule con la reina gitana](<https://www.youtube.com/watch?v=gyzm65qGBVE>)
     - [Jesús Castilla - A capela](<https://www.youtube.com/watch?v=2EllkG5rk8M>)
-    - [Nick Perrin Webseite](<https://www.nickperrin.ch>)
-    - [Antonio Flores Webseite](<https://www.antonioflores.net>)
+    - [Nick Perrin – Website](<https://www.nickperrin.net/>)
+    - [Antonio Flores – Biografie bei Córdoba Flamenca](<https://cordobaflamenca.com/guitarristas/antonio-flores/>)
 ---

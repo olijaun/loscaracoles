@@ -13,7 +13,7 @@ legacyId: "85"
 eventDescription:
   de: |2+
 
-    Karla Guzman geboren in Mexico studierte klasisches Ballett, morderner, zeitgenösicher,  regionalmexikanischen, spanischklassichentanz sowie Flameco.Ihre Flamencoausbildung genoss Sie bei Ciro, La Tati, Manolete,Mercedes Amaya, Ana Maria Lopez, Chiqui de Jerez, Israel Galvan, Mecerdes Ruiz etc.Weitere Infos auf www.flamenco-arte.com
+    Karla Guzman geboren in Mexico studierte klasisches Ballett, morderner, zeitgenösicher,  regionalmexikanischen, spanischklassichentanz sowie Flameco.Ihre Flamencoausbildung genoss Sie bei Ciro, La Tati, Manolete,Mercedes Amaya, Ana Maria Lopez, Chiqui de Jerez, Israel Galvan, Mecerdes Ruiz etc. Weitere Infos in der [Biografie von Karla Guzmán](<https://karlaguzman.wixsite.com/flamenkarla13/bio>).
 
     ## Mitwirkende
 

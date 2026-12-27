@@ -40,7 +40,6 @@ eventDescription:
 
     ## Weitere Hinweise
 
-    - [Weblink Ulrich Gottwald " El Rizos"](<https://www.myspace.com/ulrichgottwald>)
     - [Weblink Carmen Fernández](<https://www.myspace.com/carmenlajitana>)
     - [Weblink Manuel Romero "El Cotorro"](<https://www.myspace.com/manuelcotorro>)
     - [youtube Felipe Mato](<https://www.youtube.com/watch?v=MMDSWOvcpz0>)

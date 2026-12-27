@@ -70,3 +70,14 @@ test("related concerts prioritise the headliner, shared artists and recency", ()
   assert.deepEqual(links("A"), ["/2010", "/2023", "/2014", "/2019"]);
   assert.deepEqual(links(), ["/2019", "/2010", "/2025", "/2023"]);
 });
+
+test("only performers with an official website get a URL", () => {
+  const website = "https://example.org/artist/";
+  const [concert] = nodes({ ...event, eventArtists: [
+    { name: "First", website }, { name: "Second", website: "" },
+  ] });
+  assert.deepEqual(concert.performer, [
+    { "@type": "Person", name: "First", url: website },
+    { "@type": "Person", name: "Second" },
+  ]);
+});

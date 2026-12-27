@@ -33,6 +33,5 @@ eventDescription:
 
     ## Weitere Hinweise
 
-    - [Weblink Cristina Benitez](<https://www.myspace.com/cristinabenitezpulido#ixzz0yygKvBMN>)
     - [Weblink Riccardo Ascani](<https://www.myspace.com/riccardoascani>)
 ---

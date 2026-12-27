@@ -18,6 +18,4 @@ eventDescription:
     - Emiliano Nanni, Gitarre
 
     [Veranstaltung in der Berner Kulturagenda](https://www.bka.ch/event/la-malita-y-su-cuadro)
-
-    [Ursprünglicher Veranstaltungseintrag auf Eventfrog](https://eventfrog.ch/de/p/konzerte/world-ethno/la-malita-y-su-cuadro-flamenco-7421506196748638108.html)
 ---

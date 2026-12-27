@@ -40,8 +40,6 @@ eventDescription:
 
     ## Weitere Hinweise
 
-    - [Weblink Jose Manuel León](<https://www.myspace.com/jmleondelgado>)
     - [Weblink Kike Perdomo](<https://www.myspace.com/kikeperdomo>)
-    - [Weblink Martin Leiton](<https://www.myspace.com/martinleiton>)
     - [Weblink Alicia Carrasco](<https://www.myspace.com/carraskita>)
 ---

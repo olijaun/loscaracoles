@@ -12,7 +12,6 @@ eventDescription:
   de: |2+
 
     - [▶ Rafael Cortés auf YouTube ansehen](<https://www.youtube.com/watch?v=359Bxg4Tp1w&feature=related>)
-    - [Rafael Cortés - Webseite](<https://www.rafaelcortes.com>)
 
     ## Mitwirkende
 

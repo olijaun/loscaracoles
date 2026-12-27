@@ -37,8 +37,7 @@ eventDescription:
     Gesangs  und Gitarrenworkshop (Samstag / Sonntag) Mehr Information über
 
     - [MUJER_KLÓRICA - Live in Rotterdam](<https://www.youtube.com/watch?v=sQy1BbTZpB8>)
-    - [MUJER_KLÓRICA - Webseite](<https://www.mujer-klorica.es>)
-    - [JOSE MANUEL LEÓN- Webseite](<https://www.josemanuelleon.es>)
+    - [José Manuel León – Biografie bei DeFlamenco](<https://www.deflamenco.com/revista/guitarra/jose-manuel-leon-3.html>)
     - [Miguel Hiroshi . - morning sounds](<https://www.youtube.com/watch?v=OPf8IQPtANc>)
     - [Miguel Hiroshi . - Cajon Solo](<https://www.youtube.com/watch?v=jkYj7stMUCw>)
     - [www.flamencovivo.ch](<https://www.flamencovivo.ch>)

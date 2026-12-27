@@ -29,7 +29,6 @@ eventDescription:
 
     ## Weitere Hinweise
 
-    - [Weblink Karla Guzmán](<https://www.flamenco-arte.com/>)
+    - [Karla Guzmán – Biografie](<https://karlaguzman.wixsite.com/flamenkarla13/bio>)
     - [Weblink Niño de Elche](<https://www.youtube.com/watch?v=ZI9zEgRPkK4>)
-    - [Weblink Cristobal Corbel](<https://www.myspace.com/tobalflamenco/videos>)
 ---

@@ -31,7 +31,7 @@ eventDescription:
     Tanzworkshop mit Bettina Castaño 22.Februar 2015 weitere Angaben über den Workshop auf
 
     - [Framedrum meets Flamenco](<https://www.youtube.com/watch?v=ZtJMkJDiJ4k&feature=youtu.be>)
-    - [Webseite Bettina Castano](<https://www.castano-flamenco.com/bettina-castano/>)
+    - [Bettina Castaño – Website](<https://www.castano-flamenco.com/>)
     - [Webseite Murat Coskun](<https://www.murat-coskun.eu/>)
     - [www.flamencovivo.ch](<https://www.flamencovivo.ch/_events.asp?pageID=events#a>)
 ---

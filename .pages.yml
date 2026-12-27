@@ -285,6 +285,11 @@ content:
         label: Künstlername
         type: string
         required: true
+      - name: website
+        label: Offizielle Website
+        description: Optional. Nur die offizielle Website der Person eintragen. Biografien auf anderen Seiten direkt im Veranstaltungstext verlinken.
+        type: string
+        pattern: '^(https?://[^/\s]+(/\S*)?)?$'
       - name: aliases
         label: Weitere Namen und Schreibweisen
         type: string

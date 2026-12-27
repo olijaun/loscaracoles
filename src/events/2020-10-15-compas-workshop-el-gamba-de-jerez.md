@@ -8,7 +8,7 @@ endDate: "2020-10-17"
 venueRef: src/_data/venues/flamencokeller-bern.json
 eventDescription:
   de: |
-    [„El Gamba de Jerez“](<http://www.davidelgamba.com/de/>) unterrichtet in lockerer und angenehmer Atmosphäre die verschiedenen Stile und Rhythmen (compas) des Flamencos. Sein\
+    [„El Gamba de Jerez“](<https://www.davidelgamba.com/>) unterrichtet in lockerer und angenehmer Atmosphäre die verschiedenen Stile und Rhythmen (compas) des Flamencos. Sein\
      fundiertes Wissen und Können als erfahrener Flamencosänger und „palmero“ sind beeindruckend.
 
     Er vermittelt die „Sprache des Flamencos“, das Zusammenspiel\
