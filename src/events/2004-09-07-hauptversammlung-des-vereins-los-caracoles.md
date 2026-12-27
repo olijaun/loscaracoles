@@ -4,7 +4,7 @@ summary: "Nur f√ºr Mitglieder von Los Caracoles. Wir bittet um Anmeldung bis sp√
 organizer: "Los Caracoles"
 eventDate: "2004-09-07"
 eventTime: "20:30"
-venue: "Taller Flamenco, Rathausgasse 34  3011 Bern"
+venueRef: src/_data/venues/taller-flamenco.json
 legacyId: "51"
 eventDescription:
   de: |2+

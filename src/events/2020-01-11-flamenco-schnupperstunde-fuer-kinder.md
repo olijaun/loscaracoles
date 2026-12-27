@@ -5,8 +5,7 @@ organizer: "Fremdveranstaltung"
 eventDate: "2020-01-11"
 eventTime: "11:00"
 endTime: "12:00"
-venue: "Keller an der Lorrainestrasse"
-address: "Lorrainestrasse 4, 3013 Bern"
+venueRef: src/_data/venues/keller-lorrainestrasse.json
 image: /media/events/archive-2020-01-11-flamenco-schnupperstunde-fuer-kinder.webp
 imageAlt: "Raquel Villegas Gómez mit ausgebreitetem Flamencotuch"
 eventDescription:

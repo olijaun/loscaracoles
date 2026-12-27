@@ -4,7 +4,7 @@ summary: "Wir singen Tangos de Malaga"
 organizer: "Fremdveranstaltung"
 eventDate: "2017-02-25"
 eventTime: "12:00"
-venue: "Bubenbergplatz 8, 3011 Bern"
+venueRef: src/_data/venues/tanzstudio-susana.json
 legacyId: "230"
 eventDescription:
   de: |2+

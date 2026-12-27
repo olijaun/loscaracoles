@@ -5,7 +5,7 @@ organizer: "Los Caracoles"
 eventDate: "2017-09-09"
 eventTime: "18:30"
 doorsTime: "18:30"
-venue: "Keller,Lorrainestrasse 4, 3013 Bern"
+venueRef: src/_data/venues/keller-lorrainestrasse.json
 legacyId: "241"
 eventDescription:
   de: |2+

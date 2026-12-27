@@ -4,8 +4,7 @@ summary: "Das Livio Gianola Quartett spielt bei Los Caracoles in Bern. Oscar de 
 organizer: "Los Caracoles"
 eventDate: "2025-08-23"
 eventTime: "20:00"
-venue: "Keller an der Lorrainestrasse"
-address: "Lorrainestrasse 4, 3013 Bern"
+venueRef: src/_data/venues/keller-lorrainestrasse.json
 admission: "Kollekte"
 eventDescription:
   de: |2+

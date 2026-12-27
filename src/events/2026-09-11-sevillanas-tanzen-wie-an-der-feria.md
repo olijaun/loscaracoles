@@ -4,8 +4,7 @@ summary: "„Sevillanas-Disco“ in der Caseta an der Zieglerstrasse ab 19 Uhr, 
 organizer: "Fremdveranstaltung"
 eventDate: "2026-09-11"
 eventTime: "19:00"
-venue: "Escuela de baile Flamenco La Ursula"
-address: "Zieglerstrasse 26, 3007 Bern"
+venueRef: src/_data/venues/la-ursula.json
 admission: "CHF 25"
 eventDescription:
   de: |2+

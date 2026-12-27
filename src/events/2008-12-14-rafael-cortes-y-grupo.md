@@ -5,7 +5,7 @@ organizer: "Los Caracoles"
 eventDate: "2008-12-14"
 eventTime: "20:30"
 doorsTime: "19:30"
-venue: "Turnhalle im PROGR, Speichergasse 4, 3011 Bern"
+venueRef: src/_data/venues/progr-turnhalle.json
 admission: "CHF 30 · für Mitglieder CHF 25"
 legacyId: "100"
 eventDescription:

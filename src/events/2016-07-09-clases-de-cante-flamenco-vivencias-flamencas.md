@@ -4,7 +4,7 @@ summary: "Lernen und Üben von Flamencogesang - Alle können mitmachen! Preis Fr
 organizer: "Los Caracoles"
 eventDate: "2016-07-09"
 eventTime: "18:30"
-venue: "Keller, Lorrainestrasse 4, Bern"
+venueRef: src/_data/venues/keller-lorrainestrasse.json
 legacyId: "216"
 eventDescription:
   de: |2+

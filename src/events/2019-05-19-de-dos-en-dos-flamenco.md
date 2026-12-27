@@ -6,8 +6,7 @@ eventDate: "2019-05-19"
 eventTime: "20:00"
 doorsTime: "19:00"
 endTime: "21:30"
-venue: "Vidmarhalle 2"
-address: "Könizstrasse 161, Liebefeld"
+venueRef: src/_data/venues/vidmarhallen.json
 image: /media/events/archive-2019-05-19-de-dos-en-dos-flamenco.webp
 imageAlt: "Plakat der Tanz- und Musikproduktion De Dos en Dos flamenco"
 eventDescription:

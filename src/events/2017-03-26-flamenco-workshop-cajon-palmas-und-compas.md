@@ -4,7 +4,7 @@ summary: "Rhythmus-Training für Tänzerinnen, Gitarristen, Sänger und alle die
 organizer: "Fremdveranstaltung"
 eventDate: "2017-03-26"
 eventTime: "12:00"
-venue: "Bubenbergplatz 8, 3011 Bern"
+venueRef: src/_data/venues/tanzstudio-susana.json
 legacyId: "229"
 eventDescription:
   de: |2+

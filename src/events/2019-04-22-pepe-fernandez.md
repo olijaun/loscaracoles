@@ -5,10 +5,9 @@ organizer: "Los Caracoles"
 eventDate: "2019-04-22"
 eventTime: "20:00"
 endTime: "22:00"
-venue: "Workshophus (Musigbörse)"
-address: "Rosenweg 37, 3007 Bern"
-latitude: "46.9358179"
-longitude: "7.4352708"
+venueRef: src/_data/venues/musigboerse.json
+venueLabel:
+  de: Workshophus (Musigbörse)
 image: /media/events/archive-2019-04-22-pepe-fernandez.webp
 imageAlt: "Pepe Fernández mit seiner Flamencogitarre"
 eventDescription:

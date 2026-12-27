@@ -5,7 +5,7 @@ organizer: "Los Caracoles"
 eventDate: "2013-03-22"
 eventTime: "20:30"
 doorsTime: "20:00"
-venue: "Vidmarhallen (Vidmar2), Könizstr.161, 3097 Bern"
+venueRef: src/_data/venues/vidmarhallen.json
 admission: "CHF 35 · CHF 7 Ermässigung · für Mitglieder gratis"
 legacyId: "149"
 eventDescription:

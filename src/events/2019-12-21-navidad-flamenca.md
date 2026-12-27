@@ -5,10 +5,9 @@ organizer: "Fremdveranstaltung"
 eventDate: "2019-12-21"
 eventTime: "20:00"
 endTime: "23:00"
-venue: "Workshophus (Musigbörse)"
-address: "Rosenweg 37, 3007 Bern"
-latitude: "46.9358179"
-longitude: "7.4352708"
+venueRef: src/_data/venues/musigboerse.json
+venueLabel:
+  de: Workshophus (Musigbörse)
 image: /media/events/archive-2019-12-21-navidad-flamenca.webp
 imageAlt: "Das Ensemble der Navidad Flamenca 2019"
 eventDescription:

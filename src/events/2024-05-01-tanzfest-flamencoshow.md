@@ -5,7 +5,7 @@ organizer: "Fremdveranstaltung"
 eventDate: "2024-05-01"
 eventTime: "21:30"
 endTime: "22:30"
-venue: "Grosse Halle Reitschule"
+venueRef: src/_data/venues/grosse-halle.json
 eventDescription:
   de: |
     Mehr Infos zum Anlass unter:

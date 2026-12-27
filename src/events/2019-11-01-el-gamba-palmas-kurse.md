@@ -6,10 +6,7 @@ eventDate: "2019-11-01"
 eventTime: "18:00"
 endDate: "2019-11-02"
 endTime: "14:00"
-venue: "FlamencoKellerBern"
-address: "Rathausgasse 23, 3011 Bern"
-latitude: "46.9484017"
-longitude: "7.4508353"
+venueRef: src/_data/venues/flamencokeller-bern.json
 eventDescription:
   de: |
     “El Gamba de Jerez“ kommt am FREITAG und SAMSTAG, 1. und 2. NOVEMBER 19 nach Bern und gibt im FLamencoKellerBern, Rathausgasse 23, 3011 Bern zwei PALMAS-( Klatsch-) KURSE und singt dazu! Der erste Kurs ist für Anfänger und Mittelstufe, der zweite für Fortgeschrittene gedacht. Aber auch fortgeschrittene “Palmeros und Palmeras” profitieren vom „Anfängerkurs”.

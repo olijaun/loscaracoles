@@ -3,7 +3,9 @@ title: "CARMEN DE TORRES"
 summary: "Carmen de Torres, Tanz · Manuela Kämpf, Tanz · Rafael de Huelva, Gesang und weitere Mitwirkende."
 organizer: "Los Caracoles"
 eventDate: "2002-11-23"
-venue: "Musikkeller Dampfzentrale Bern"
+venueRef: src/_data/venues/dampfzentrale.json
+venueLabel:
+  de: Musikkeller Dampfzentrale Bern
 eventTime: "21:30"
 doorsTime: "21:00"
 admission: "CHF 25 · CHF 5 Ermässigung · für Mitglieder gratis"

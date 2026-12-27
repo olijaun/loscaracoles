@@ -5,7 +5,7 @@ organizer: "Los Caracoles"
 eventDate: "2007-12-15"
 eventTime: "20:15"
 doorsTime: "19:15"
-venue: "ONO , Kramgasse 6, Bern"
+venueRef: src/_data/venues/ono.json
 admission: "CHF 28 · CHF 5 Ermässigung · für Mitglieder gratis"
 legacyId: "92"
 eventDescription:

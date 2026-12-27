@@ -5,7 +5,7 @@ organizer: "Los Caracoles"
 eventDate: "2007-04-28"
 eventTime: "21:00"
 doorsTime: "20:30"
-venue: "ONO  Kramgasse 6.  3011 Bern"
+venueRef: src/_data/venues/ono.json
 admission: "CHF 28 · CHF 5 Ermässigung · für Mitglieder gratis"
 legacyId: "84"
 eventDescription:

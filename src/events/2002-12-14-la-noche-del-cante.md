@@ -3,7 +3,9 @@ title: "LA NOCHE DEL CANTE"
 summary: "Carmen Fernandez, Gesang · Rafael de Huelva, Gesang · Mariano Martín, Gitarre."
 organizer: "Los Caracoles"
 eventDate: "2002-12-14"
-venue: "Musikkeller Dampfzentrale Bern"
+venueRef: src/_data/venues/dampfzentrale.json
+venueLabel:
+  de: Musikkeller Dampfzentrale Bern
 eventTime: "21:00"
 doorsTime: "20:30"
 admission: "CHF 25 · CHF 5 Ermässigung · für Mitglieder gratis"

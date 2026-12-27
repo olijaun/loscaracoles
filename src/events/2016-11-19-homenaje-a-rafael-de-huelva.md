@@ -5,7 +5,7 @@ organizer: "Los Caracoles"
 eventDate: "2016-11-19"
 eventTime: "20:00"
 doorsTime: "19:00"
-venue: "Hotel-Restaurant Jardin, Bern"
+venueRef: src/_data/venues/hotel-jardin.json
 admission: "CHF 25 · CHF 5 Ermässigung · für Mitglieder CHF 15"
 legacyId: "211"
 image: /media/events/archive-2016-11-19-homenaje-a-rafael-de-huelva.webp

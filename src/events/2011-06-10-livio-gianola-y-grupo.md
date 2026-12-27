@@ -5,7 +5,7 @@ organizer: "Los Caracoles"
 eventDate: "2011-06-10"
 eventTime: "21:00"
 doorsTime: "20:00"
-venue: "Vidmarhallen (Vidmar 2)"
+venueRef: src/_data/venues/vidmarhallen.json
 admission: "CHF 35 · CHF 5 Ermässigung · für Mitglieder gratis"
 legacyId: "133"
 eventDescription:

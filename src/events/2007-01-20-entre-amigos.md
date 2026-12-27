@@ -5,7 +5,9 @@ organizer: "Los Caracoles"
 eventDate: "2007-01-20"
 eventTime: "21:00"
 doorsTime: "20:30"
-venue: "Musikkeller Dampfzentrale"
+venueRef: src/_data/venues/dampfzentrale.json
+venueLabel:
+  de: Musikkeller Dampfzentrale Bern
 admission: "CHF 28 · CHF 5 Ermässigung · für Mitglieder gratis"
 legacyId: "81"
 eventDescription:

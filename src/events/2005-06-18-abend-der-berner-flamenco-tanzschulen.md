@@ -5,7 +5,7 @@ organizer: "Los Caracoles"
 eventDate: "2005-06-18"
 eventTime: "21:00"
 doorsTime: "20:00"
-venue: "Saal Restaurant Jardin Bern"
+venueRef: src/_data/venues/hotel-jardin.json
 admission: "CHF 20 · CHF 5 Ermässigung · für Mitglieder gratis"
 legacyId: "62"
 eventDescription:

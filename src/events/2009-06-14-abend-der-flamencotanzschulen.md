@@ -5,7 +5,7 @@ organizer: "Los Caracoles"
 eventDate: "2009-06-14"
 eventTime: "19:00"
 doorsTime: "18:00"
-venue: "HABERHUUS, Schloss Köniz, 3098 Köniz"
+venueRef: src/_data/venues/haberhuus.json
 admission: "CHF 20 · CHF 5 Ermässigung · für Mitglieder gratis"
 legacyId: "108"
 eventDescription:

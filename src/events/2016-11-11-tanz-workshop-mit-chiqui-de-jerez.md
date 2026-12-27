@@ -3,7 +3,7 @@ title: "Tanz-Workshop mit Chiqui de Jerez"
 summary: "Tanz-Workshop mit Chiqui de Jerez · Flamenco-Studio Susana Bern"
 organizer: "Fremdveranstaltung"
 eventDate: "2016-11-11"
-venue: "Flamenco-Studio Susana Bern"
+venueRef: src/_data/venues/tanzstudio-susana.json
 legacyId: "226"
 eventDescription:
   de: |2+

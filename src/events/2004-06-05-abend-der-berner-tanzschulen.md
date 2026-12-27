@@ -5,7 +5,9 @@ organizer: "Los Caracoles"
 eventDate: "2004-06-05"
 eventTime: "21:00"
 doorsTime: "20:30"
-venue: "Muiskkeller Dampfzentrale Bern"
+venueRef: src/_data/venues/dampfzentrale.json
+venueLabel:
+  de: Musikkeller Dampfzentrale Bern
 admission: "CHF 20 · CHF 5 Ermässigung · für Mitglieder gratis"
 legacyId: "50"
 eventDescription:

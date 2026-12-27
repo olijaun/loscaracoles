@@ -3,7 +3,7 @@ title: "NOCHE ESPECIAL PARA SOCIOS"
 summary: "Manuel Carmona \"El Huelebien\", Gesang · Frank Espinosa, Tanz · Manuel Castro, Gitarre und weitere Mitwirkende."
 organizer: "Los Caracoles"
 eventDate: "2002-11-16"
-venue: "FlamencoKeller Münstergasse 39 Bern"
+venueRef: src/_data/venues/flamencokeller-muenstergasse-39.json
 eventTime: "21:00"
 doorsTime: "20:00"
 admission: "gratis · für Mitglieder gratis"

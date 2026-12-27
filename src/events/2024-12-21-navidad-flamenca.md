@@ -9,10 +9,7 @@ summary:
 musicEvent: true
 organizer: "Fremdveranstaltung"
 eventDate: "2024-12-21"
-venue: "ONO Das Kulturlokal"
-address: "Kramgasse 6, 3011 Bern"
-latitude: "46.9481497"
-longitude: "7.4519649"
+venueRef: src/_data/venues/ono.json
 image: /media/events/archive-2024-12-21-navidad-flamenca.webp
 imageAlt:
   de: Antonio Perujo als Weihnachtsmann auf der Bühne des ONO

@@ -1,0 +1,10 @@
+{
+  "name": "ONO Das Kulturlokal",
+  "address": "Kramgasse 6, 3011 Bern",
+  "latitude": "46.948166",
+  "longitude": "7.451909",
+  "directions": {
+    "de": "Vom Bahnhof Bern gehst du in etwa zehn Minuten über den Zytglogge zur Kramgasse 6. Alternativ nimmst du den Bus 12 Richtung Zentrum Paul Klee bis zur Haltestelle Rathaus.",
+    "es": "Desde la estación de Berna puedes ir a pie por la torre del reloj (Zytglogge) hasta Kramgasse 6 en unos diez minutos. También puedes tomar el autobús 12 en dirección a Zentrum Paul Klee hasta la parada Rathaus."
+  }
+}

@@ -5,7 +5,9 @@ organizer: "Los Caracoles"
 eventDate: "2003-12-20"
 eventTime: "21:00"
 doorsTime: "20:30"
-venue: "Musikkeller Dampfzentrale Bern"
+venueRef: src/_data/venues/dampfzentrale.json
+venueLabel:
+  de: Musikkeller Dampfzentrale Bern
 admission: "CHF 15 · keine Ermässigung · für Mitglieder gratis"
 legacyId: "40"
 eventDescription:

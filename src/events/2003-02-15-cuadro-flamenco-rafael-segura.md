@@ -4,7 +4,9 @@ summary: "Pepa Valdivia, Tanz · Carin Segura, Tanz · Rafael Segura, Gesang und
 organizer: "Los Caracoles"
 eventDate: "2003-02-15"
 eventTime: "21:00"
-venue: "Musikkeller Dampfzentrale Bern"
+venueRef: src/_data/venues/dampfzentrale.json
+venueLabel:
+  de: Musikkeller Dampfzentrale Bern
 doorsTime: "20:30"
 admission: "CHF 25 · CHF 5 Ermässigung · für Mitglieder gratis"
 legacyId: "18"

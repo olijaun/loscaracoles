@@ -5,7 +5,7 @@ organizer: "Fremdveranstaltung"
 eventDate: "2023-04-01"
 eventTime: "15:00"
 endTime: "17:00"
-venue: "Tanzstudio Susana"
+venueRef: src/_data/venues/tanzstudio-susana.json
 admission: "CHF 60"
 image: /media/events/archive-2020-10-17-el-gamba-und-yorgos-valiris.webp
 imageAlt: "David Morán «El Gamba» klatscht Palmas"

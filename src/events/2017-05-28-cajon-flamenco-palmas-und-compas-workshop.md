@@ -4,7 +4,7 @@ summary: "Rhythmus-Workshop zu Cajón, Palmas und Compás mit German Papu und Al
 organizer: "Fremdveranstaltung"
 eventDate: "2017-05-28"
 eventTime: "11:00"
-venue: "Flamenco Tanstudio Susana"
+venueRef: src/_data/venues/tanzstudio-susana.json
 legacyId: "232"
 eventDescription:
   de: |2+

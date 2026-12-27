@@ -4,7 +4,10 @@ summary: "Liebe Vereinsmitglieder"
 organizer: "Los Caracoles"
 eventDate: "2007-09-06"
 eventTime: "20:30"
-venue: "Tanzstudio Susana, Bubenbergplatz 8  ( 2 UG )"
+venueRef: src/_data/venues/tanzstudio-susana.json
+venueLabel:
+  de: Tanzstudio Susana (2. UG)
+  es: Estudio de baile Susana (segundo sótano)
 legacyId: "91"
 eventDescription:
   de: |2+

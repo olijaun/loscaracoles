@@ -114,7 +114,7 @@ layout: base.liquid
           <p><a class="button copper" href="{{ ticketUrl | escape }}">{{ labels.tickets }}</a></p>
         {% endif %}
         {% include "related-concerts.liquid" %}
-        {% include "event-map.liquid" %}
+        {% unless location.online %}{% include "event-map.liquid" %}{% endunless %}
       </div>
       {% if eventBody contains "<img" %}
         <script type="module" src="{{ "/assets/event-photo-links.js" | url }}"></script>

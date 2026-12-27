@@ -5,7 +5,7 @@ organizer: "Fremdveranstaltung"
 eventDate: "2015-08-30"
 eventTime: "17:00"
 doorsTime: "16:00"
-venue: "Kulturhof Köniz, Muhlernstrasse 11, 3098 Köniz"
+venueRef: src/_data/venues/kulturhof.json
 admission: "CHF 30 · CHF 5 Ermässigung · für Mitglieder CHF 20"
 legacyId: "180"
 eventDescription:

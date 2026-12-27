@@ -5,7 +5,10 @@ organizer: "Fremdveranstaltung"
 eventDate: "2024-01-29"
 eventTime: "19:00"
 endTime: "21:00"
-venue: "Lorrainestrasse 4, Bern"
+venueRef: src/_data/venues/keller-lorrainestrasse.json
+venueLabel:
+  de: Lorrainestrasse 4
+  es: Lorrainestrasse 4
 admission: "CHF 5 Raumbeitrag"
 image: /media/events/archive-2024-01-29-flamenco-feierabend.webp
 imageAlt: "Nahaufnahme einer Flamencogitarre"

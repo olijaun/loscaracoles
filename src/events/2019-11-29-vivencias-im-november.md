@@ -5,8 +5,7 @@ organizer: "Los Caracoles"
 eventDate: "2019-11-29"
 eventTime: "20:00"
 endTime: "23:30"
-venue: "Keller an der Lorrainestrasse"
-address: "Lorrainestrasse 4, 3013 Bern"
+venueRef: src/_data/venues/keller-lorrainestrasse.json
 admission: "Eintritt frei"
 eventDescription:
   de: |

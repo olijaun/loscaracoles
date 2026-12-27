@@ -6,10 +6,7 @@ eventDate: "2019-05-09"
 eventTime: "20:30"
 endDate: "2019-06-13"
 endTime: "22:00"
-venue: "FlamencoKellerBern"
-address: "Rathausgasse 23, 3011 Bern"
-latitude: "46.9484017"
-longitude: "7.4508353"
+venueRef: src/_data/venues/flamencokeller-bern.json
 eventDescription:
   de: |2+
 

@@ -5,7 +5,10 @@ organizer: "Los Caracoles"
 eventDate: "2007-02-17"
 eventTime: "20:00"
 doorsTime: "19:00"
-venue: "im UPtown auf dem Gurten"
+venueRef: src/_data/venues/gurten-schuur.json
+venueLabel:
+  de: UPtown auf dem Gurten (heute Schüür)
+  es: UPtown en el Gurten (hoy Schüür)
 admission: "CHF 36 · CHF 5 Ermässigung · für Mitglieder CHF 20"
 legacyId: "82"
 eventDescription:

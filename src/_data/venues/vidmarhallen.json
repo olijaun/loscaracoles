@@ -1,0 +1,10 @@
+{
+  "name": "Vidmarhallen (Vidmar 2)",
+  "address": "Könizstrasse 161, 3097 Liebefeld",
+  "latitude": "46.935581",
+  "longitude": "7.416771",
+  "directions": {
+    "de": "Vom Bahnhof Bern nimmst du den Bus 17 Richtung Köniz Weiermatt bis Hardegg Vidmar oder den Bus 10 bis Hessstrasse. Von beiden Haltestellen sind es nur wenige Schritte zu den Vidmarhallen. Der Veranstaltungsraum heisst «Vidmar 2».",
+    "es": "Desde la estación de Berna, toma el autobús 17 en dirección a Köniz Weiermatt hasta Hardegg Vidmar o el autobús 10 hasta Hessstrasse. Las dos paradas están a pocos pasos de las Vidmarhallen. La sala se llama «Vidmar 2»."
+  }
+}

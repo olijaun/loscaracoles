@@ -4,7 +4,7 @@ summary: "Münstergasse"
 organizer: "Los Caracoles"
 eventDate: "2004-12-10"
 eventTime: "21:00"
-venue: "Flamencokeller Münstergasse 39 Bern"
+venueRef: src/_data/venues/flamencokeller-muenstergasse-39.json
 admission: "CHF 10 · für Mitglieder gratis"
 legacyId: "54"
 eventDescription:

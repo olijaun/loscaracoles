@@ -4,8 +4,7 @@ summary: "Manuel Reina, tanz · David Moran «Gamba de Jerez», gesang · Javi C
 organizer: "Los Caracoles"
 eventDate: "2026-06-20"
 eventTime: "20:00"
-venue: "Keller an der Lorrainestrasse"
-address: "Lorrainestrasse 4, 3013 Bern"
+venueRef: src/_data/venues/keller-lorrainestrasse.json
 admission: "Kollekte"
 eventDescription:
   de: |2+

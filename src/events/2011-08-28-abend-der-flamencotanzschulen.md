@@ -5,7 +5,7 @@ organizer: "Los Caracoles"
 eventDate: "2011-08-28"
 eventTime: "17:00"
 doorsTime: "16:00"
-venue: "Kulturhof -Schloss Köniz, Mühlernstr.11,3098 Köniz"
+venueRef: src/_data/venues/kulturhof.json
 admission: "CHF 25 · CHF 5 Ermässigung · für Mitglieder gratis"
 legacyId: "136"
 eventDescription:

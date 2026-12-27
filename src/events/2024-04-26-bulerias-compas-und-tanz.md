@@ -5,11 +5,8 @@ organizer: "Fremdveranstaltung"
 eventDate: "2024-04-26"
 eventTime: "18:30"
 endTime: "20:30"
-venue: "FlamencoKellerBern"
-address: "Rathausgasse 23, 3011 Bern"
+venueRef: src/_data/venues/flamencokeller-bern.json
 admission: "CHF 50"
-latitude: "46.9484017"
-longitude: "7.4508353"
 eventDescription:
   de: |2+
 

@@ -4,7 +4,7 @@ summary: "Flamenco aus der Schweiz mit Tanz, Gesang und Gitarre am 3. Berner Fla
 organizer: Los Caracoles
 eventDate: "2026-11-06"
 eventTime: "20:00"
-venue: "ONO Das Kulturlokal, Bern"
+venueRef: src/_data/venues/ono.json
 image: /media/events/archive-2026-11-06-flamenco-de-aqui.webp
 imageAlt: "Besucherinnen und Besucher vor dem ONO beim Berner Flamenco Festival"
 eventDescription:

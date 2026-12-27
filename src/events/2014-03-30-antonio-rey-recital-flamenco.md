@@ -7,8 +7,7 @@ organizer: "Los Caracoles"
 eventDate: "2014-03-30"
 eventTime: "20:00"
 doorsTime: "19:00"
-venue: "La Cappella"
-address: "Allmendstrasse 24, 3014 Bern"
+venueRef: src/_data/venues/la-cappella.json
 admission: "CHF 30 / CHF 25 · CHF 5 Ermässigung · für Mitglieder gratis"
 legacyId: "163"
 eventDescription:

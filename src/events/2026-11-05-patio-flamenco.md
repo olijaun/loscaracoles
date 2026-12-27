@@ -4,7 +4,7 @@ summary: "Flamenco mit Tanz, Gesang, Gitarre und Perkussion im Rahmen des 3. Ber
 organizer: Los Caracoles
 eventDate: "2026-11-05"
 eventTime: "20:00"
-venue: "ONO Das Kulturlokal, Bern"
+venueRef: src/_data/venues/ono.json
 image: /media/events/archive-2026-11-05-patio-flamenco.webp
 imageAlt: "Publikum und Ensemble im ONO beim Patio Flamenco"
 eventDescription:

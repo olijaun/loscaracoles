@@ -6,11 +6,8 @@ eventDate: "2019-04-04"
 eventTime: "20:30"
 endDate: "2019-04-25"
 endTime: "22:00"
-venue: "FlamencoKellerBern"
-address: "Rathausgasse 23, 3011 Bern"
+venueRef: src/_data/venues/flamencokeller-bern.json
 admission: "Eintritt frei · Kollekte"
-latitude: "46.9484017"
-longitude: "7.4508353"
 image: /media/events/archive-2019-03-21-flamenco-y-mas.webp
 imageAlt: "Musiker auf der Bühne bei Flamenco y más"
 eventDescription:

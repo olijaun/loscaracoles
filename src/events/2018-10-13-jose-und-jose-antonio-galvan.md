@@ -5,8 +5,7 @@ organizer: "Los Caracoles"
 eventDate: "2018-10-13"
 eventTime: "20:30"
 doorsTime: "19:30"
-venue: "Vidmarhalle Bern"
-address: "Könizstrasse 161, 3097 Liebefeld"
+venueRef: src/_data/venues/vidmarhallen.json
 admission: "CHF 35 · CHF 30 ermässigt"
 eventDescription:
   de: |

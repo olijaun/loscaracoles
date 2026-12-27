@@ -6,8 +6,7 @@ eventDate: "2026-05-30"
 doorsTime: "19:00"
 eventTime: "20:00"
 endTime: "21:45"
-venue: "ONO Das Kulturlokal"
-address: "Kramgasse 6, 3011 Bern"
+venueRef: src/_data/venues/ono.json
 admission: "CHF 35 · CHF 30 für AHV, IV und Personen in Ausbildung"
 eventDescription:
   de: |2+

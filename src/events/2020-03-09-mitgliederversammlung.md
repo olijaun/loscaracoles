@@ -5,8 +5,7 @@ organizer: "Los Caracoles"
 eventDate: "2020-03-09"
 eventTime: "20:00"
 endTime: "22:00"
-venue: "Keller an der Lorrainestrasse"
-address: "Lorrainestrasse 4, 3013 Bern"
+venueRef: src/_data/venues/keller-lorrainestrasse.json
 eventDescription:
   de: |
     Jährliche Mitgliederversammlung von Los Caracoles. Alle Mitglieder sind eingeladen.

@@ -96,6 +96,14 @@ content:
         description: "Uhrzeit in Bern, zum Beispiel 18:30"
         type: string
         pattern: '^([01][0-9]|2[0-3]):[0-5][0-9]$'
+      - name: online
+        label: Online-Veranstaltung
+        description: Bei Online-Veranstaltungen werden physische Ortsangaben und Anreisehinweise ignoriert.
+        type: boolean
+      - name: platform
+        label: Plattform
+        description: Optionaler Name der Online-Plattform, zum Beispiel Jitsi.
+        type: string
       - name: venueRef
         label: Gespeicherter Veranstaltungsort
         description: "Optional. Bei einer Auswahl werden Name, Adresse und Kartenposition des gespeicherten Orts verwendet."
@@ -106,7 +114,7 @@ content:
           label: "{primary}"
       - name: venue
         label: Veranstaltungsort (manuell)
-        description: "Ausfüllen, wenn kein gespeicherter Veranstaltungsort ausgewählt ist."
+        description: "Für Veranstaltungen vor Ort ohne gespeicherten Veranstaltungsort."
         type: string
       - name: address
         label: Adresse

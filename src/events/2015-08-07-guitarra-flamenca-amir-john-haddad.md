@@ -5,7 +5,7 @@ organizer: "Los Caracoles"
 eventDate: "2015-08-07"
 eventTime: "21:30"
 doorsTime: "21:00"
-venue: "The White Rabbit - Health Club,Thunstrasse 7, 3005 Bern"
+venueRef: src/_data/venues/white-rabbit.json
 admission: "CHF 25 · für Mitglieder CHF 20"
 legacyId: "178"
 eventDescription:

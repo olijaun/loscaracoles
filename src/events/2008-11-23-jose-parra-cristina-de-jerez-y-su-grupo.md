@@ -5,7 +5,7 @@ organizer: "Los Caracoles"
 eventDate: "2008-11-23"
 eventTime: "20:15"
 doorsTime: "19:30"
-venue: "Vidmarhallen , Könizstrasse 161, 3097 Bern"
+venueRef: src/_data/venues/vidmarhallen.json
 admission: "CHF 35 · CHF 5 Ermässigung · für Mitglieder gratis"
 legacyId: "99"
 eventDescription:

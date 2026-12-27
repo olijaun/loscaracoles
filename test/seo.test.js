@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { pageMetadata } from "../lib/seo.js";
+import { resolveEventLocation, localizeEventLocation } from "../lib/venues.js";
 import { relatedConcerts } from "../lib/events.js";
 
 const root = "https://example.org/preview/";
@@ -35,4 +36,22 @@ test("related concerts require shared artists and exclude the current event", ()
     url: "/events/" + name + "/", data: { artists: i ? event.artists : ["Other"] },
   }));
   assert.deepEqual(relatedConcerts(items, event.artists, event.page.url), [items[1]]);
+});
+
+test("online events ignore physical locations and support an optional platform", () => {
+  const location = resolveEventLocation({
+    online: true, platform: " Jitsi ", venueRef: "unused", address: "Bern",
+    directions: { de: "Bus" },
+  });
+  const de = localizeEventLocation(location);
+  assert.equal(de.venue, "Online über Jitsi");
+  assert.equal(localizeEventLocation(location, "es").venue, "En línea a través de Jitsi");
+  assert.equal(de.address, undefined);
+  assert.equal(de.directions, undefined);
+  const [online] = nodes({ ...event, metadataLocation: de });
+  assert.equal(online.eventAttendanceMode, "https://schema.org/OnlineEventAttendanceMode");
+  assert.deepEqual(online.location, { "@type": "VirtualLocation", name: "Jitsi" });
+  const generic = resolveEventLocation({ online: true });
+  assert.equal(localizeEventLocation(generic).venue, "Online");
+  assert.equal(localizeEventLocation(generic, "es").venue, "En línea");
 });

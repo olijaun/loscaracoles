@@ -5,7 +5,7 @@ organizer: "Fremdveranstaltung"
 eventDate: "2015-11-21"
 eventTime: "22:00"
 doorsTime: "21:00"
-venue: "Gaskessel, Sandrainstrasse 25, 3007 Bern"
+venueRef: src/_data/venues/gaskessel.json
 admission: "CHF 36 · für Mitglieder CHF 32"
 legacyId: "197"
 eventDescription:

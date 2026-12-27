@@ -5,7 +5,7 @@ organizer: "Fremdveranstaltung"
 eventDate: "2016-09-11"
 eventTime: "17:00"
 doorsTime: "16:00"
-venue: "Kuturhof Schloss Köniz, Mühlernstr.11, 3098 Köniz"
+venueRef: src/_data/venues/kulturhof.json
 admission: "CHF 30 · CHF 5 Ermässigung · für Mitglieder CHF 25"
 legacyId: "217"
 eventDescription:

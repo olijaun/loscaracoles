@@ -4,9 +4,10 @@ summary: "Sommerliches Flamenco-Treffen von Los Caracoles mit Grill und Konzert 
 organizer: "Los Caracoles"
 eventDate: "2024-08-31"
 eventTime: "18:00"
-venue: "Lorrainestrasse 4, Bern"
-latitude: "46.9549634"
-longitude: "7.4455585"
+venueRef: src/_data/venues/keller-lorrainestrasse.json
+venueLabel:
+  de: Lorrainestrasse 4
+  es: Lorrainestrasse 4
 eventDescription:
   de: |
     Los Caracoles lädt alle FlamencoliebhaberInnen zum sommerlichen Outdoor-Flamencotreffen ein!

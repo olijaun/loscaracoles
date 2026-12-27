@@ -4,8 +4,7 @@ summary: "Reine Flamenco-Leidenschaft mit dem Flamenco Studio Manuela (Kinder, J
 organizer: "Fremdveranstaltung"
 eventDate: "2026-09-13"
 eventTime: "17:00"
-venue: "Kulturhof Schloss Köniz"
-address: "Muhlernstrasse 11, 3098 Köniz"
+venueRef: src/_data/venues/kulturhof.json
 eventDescription:
   de: |2+
 

@@ -4,7 +4,10 @@ summary: "Ein Flamencoabend mit der Sängerin, Tänzerin und Gitarristin María 
 organizer: "Los Caracoles"
 eventDate: "2019-02-09"
 eventTime: "20:00"
-venue: "Lorrainestrasse 4, Bern"
+venueRef: src/_data/venues/keller-lorrainestrasse.json
+venueLabel:
+  de: Lorrainestrasse 4
+  es: Lorrainestrasse 4
 image: /media/events/archive-2019-02-09-el-macareno-und-maria-ventura.webp
 imageAlt: "María Ventura und El Macareno mit Gitarren"
 eventDescription:

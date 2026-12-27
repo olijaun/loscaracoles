@@ -5,7 +5,7 @@ organizer: "Los Caracoles"
 eventDate: "2004-10-30"
 eventTime: "21:00"
 doorsTime: "20:30"
-venue: "Dampfzentrale Bern"
+venueRef: src/_data/venues/dampfzentrale.json
 admission: "CHF 28 · CHF 5 Ermässigung · für Mitglieder gratis"
 legacyId: "52"
 eventDescription:

@@ -5,7 +5,7 @@ organizer: "Los Caracoles"
 eventDate: "2012-09-21"
 eventTime: "20:30"
 doorsTime: "20:00"
-venue: "Vidmarhallen, Könizstr. 161, 3097 Bern"
+venueRef: src/_data/venues/vidmarhallen.json
 admission: "CHF 35 · CHF 5 Ermässigung · für Mitglieder gratis"
 legacyId: "144"
 eventDescription:

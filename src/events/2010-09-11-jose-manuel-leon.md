@@ -5,7 +5,7 @@ organizer: "Los Caracoles"
 eventDate: "2010-09-11"
 eventTime: "20:30"
 doorsTime: "19:30"
-venue: "Vidmarhallen ( bejazzclub Vidmar 2 )  3097 Bern"
+venueRef: src/_data/venues/bejazz-club.json
 admission: "CHF 35 · CHF 5 Ermässigung · für Mitglieder gratis"
 legacyId: "127"
 eventDescription:

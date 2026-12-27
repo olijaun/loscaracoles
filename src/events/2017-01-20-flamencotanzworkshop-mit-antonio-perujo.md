@@ -3,7 +3,7 @@ title: "Flamencotanzworkshop mit Antonio Perujo"
 summary: "Flamenco- und Kastagnetten-Workshops mit Antonio Perujo vom 20. bis 22. Januar 2017"
 organizer: "Fremdveranstaltung"
 eventDate: "2017-01-20"
-venue: "Flamenco-Studio Susana Bern"
+venueRef: src/_data/venues/tanzstudio-susana.json
 legacyId: "227"
 eventDescription:
   de: |2+

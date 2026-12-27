@@ -5,7 +5,7 @@ organizer: "Los Caracoles"
 eventDate: "2014-11-01"
 eventTime: "20:30"
 doorsTime: "20:00"
-venue: "Vidmarhallen (Vidmar2) Könizstr. 161, 3097 Bern"
+venueRef: src/_data/venues/vidmarhallen.json
 admission: "CHF 35 · CHF 5 Ermässigung · für Mitglieder gratis"
 legacyId: "168"
 eventDescription:

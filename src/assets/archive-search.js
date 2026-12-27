@@ -28,6 +28,7 @@ function loadIndex() {
     const entries = await response.json();
     return entries.map((event) => {
       const title = normalize(event.title);
+      if (event.venueEs && document.documentElement.lang.startsWith("es")) event.venue = event.venueEs;
       const place = normalize([event.venue, event.address].join(" "));
       const text = normalize([event.summary, event.description].join(" "));
       return { ...event, searchTitle: title, searchPlace: place, searchText: `${title} ${place} ${text}` };

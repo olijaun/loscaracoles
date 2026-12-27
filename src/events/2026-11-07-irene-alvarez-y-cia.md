@@ -4,7 +4,7 @@ summary: "Irene Alvarez und ihre Compagnie zeigen Flamenco mit Tanz, Gesang, Git
 organizer: Los Caracoles
 eventDate: "2026-11-07"
 eventTime: "20:00"
-venue: "Gaskessel Bern"
+venueRef: src/_data/venues/gaskessel.json
 image: /media/events/archive-2026-11-07-irene-alvarez-y-cia.webp
 imageAlt: "Publikum im Gaskessel vor dem Auftritt von Irene Álvarez y Cía"
 eventDescription:

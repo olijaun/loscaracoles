@@ -4,7 +4,7 @@ summary: "Hola Aficionad@"
 organizer: "Los Caracoles"
 eventDate: "2017-10-27"
 eventTime: "18:00"
-venue: "Keller,Lorrainestrasse 4, 3013 Bern"
+venueRef: src/_data/venues/keller-lorrainestrasse.json
 legacyId: "243"
 eventDescription:
   de: |2+

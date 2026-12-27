@@ -4,7 +4,7 @@ summary: "Wieder zeigen Schülerinnen und Schüler der Berner Flamencotanzschule
 organizer: "Los Caracoles"
 eventDate: "2007-06-17"
 eventTime: "19:00"
-venue: "HaberHuus, Schloss Köniz, Muhlernstr.9, 3098 Köniz"
+venueRef: src/_data/venues/haberhuus.json
 admission: "CHF 20 · CHF 5 Ermässigung · für Mitglieder gratis"
 legacyId: "86"
 eventDescription:

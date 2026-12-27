@@ -5,8 +5,7 @@ organizer: "Fremdveranstaltung"
 eventDate: "2026-10-18"
 eventTime: "17:00"
 doorsTime: "16:00"
-venue: "BeJazz-Club, Vidmarhalle 2"
-address: "Könizstrasse 161, Bern-Liebefeld"
+venueRef: src/_data/venues/bejazz-club.json
 eventDescription:
   de: |2+
 

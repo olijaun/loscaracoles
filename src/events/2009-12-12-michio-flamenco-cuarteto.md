@@ -5,7 +5,7 @@ organizer: "Los Caracoles"
 eventDate: "2009-12-12"
 eventTime: "20:30"
 doorsTime: "19:30"
-venue: "Vidmarhallen ( Vidmar 2 )"
+venueRef: src/_data/venues/vidmarhallen.json
 admission: "CHF 30 · CHF 5 Ermässigung · für Mitglieder gratis"
 legacyId: "117"
 eventDescription:

@@ -5,7 +5,10 @@ organizer: "Los Caracoles"
 eventDate: "2017-06-09"
 eventTime: "18:00"
 doorsTime: "17:45"
-venue: "Lorrainestrasse 4. 3013 Bern"
+venueRef: src/_data/venues/keller-lorrainestrasse.json
+venueLabel:
+  de: Lorrainestrasse 4
+  es: Lorrainestrasse 4
 admission: "CHF 60"
 legacyId: "234"
 eventDescription:

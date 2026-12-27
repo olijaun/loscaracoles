@@ -4,7 +4,7 @@ summary: "Vicente Cortés gehört zu den hervorragendsten Gitarristen der 'Nuevo
 organizer: "Fremdveranstaltung"
 eventDate: "2015-10-17"
 eventTime: "20:30"
-venue: "Kunsthaus Interlaken"
+venueRef: src/_data/venues/kunsthaus-interlaken.json
 admission: "CHF 25 · CHF 10 Ermässigung · für Mitglieder CHF 20"
 legacyId: "192"
 eventDescription:

@@ -5,7 +5,7 @@ organizer: "Los Caracoles"
 eventDate: "2011-02-05"
 eventTime: "20:30"
 doorsTime: "19:30"
-venue: "Vidmarhallen (Vidmar 2 bejazzclub)"
+venueRef: src/_data/venues/bejazz-club.json
 admission: "CHF 30 · CHF 5 Ermässigung · für Mitglieder gratis"
 legacyId: "130"
 eventDescription:

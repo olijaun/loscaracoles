@@ -5,7 +5,7 @@ organizer: "Fremdveranstaltung"
 eventDate: "2016-06-10"
 eventTime: "19:00"
 doorsTime: "20:00"
-venue: "ONO, Kramgasse 6, 3011 Bern"
+venueRef: src/_data/venues/ono.json
 admission: "CHF 30 · für Mitglieder CHF 25"
 legacyId: "215"
 eventDescription:

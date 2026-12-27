@@ -1,0 +1,10 @@
+{
+  "name": "Dampfzentrale Bern",
+  "address": "Marzilistrasse 47, 3005 Bern",
+  "latitude": "46.940533",
+  "longitude": "7.444015",
+  "directions": {
+    "de": "Vom Bahnhof Bern erreichst du die Dampfzentrale zu Fuss in etwa 15 Minuten. Geh über die Kleine Schanze hinunter ins Marzili und folge der Marzilistrasse am Freibad entlang. Biege beim Kreisel links ab. Am späteren Abend fährt auch der Bus 30 bis zur Haltestelle Dampfzentrale.",
+    "es": "Desde la estación de Berna se tarda unos 15 minutos a pie. Cruza el parque Kleine Schanze, baja al barrio de Marzili y sigue la Marzilistrasse junto a la piscina al aire libre. En la rotonda, gira a la izquierda. A última hora de la noche también puedes tomar el autobús 30 hasta la parada Dampfzentrale."
+  }
+}

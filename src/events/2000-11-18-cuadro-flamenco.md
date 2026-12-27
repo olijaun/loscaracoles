@@ -3,7 +3,9 @@ title: "CUADRO FLAMENCO"
 summary: "Ursula Moreno, Tanz · Paco de la Línea, Gesang · Antonio Andrade, Gitarre und weitere Mitwirkende."
 organizer: "Los Caracoles"
 eventDate: "2000-11-18"
-venue: "Musikkeller Dampfzentrale Bern"
+venueRef: src/_data/venues/dampfzentrale.json
+venueLabel:
+  de: Musikkeller Dampfzentrale Bern
 legacyId: "9"
 eventDescription:
   de: |2+

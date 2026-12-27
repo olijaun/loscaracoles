@@ -4,7 +4,7 @@ summary: "Am 18. März 2017 haben wir kurzfristig ein spannendes Vivencias flame
 organizer: "Los Caracoles"
 eventDate: "2017-03-18"
 eventTime: "19:00"
-venue: "Keller,Lorrainestrasse 4, 3013 Bern"
+venueRef: src/_data/venues/keller-lorrainestrasse.json
 legacyId: "222"
 eventDescription:
   de: |2+

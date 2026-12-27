@@ -5,8 +5,7 @@ organizer: "Los Caracoles"
 eventDate: "2021-10-24"
 eventTime: "16:00"
 endTime: "20:00"
-venue: "Keller an der Lorrainestrasse"
-address: "Lorrainestrasse 4, Bern"
+venueRef: src/_data/venues/keller-lorrainestrasse.json
 admission: "Kollekte"
 image: /media/events/archive-2021-10-24-flamencotreffen-mit-yorgos-valiris.webp
 imageAlt: "Yorgos Valiris mit seiner Flamencogitarre"

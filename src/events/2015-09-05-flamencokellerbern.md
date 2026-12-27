@@ -4,7 +4,7 @@ summary: "Apéro und Encuentro Flamenco zum Abschied von der Münstergasse 39"
 organizer: "Los Caracoles"
 eventDate: "2015-09-05"
 eventTime: "19:00"
-venue: "FlamencoKellerBern, Münstergasse 39, 3013 Bern"
+venueRef: src/_data/venues/flamencokeller-muenstergasse-39.json
 admission: "für Mitglieder gratis"
 legacyId: "179"
 eventDescription:

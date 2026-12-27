@@ -6,7 +6,7 @@ eventDate: "2019-06-15"
 eventTime: "12:00"
 endDate: "2019-06-16"
 endTime: "15:45"
-venue: "Ubezio Fotoatelier, Vidmarhallen"
+venueRef: src/_data/venues/ubezio-fotoatelier.json
 eventDescription:
   de: |
     Bitte schaue alle Daten auf dem Flyer

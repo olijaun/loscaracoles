@@ -5,7 +5,7 @@ organizer: "Los Caracoles"
 eventDate: "2013-02-23"
 eventTime: "20:30"
 doorsTime: "19:30"
-venue: "ONO, Kramgasse 6, 3011 Bern"
+venueRef: src/_data/venues/ono.json
 admission: "CHF 25 · CHF 5 Ermässigung · für Mitglieder gratis"
 legacyId: "147"
 eventDescription:

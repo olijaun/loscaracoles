@@ -4,7 +4,8 @@ summary: "Los Caracoles lud während der Corona-Zeit zum ersten Online-Vivencias
 organizer: "Los Caracoles"
 eventDate: "2020-04-18"
 eventTime: "20:00"
-venue: "Online über Jitsi"
+online: true
+platform: Jitsi
 eventDescription:
   de: |
     Wegen Corona versuchen wir etwas Neues: ein Online Vivencias. Alle Flamencointeressierten sind herzlich dazu eingeladen, am 18.04.2020 um 20:00 unter folgender Adresse am ersten “Online Vivencias” teilzunehmen.

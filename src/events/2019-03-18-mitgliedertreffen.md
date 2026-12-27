@@ -4,8 +4,7 @@ summary: "Die Mitglieder besprachen Konzertideen und Vereinsfragen und musiziert
 organizer: "Los Caracoles"
 eventDate: "2019-03-18"
 eventTime: "19:00"
-venue: "Keller an der Lorrainestrasse"
-address: "Lorrainestrasse 4, 3013 Bern"
+venueRef: src/_data/venues/keller-lorrainestrasse.json
 admission: "Eintritt frei"
 eventDescription:
   de: |

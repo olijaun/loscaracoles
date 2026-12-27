@@ -1,0 +1,10 @@
+{
+  "name": "Mahogany Hall",
+  "address": "Klösterlistutz 18, 3013 Bern",
+  "latitude": "46.948925",
+  "longitude": "7.459390",
+  "directions": {
+    "de": "Nimm am Bahnhof Bern den Bus 12 Richtung Zentrum Paul Klee bis zur Haltestelle Bärenpark. Über die Treppe neben dem Parkplatz kommst du in etwa einer Minute hinunter zur Mahogany Hall.",
+    "es": "En la estación de Berna, toma el autobús 12 en dirección a Zentrum Paul Klee hasta la parada Bärenpark. Baja por las escaleras junto al aparcamiento y en un minuto llegarás a la Mahogany Hall."
+  }
+}

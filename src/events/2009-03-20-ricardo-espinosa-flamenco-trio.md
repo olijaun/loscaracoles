@@ -5,7 +5,7 @@ organizer: "Los Caracoles"
 eventDate: "2009-03-20"
 eventTime: "20:30"
 doorsTime: "19:30"
-venue: "Vidmarhallen, Könizstrasse 161, 3097 Bern"
+venueRef: src/_data/venues/vidmarhallen.json
 admission: "CHF 35 · CHF 5 Ermässigung · für Mitglieder gratis"
 legacyId: "104"
 eventDescription:

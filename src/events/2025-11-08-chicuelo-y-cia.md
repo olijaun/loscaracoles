@@ -4,8 +4,7 @@ summary: "Juan Gómez «Chicuelo» und sein Ensemble traten am dritten Festivala
 organizer: "Fremdveranstaltung"
 eventDate: "2025-11-08"
 eventTime: "20:00"
-venue: "PROGR Bern"
-address: "Waisenhausplatz 30, 3011 Bern"
+venueRef: src/_data/venues/progr.json
 image: /media/events/archive-2025-11-08-chicuelo-y-cia.webp
 imageAlt: "Chicuelo und sein Ensemble auf der Bühne im PROGR"
 eventDescription:

@@ -5,7 +5,7 @@ organizer: "Los Caracoles"
 eventDate: "2016-10-07"
 eventTime: "20:15"
 doorsTime: "19:30"
-venue: "Vidmarhallen (Vidmar2), Könizstr.161, 3097 Bern"
+venueRef: src/_data/venues/vidmarhallen.json
 admission: "CHF 30 · CHF 5 Ermässigung · für Mitglieder gratis"
 legacyId: "212"
 eventDescription:

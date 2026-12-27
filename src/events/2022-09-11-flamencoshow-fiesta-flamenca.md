@@ -4,7 +4,7 @@ summary: "Das Flamenco Studio Manuela tanzte in der Schlossschüür zu Gitarre v
 organizer: "Fremdveranstaltung"
 eventDate: "2022-09-11"
 eventTime: "16:00"
-venue: "Kulturhof Schloss Köniz"
+venueRef: src/_data/venues/kulturhof.json
 image: /media/events/archive-2022-09-11-flamencoshow-fiesta-flamenca.webp
 imageAlt: "Werbebild zur Fiesta Flamenca mit Tänzerin und Kulturhof-Logo"
 eventDescription:

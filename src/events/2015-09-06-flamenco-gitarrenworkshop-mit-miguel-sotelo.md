@@ -4,7 +4,7 @@ summary: "Flamenco Gitarrenworkshop mit Miguel Sotelo · Taller Flamenco, Rathau
 organizer: "Fremdveranstaltung"
 eventDate: "2015-09-06"
 eventTime: "13:00"
-venue: "Taller Flamenco, Rathausgasse 34, 3011 Bern"
+venueRef: src/_data/venues/taller-flamenco.json
 admission: "für Mitglieder CHF 90"
 legacyId: "181"
 eventDescription:

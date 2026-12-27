@@ -5,7 +5,7 @@ organizer: "Los Caracoles"
 eventDate: "2014-09-06"
 eventTime: "20:00"
 doorsTime: "19:00"
-venue: "ONO, Kramgass 6, 3011 BERN"
+venueRef: src/_data/venues/ono.json
 admission: "CHF 30 · CHF 5 Ermässigung · für Mitglieder gratis"
 legacyId: "167"
 eventDescription:

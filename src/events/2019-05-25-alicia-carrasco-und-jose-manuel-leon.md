@@ -5,10 +5,7 @@ organizer: "Los Caracoles"
 eventDate: "2019-05-25"
 eventTime: "20:30"
 doorsTime: "19:45"
-venue: "FlamencoKellerBern"
-address: "Rathausgasse 23, 3011 Bern"
-latitude: "46.9484017"
-longitude: "7.4508353"
+venueRef: src/_data/venues/flamencokeller-bern.json
 image: /media/events/archive-2019-05-25-alicia-carrasco-und-jose-manuel-leon.webp
 imageAlt: "Alicia Carrasco und José Manuel León auf der Bühne"
 eventDescription:

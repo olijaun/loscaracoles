@@ -5,10 +5,7 @@ organizer: "Fremdveranstaltung"
 eventDate: "2020-10-15"
 eventTime: "18:00"
 endDate: "2020-10-17"
-venue: "FlamencoKellerBern"
-address: "Rathausgasse 23, 3011 Bern"
-latitude: "46.9484017"
-longitude: "7.4508353"
+venueRef: src/_data/venues/flamencokeller-bern.json
 eventDescription:
   de: |
     [„El Gamba de Jerez“](<http://www.davidelgamba.com/de/>) unterrichtet in lockerer und angenehmer Atmosphäre die verschiedenen Stile und Rhythmen (compas) des Flamencos. Sein\

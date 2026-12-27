@@ -4,7 +4,7 @@ summary: "Querid@as aficionados"
 organizer: "Los Caracoles"
 eventDate: "2017-02-03"
 eventTime: "20:15"
-venue: "Keller, Lorrainestrasse 4, 3013 Bern"
+venueRef: src/_data/venues/keller-lorrainestrasse.json
 admission: "für Mitglieder gratis"
 legacyId: "228"
 eventDescription:

@@ -3,7 +3,7 @@ title: "Compas-Workshop"
 summary: "Der Rhythmus-Compás-Workshop ist ideal für:"
 organizer: "Los Caracoles"
 eventDate: "2017-06-09"
-venue: "Keller,Lorrainestrasse 4, 3013 Bern"
+venueRef: src/_data/venues/keller-lorrainestrasse.json
 legacyId: "209"
 eventDescription:
   de: |2+

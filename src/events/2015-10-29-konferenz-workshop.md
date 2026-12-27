@@ -4,7 +4,7 @@ summary: "Konferenz - Workshop · Musigbörse, Rosenweg 37, 3007 Bern"
 organizer: "Fremdveranstaltung"
 eventDate: "2015-10-29"
 eventTime: "19:00"
-venue: "Musigbörse, Rosenweg 37, 3007 Bern"
+venueRef: src/_data/venues/musigboerse.json
 admission: "gratis · für Mitglieder gratis"
 legacyId: "195"
 eventDescription:
