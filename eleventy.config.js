@@ -1,7 +1,7 @@
 import { EleventyRenderPlugin } from "@11ty/eleventy";
 import { pageMetadata } from "./lib/seo.js";
 import { lookupAddress } from "./lib/address-map.js";
-import { imageDimensions } from "./lib/image-dimensions.js";
+import { cardSources, imageDimensions } from "./lib/image-dimensions.js";
 import { bernDate } from "./src/assets/concert-date.js";
 import { eventDates, formatEventDate, relatedConcerts, sortEvents } from "./lib/events.js";
 import { eventText, hasSpanishEvent, localizedText, localePath, organizerLabel } from "./lib/localization.js";
@@ -18,6 +18,16 @@ export default function (config) {
   });
   config.addLiquidFilter("lookupAddress", lookupAddress);
   config.addLiquidFilter("imageDimensions", imageDimensions);
+  const cardCache = new Map();
+  let output;
+  config.on("eleventy.before", ({ directories }) => {
+    cardCache.clear();
+    output = directories.output;
+  });
+  config.addLiquidFilter("cardSources", (src) => {
+    if (!cardCache.has(src)) cardCache.set(src, cardSources(src, output));
+    return cardCache.get(src);
+  });
   config.addPassthroughCopy({ "src/assets": "assets", "src/media": "media" });
   config.addGlobalData("buildDate", () => bernDate());
 

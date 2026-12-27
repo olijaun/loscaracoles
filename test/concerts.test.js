@@ -6,6 +6,7 @@ import { bernDate } from "../src/assets/concert-date.js";
 const filters = {};
 const collections = {};
 configure({
+  on() {},
   addPlugin() {},
   addPassthroughCopy() {},
   addLiquidFilter() {},
