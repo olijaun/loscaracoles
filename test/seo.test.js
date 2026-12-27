@@ -81,3 +81,11 @@ test("only performers with an official website get a URL", () => {
     { "@type": "Person", name: "Second" },
   ]);
 });
+
+test("localized SEO titles keep archive pagination and avoid duplicate branding", () => {
+  const data = { lang: "es", seo: {}, labels: {}, page: { url: "/es/archiv/seite/2/" },
+    pagination: { pageNumber: 1 }, title: "Archivo", seoTitle: "Archivo de flamenco en Berna" };
+  assert.equal(pageMetadata(data, root).title, "Archivo de flamenco en Berna · Página 2 · Los Caracoles");
+  const club = { ...data, page: { url: "/es/verein/" }, seoTitle: "Peña Flamenca Los Caracoles · Flamenco en Berna" };
+  assert.equal(pageMetadata(club, root).title, club.seoTitle);
+});
