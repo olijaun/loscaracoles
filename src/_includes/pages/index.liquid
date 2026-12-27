@@ -16,7 +16,9 @@
         {% assign cover = concert.data.recap.photos.first %}
         <section class="wrap recap-feature">
           <a href="{{ concert.url | append: "rueckblick/" | localePath: lang | url }}">
-            <img src="{{ cover.file | url }}-1280.webp" srcset="{{ cover.file | url }}-640.webp 640w, {{ cover.file | url }}-1280.webp 1280w, {{ cover.file | url }}-{{ cover.width | default: 2400 }}.webp {{ cover.width | default: 2400 }}w" sizes="auto, 95vw" alt="{{ cover.alt | localizedText: lang | escape }}" loading="lazy">
+            <img src="{{ cover.file | url }}-1280.webp" srcset="{{ cover.file | url }}-640.webp 640w, {{ cover.file | url }}-1280.webp 1280w, {{ cover.file | url }}-{{ cover.width | default: 2400 }}.webp {{ cover.width | default: 2400 }}w" sizes="auto, 95vw"
+              width="{{ cover.width | default: 2400 }}" height="{% if cover.height %}{{ cover.height }}{% elsif cover.portrait %}3600{% else %}1600{% endif %}"
+              alt="{{ cover.alt | localizedText: lang | escape }}" loading="lazy">
             <div>
               <p class="label">{% if lang == "es" %}Así fue{% else %}Rückblick{% endif %} · {{ concert.eventDate | concertDate: lang }}</p>
               <h2>{{ concert.data | eventText: "title", lang | escape }}</h2>

@@ -17,7 +17,7 @@
       <div class="event-cover">
         {% if concert.data.image and concert.data.image != empty %}
           <a class="event-cover-link" href="{{ eventUrl }}"{% if lang == "es" and cardLang == "de" %} hreflang="de-CH" lang="de-CH"{% endif %} aria-label="{{ eventTitle }}">
-            <img src="{{ concert.data.image | url | escape }}" alt="{{ concert.data | eventText: "imageAlt", lang | default: "" | escape }}" loading="lazy" decoding="async">
+            <img src="{{ concert.data.image | url | escape }}" alt="{{ concert.data | eventText: "imageAlt", lang | default: "" | escape }}"{{ concert.data.image | imageDimensions }} loading="lazy" decoding="async">
           </a>
         {% endif %}
         <time datetime="{{ concert.eventDate }}">

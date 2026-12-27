@@ -1,6 +1,7 @@
 import { EleventyRenderPlugin } from "@11ty/eleventy";
 import { pageMetadata } from "./lib/seo.js";
 import { lookupAddress } from "./lib/address-map.js";
+import { imageDimensions } from "./lib/image-dimensions.js";
 import { bernDate } from "./src/assets/concert-date.js";
 import { eventDates, formatEventDate, relatedConcerts, sortEvents } from "./lib/events.js";
 import { eventText, hasSpanishEvent, localizedText, localePath, organizerLabel } from "./lib/localization.js";
@@ -16,6 +17,7 @@ export default function (config) {
     return pageMetadata(this.context.getAll(), root);
   });
   config.addLiquidFilter("lookupAddress", lookupAddress);
+  config.addLiquidFilter("imageDimensions", imageDimensions);
   config.addPassthroughCopy({ "src/assets": "assets", "src/media": "media" });
   config.addGlobalData("buildDate", () => bernDate());
 

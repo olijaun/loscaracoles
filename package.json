@@ -2,13 +2,17 @@
   "name": "los-caracoles",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=22" },
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "build": "eleventy",
     "start": "eleventy --serve",
     "test": "node --test"
   },
   "devDependencies": {
-    "@11ty/eleventy": "3.1.2"
+    "@11ty/eleventy": "3.1.2",
+    "image-size": "2.4.0",
+    "sharp": "0.34.5"
   }
 }

@@ -93,7 +93,7 @@ layout: base.liquid
           {% if image and image != empty %}
             {% assign imageUrl = image | url | escape %}
             <a class="concert-image-link" href="{{ imageUrl }}"{% if localizedImageAlt == nil or localizedImageAlt == empty %} aria-label="{{ labels.openEventImage }}"{% endif %}>
-              <img class="concert-image" src="{{ imageUrl }}" alt="{{ localizedImageAlt | default: "" | escape }}">
+              <img class="concert-image" src="{{ imageUrl }}" alt="{{ localizedImageAlt | default: "" | escape }}"{{ image | imageDimensions }}>
             </a>
           {% endif %}
         </div>
