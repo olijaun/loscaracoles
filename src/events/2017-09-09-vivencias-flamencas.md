@@ -27,5 +27,5 @@ eventDescription:
 
     - Die Teilnahme ist gratis. Eine Kollekte ist erwünscht. Tapas und Wein dürfen gerne mitgebracht werden. Eine Anmeldung ist nicht notwenig.
 
-    - - [www.pjeanmairet.com](<https://www.pjeanmairet.com>)
+    - - [Philippe Jean-Mairet – Biografie bei The Classical Guitar Store (Englisch)](<https://www.classicalguitarstore.com/philippe-jean-mairet/>)
 ---

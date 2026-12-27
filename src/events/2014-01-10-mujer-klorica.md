@@ -40,5 +40,5 @@ eventDescription:
     - [José Manuel León – Biografie bei DeFlamenco](<https://www.deflamenco.com/revista/guitarra/jose-manuel-leon-3.html>)
     - [Miguel Hiroshi . - morning sounds](<https://www.youtube.com/watch?v=OPf8IQPtANc>)
     - [Miguel Hiroshi . - Cajon Solo](<https://www.youtube.com/watch?v=jkYj7stMUCw>)
-    - [www.flamencovivo.ch](<https://www.flamencovivo.ch>)
+    - [flamencovivo – Geschichte des Vereins](../../verein/)
 ---

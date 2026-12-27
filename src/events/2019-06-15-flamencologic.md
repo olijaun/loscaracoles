@@ -7,11 +7,10 @@ eventTime: "12:00"
 endDate: "2019-06-16"
 endTime: "15:45"
 venueRef: src/_data/venues/ubezio-fotoatelier.json
+archiveSource: "https://web.archive.org/web/20191119232548/https://www.loscaracoles.ch/veranstaltungen/flamencologic-zeitreise-durch-das-goldige-zeitalter-des-flamencos/"
 eventDescription:
   de: |
     Bitte schaue alle Daten auf dem Flyer
 
     flamencologic-Workshop
-
-    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20191119232548/https://www.loscaracoles.ch/veranstaltungen/flamencologic-zeitreise-durch-das-goldige-zeitalter-des-flamencos/)
 ---

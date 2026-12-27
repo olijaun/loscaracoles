@@ -252,6 +252,10 @@ content:
                   - { name: es, label: Español, type: string }
               - { name: wide, label: Volle Breite, type: boolean }
               - { name: portrait, label: Hochformat, type: boolean }
+      - name: archiveSource
+        label: Archivquelle
+        description: "Link zur früheren Ankündigung in der Wayback Machine. Wird auf der Website nicht angezeigt."
+        type: string
       - name: eventDescription
         label: Beschreibung
         description: "Die deutsche Beschreibung ist der Haupttext. Eine spanische Beschreibung veröffentlicht für einen kommenden Termin auch eine spanische Detailseite."

@@ -31,5 +31,5 @@ eventDescription:
     - [Webseite Pedro Javier Gonzalez](<https://www.pedrojaviergonzalez.com>)
     - [Pedro Javier Gonzalez - Solo](<https://www.bing.com/videos/search?q=pedro+javier+gonzalez&&view=detail&mid=1CC8B734EAE313A97FAD1CC8B734EAE313A97FAD&rvsmid=70BA1F1518B64EAFB3E870BA1F1518B64EAFB3E8&fsscr=0>)
     - [Pedro Javier Gonzalez - Trio](<https://www.bing.com/videos/search?q=pedro+javier+gonzalez&&view=detail&mid=03E15D394705E89A1ECC03E15D394705E89A1ECC&rvsmid=70BA1F1518B64EAFB3E870BA1F1518B64EAFB3E8&fsscr=-495>)
-    - [Pedro Javier Gonzalez Trio /Tommy Emmanuel /John Jorgeson](<https://www.youtube.com/watch?v=igZuBwK61ag>)
+    - [Pedro Javier González Trio mit Tommy Emmanuel und John Jorgenson – Sultans of Swing](<https://www.youtube.com/watch?v=EFDFpS9_ZWY>)
 ---

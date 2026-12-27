@@ -30,6 +30,6 @@ eventDescription:
 
     ## Weitere Hinweise
 
-    - [Miguel Ángel Cortés Entrevista](<https://www.youtube.com/watch?v=Xs86r7pfHfU&feature=related>)
+    - [Miguel Ángel Cortés im Interview mit CRN Giralda (2009, Teil 1)](<https://www.youtube.com/watch?v=GDEl1jrpxPU>)
     - [Miguel Ángel Cortés](<https://www.youtube.com/watch?v=OpDNa58-Nvk&feature=related>)
 ---

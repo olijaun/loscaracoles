@@ -6,6 +6,7 @@ eventDate: "2020-03-09"
 eventTime: "20:00"
 endTime: "22:00"
 venueRef: src/_data/venues/keller-lorrainestrasse.json
+archiveSource: "https://web.archive.org/web/20200924154210/https://www.loscaracoles.ch/veranstaltungen/mitgliederversammlung-loscaracoles/"
 eventDescription:
   de: |
     Jährliche Mitgliederversammlung von Los Caracoles. Alle Mitglieder sind eingeladen.
@@ -20,6 +21,4 @@ eventDescription:
     - Wahl der Präsidentin/des Präsidenten
     - Wahl der Vorstandsmitglieder
     - Beschlussfassung über Anträge und Verschiedenes
-
-    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20200924154210/https://www.loscaracoles.ch/veranstaltungen/mitgliederversammlung-loscaracoles/)
 ---

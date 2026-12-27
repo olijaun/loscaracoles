@@ -9,6 +9,7 @@ venueRef: src/_data/venues/la-ursula.json
 admission: "Kollekte"
 image: /media/events/archive-2018-09-14-manuel-montero.webp
 imageAlt: "Manuel Montero spielt Gitarre auf der Bühne"
+archiveSource: "https://web.archive.org/web/20180905212137/http://www.loscaracoles.ch/veranstaltungen/konzert-manuel-montero.php"
 eventDescription:
   de: |
     Am Freitag den 14. September um 20:30 Uhr gibt uns Manuel an der Zieglerstrasse 26, in Bern ein Konzert in intimer Atmosphäre, wo er sich mit seiner Gitarre voll entfalten kann. Am Samstag von 15:00-17:15 (2 x 60min, 15min Pause) gibt Manuel für GitarristInnen einen Workshop zu seinem Buch «V Nuevo Estudios para guitarra Flamenca» an der Lorrainestrasse 4. Es ist ein grosser Gewinn für alle Lernhungrigen. Anmeldungen für den Workshop bitte an felix.wyss@gmx.ch
@@ -25,6 +26,4 @@ eventDescription:
     Das Konzert findet im Rahmen der “Vivencias” statt auf die wir ja schon mehrfach hingewiesen haben: Bei den Vivencias treffen sich Vereinsmitglieder und aber auch alle anderen Flamenco-Aficionad@s zum gemeinsamen Musizieren oder auch nur zum Zuhören in ungezwungener Atmosphäre, einem Glas Wein und Tapas. Gelegentlich findet zuvor ein kleiner Workshop oder ein Konzert statt und anschliessend hängt es von den Teilnehmenden ab, wie der Abend weiter verläuft.
 
     Am folgenden Tag leitete Manuel Montero an der Lorrainestrasse 4 einen Gitarrenworkshop zu seinem Lehrbuch.
-
-    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20180905212137/http://www.loscaracoles.ch/veranstaltungen/konzert-manuel-montero.php)
 ---

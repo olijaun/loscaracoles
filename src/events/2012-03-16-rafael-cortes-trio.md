@@ -11,7 +11,7 @@ legacyId: "142"
 eventDescription:
   de: |2+
 
-    - [▶ Rafael Cortés auf YouTube ansehen](<https://www.youtube.com/watch?v=359Bxg4Tp1w&feature=related>)
+    - [Ergänzung zum Archiv – Rafael Cortés spielt «Parando el tiempo» (live, veröffentlicht 2020)](<https://www.youtube.com/watch?v=iABUqIYnH1w>)
 
     ## Mitwirkende
 

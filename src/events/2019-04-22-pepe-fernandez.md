@@ -10,6 +10,7 @@ venueLabel:
   de: Workshophus (Musigbörse)
 image: /media/events/archive-2019-04-22-pepe-fernandez.webp
 imageAlt: "Pepe Fernández mit seiner Flamencogitarre"
+archiveSource: "https://web.archive.org/web/20190821043852/https://www.loscaracoles.ch/veranstaltungen/pepe-fernandez/"
 eventDescription:
   de: |
     **Achtung: Neu findet das Konzert in Workshophus statt (Musikbörse)\**Pepe Fernández (Gitarre)\
@@ -23,6 +24,4 @@ eventDescription:
     - Pepe Fernández, Gitarre
     - Antonio Fernández, Gitarre und Gesang
     - José Fernández «Tobalo», Perkussion
-
-    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20190821043852/https://www.loscaracoles.ch/veranstaltungen/pepe-fernandez/)
 ---

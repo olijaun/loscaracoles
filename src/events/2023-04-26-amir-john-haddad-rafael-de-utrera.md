@@ -8,6 +8,7 @@ endTime: "22:00"
 venueRef: src/_data/venues/ono.json
 image: /media/events/archive-2023-04-26-amir-john-haddad-rafael-de-utrera.webp
 imageAlt: "El Amir und Rafael de Utrera bei einem Bühnenauftritt"
+archiveSource: "https://web.archive.org/web/20230330043116/https://www.loscaracoles.ch/veranstaltungen/amir-john-haddad-rafael-de-utrera/"
 eventDescription:
   de: |
     Reservationen laufen über die [Seite vom ONO](<https://www.onobern.ch/events/amir-john-haddad-rafael-de-utrera/>).
@@ -20,7 +21,10 @@ eventDescription:
 
     El Amir wird erst einen Soloteil spielen und dann gemeinsam mit Rafael das Konzert fortsetzten. Dieses Konzert ist eine musikalische und künstlerische Offenbarung von zwei sehr sensiblen, virtuosen und ausdrucksstarken Künstlern.
 
-    [▶ El Amir & Rafael de Utrera Live - 26. April - ONO - 20:00 Uhr - Kramgasse 6 - Bern](https://www.youtube.com/watch?v=e7xR5fC6cBk)
+    **Konzertmitschnitte – El Amir und Rafael de Utrera am 26. April 2023 im ONO Bern**
+
+    - [Siguiriya](<https://www.youtube.com/watch?v=XkIN8m6lSFE>)
+    - [Alegrías](<https://www.youtube.com/watch?v=5uZgSXILEoM>)
 
     Zu Amir John Haddad – EL AMIR
 
@@ -60,6 +64,4 @@ eventDescription:
 
     - Amir John Haddad «El Amir», Gitarre
     - Rafael de Utrera, Gesang
-
-    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20230330043116/https://www.loscaracoles.ch/veranstaltungen/amir-john-haddad-rafael-de-utrera/)
 ---

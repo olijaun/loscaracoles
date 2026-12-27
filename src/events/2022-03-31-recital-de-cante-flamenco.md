@@ -12,6 +12,7 @@ endTime: "22:00"
 venueRef: src/_data/venues/ono.json
 image: /media/events/archive-2022-03-31-recital-de-cante-flamenco.webp
 imageAlt: "Gruppenbild von Rafael de Huelva, Elena Vicini und Alfredo Palacios in verfremdeten Farben"
+archiveSource: "https://web.archive.org/web/20220526204037/https://www.loscaracoles.ch/veranstaltungen/recital-de-cante-flamenco/"
 eventDescription:
   de: |
     Nach zweijähriger Covid-Zwangspause holen Alfredo Palacios und Rafael de Huelva ihre Meisterstücke aus dem Repertoire und spielen sie mit viel Freude und Begeisterung – wie im Flamenco üblich – traditionell und doch jedes Mal überraschend anders. Diesmal konnten sie Elena Vicini, eine der besten Flamencotänzerinnen der Schweiz, für den Auftritt im Kulturlokal ONO in Bern als Gast gewinnen. Freuen Sie sich auf sinnliche Gitarrensoli, die herbe Stimme des Sängers und die temperamentvolle Tanzbegleitung!
@@ -21,6 +22,4 @@ eventDescription:
      Alfredo Palacios, Gitarre
 
     ## Mitwirkende
-
-    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20220526204037/https://www.loscaracoles.ch/veranstaltungen/recital-de-cante-flamenco/)
 ---

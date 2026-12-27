@@ -15,6 +15,7 @@ venueLabel:
   de: Workshophus (Musigbörse)
 image: /media/events/archive-2019-12-21-navidad-flamenca.webp
 imageAlt: "Das Ensemble der Navidad Flamenca 2019"
+archiveSource: "https://web.archive.org/web/20191119235758/https://www.loscaracoles.ch/veranstaltungen/navidad-flamenca/"
 eventDescription:
   de: |
     **Navidad Flamenca**\
@@ -35,6 +36,4 @@ eventDescription:
     - Rafael de Huelva, Gesang
     - Nick Perrin und Alfredo Palacios, Gitarre
     - Regula Küffer, Flöte
-
-    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20191119235758/https://www.loscaracoles.ch/veranstaltungen/navidad-flamenca/)
 ---

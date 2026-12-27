@@ -36,7 +36,7 @@ eventDescription:
 
     - [Webseite Adrian Galia](<https://www.adriangalia.eu>)
     - [En Clave Flamenca](<https://www.youtube.com/watch?v=OpGMQalfzMo>)
-    - [Entrevista con un bailaor Adrián Galia](<https://www.youtube.com/watch?v=5C08J0uhiOg>)
+    - [Radiointerview mit Adrián Galia (2009, Teil 1 von 2)](<https://www.youtube.com/watch?v=K2m1aAv8Mz4>)
     - [Adrián Galia – Geschichte der Compagnie und «Gigantes del Flamenco»](<https://adriangalia.eu/cia-de-flamencos-adrian-galia/>)
 
     ## Mitwirkende

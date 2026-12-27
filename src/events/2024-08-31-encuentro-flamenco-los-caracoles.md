@@ -8,6 +8,7 @@ venueRef: src/_data/venues/keller-lorrainestrasse.json
 venueLabel:
   de: Lorrainestrasse 4
   es: Lorrainestrasse 4
+archiveSource: "https://web.archive.org/web/20240613234551/https://www.loscaracoles.ch/veranstaltungen/encuentro-flamenco-los-caracoles/"
 eventDescription:
   de: |
     Los Caracoles lädt alle FlamencoliebhaberInnen zum sommerlichen Outdoor-Flamencotreffen ein!
@@ -15,6 +16,4 @@ eventDescription:
     Grill – Konzert – gemütliches Zusammensein
 
     Safe the date -> Details folgen
-
-    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20240613234551/https://www.loscaracoles.ch/veranstaltungen/encuentro-flamenco-los-caracoles/)
 ---

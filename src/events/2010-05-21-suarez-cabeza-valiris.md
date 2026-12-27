@@ -23,7 +23,7 @@ eventDescription:
 
     Dieses Konzert ist eine Co - Produktion mit bejazz
 
-    - [Webseite Yorgos](<https://www.yorgosvaliris.com>)
+    - [Yorgos Valiris – Biografie bei Station West (Englisch)](<https://station-west.amsterdam/platform/msc/flamenco-concert-yota-baron-yorgos-valiris-2024-05-18/>)
     - [Curra Suarez + Yorgos Valiris Live](<https://www.youtube.com/watch?v=owAH2FHKBVg>)
     - [www.bejazz.ch](<https://www.bejazz.ch>)
 ---

@@ -12,6 +12,7 @@ venueLabel:
 admission: "CHF 5 Raumbeitrag"
 image: /media/events/archive-2024-01-29-flamenco-feierabend.webp
 imageAlt: "Nahaufnahme einer Flamencogitarre"
+archiveSource: "https://web.archive.org/web/20240226013753/https://www.loscaracoles.ch/veranstaltungen/1-flamenco-feierabend-in-bern/"
 eventDescription:
   de: |
     WANN Montag, 29. Januar 2024 von 19-21h
@@ -29,6 +30,4 @@ eventDescription:
     “De la bulla y de la gracia, del mayor de los jaleos soy la criatura.\
      Tengo el temblor de las hojas y el ritmo del relámpago”,\
      escribió el poeta Manuel Ríos Ruiz.
-
-    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20240226013753/https://www.loscaracoles.ch/veranstaltungen/1-flamenco-feierabend-in-bern/)
 ---

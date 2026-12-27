@@ -13,6 +13,7 @@ venueLabel:
   de: Workshophus (Musigbörse)
 image: /media/events/archive-2019-03-29-naty-cabrera.webp
 imageAlt: "Naty Cabrera beim Flamencotanz auf der Bühne"
+archiveSource: "https://web.archive.org/web/20190716015635/https://www.loscaracoles.ch/veranstaltungen/naty-cabrera-2/"
 eventDescription:
   de: |
     Naty Cabrera, Tanz / Isabel Amaya, Gesang / Jesus de Joaquin, Gitarre, German Papu, Perkussion\
@@ -31,6 +32,4 @@ eventDescription:
     - Isabel Amaya, Gesang
     - Jesús de Joaquín, Gitarre
     - Germán «Papu» Gigena, Perkussion
-
-    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20190716015635/https://www.loscaracoles.ch/veranstaltungen/naty-cabrera-2/)
 ---

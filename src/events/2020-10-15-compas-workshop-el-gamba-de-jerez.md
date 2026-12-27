@@ -6,6 +6,7 @@ eventDate: "2020-10-15"
 eventTime: "18:00"
 endDate: "2020-10-17"
 venueRef: src/_data/venues/flamencokeller-bern.json
+archiveSource: "https://web.archive.org/web/20201030105608/https://www.loscaracoles.ch/veranstaltungen/compas-flamenco-workshop-mit-el-gamba-de-jerez/"
 eventDescription:
   de: |
     [„El Gamba de Jerez“](<https://www.davidelgamba.com/>) unterrichtet in lockerer und angenehmer Atmosphäre die verschiedenen Stile und Rhythmen (compas) des Flamencos. Sein\
@@ -34,6 +35,4 @@ eventDescription:
     **Preise**:
 
     1 Kurs: 80.-, 2 Kurse 150.-
-
-    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20201030105608/https://www.loscaracoles.ch/veranstaltungen/compas-flamenco-workshop-mit-el-gamba-de-jerez/)
 ---

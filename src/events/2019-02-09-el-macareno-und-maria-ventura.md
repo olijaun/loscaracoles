@@ -10,6 +10,7 @@ venueLabel:
   es: Lorrainestrasse 4
 image: /media/events/archive-2019-02-09-el-macareno-und-maria-ventura.webp
 imageAlt: "María Ventura und El Macareno mit Gitarren"
+archiveSource: "https://web.archive.org/web/20190821050507/https://www.loscaracoles.ch/veranstaltungen/eine-reise-durch-andalusien-mit-el-macareno-und-maria-ventura/"
 eventDescription:
   de: |
     Eine musikalische Reise durch Andalusien mit der Sängerin, Tänzerin und Gitarristin MARIA VENTURA und dem grandiosen Gitarristen EL MACARENO!
@@ -19,6 +20,4 @@ eventDescription:
     Danach kehrte er in seine Heimat zurück, gehört seit dieser Zeit aber zu den ganz Großen seiner Zunft und spielt mit allen großen Flamenco-Gitarristen. Seit 2005 ist er offiziell Mitglied des Flamenco Cultural Office of Cordoba und vertritt als einer ihrer Botschafter den Flamenco in aller Welt.
 
     Es gibt eine Kollekte.
-
-    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20190821050507/https://www.loscaracoles.ch/veranstaltungen/eine-reise-durch-andalusien-mit-el-macareno-und-maria-ventura/)
 ---

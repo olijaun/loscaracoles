@@ -29,7 +29,7 @@ eventDescription:
 
     Anschliessend nach dem Konzert beginnt das gemeinsame Encuentro flamenco mit Flamencovivo bis 03:00 Uhr.
 
-    - [Webseite - flamencovivo](<https://www.flamencovivo.ch>)
+    - [flamencovivo – Geschichte des Vereins](../../verein/)
     - [Soraya Sanchez - live](<https://www.youtube.com/watch?v=3tqJq6E1NBY>)
     - [Soraya Sanchez / Salvador Casa](<https://www.youtube.com/watch?v=AElLFzSXgcM>)
     - [Soraya Sanchez - live](<https://www.youtube.com/watch?v=8eLS5HLawRI>)

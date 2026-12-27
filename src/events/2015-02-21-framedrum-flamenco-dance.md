@@ -33,5 +33,5 @@ eventDescription:
     - [Framedrum meets Flamenco](<https://www.youtube.com/watch?v=ZtJMkJDiJ4k&feature=youtu.be>)
     - [Bettina Castaño – Website](<https://www.castano-flamenco.com/>)
     - [Webseite Murat Coskun](<https://www.murat-coskun.eu/>)
-    - [www.flamencovivo.ch](<https://www.flamencovivo.ch/_events.asp?pageID=events#a>)
+    - [flamencovivo – Geschichte des Vereins](../../verein/)
 ---

@@ -11,6 +11,7 @@ eventTime: "20:30"
 endDate: "2019-06-13"
 endTime: "22:00"
 venueRef: src/_data/venues/flamencokeller-bern.json
+archiveSource: "https://web.archive.org/web/20190716015643/https://www.loscaracoles.ch/veranstaltungen/flamenco-y-mas-3/"
 eventDescription:
   de: |2+
 
@@ -32,6 +33,4 @@ eventDescription:
     - Nick Perrin, Gitarre
     - Antonio Schiavano, Bass
     - Germán Papu Gigena, Perkussion
-
-    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20190716015643/https://www.loscaracoles.ch/veranstaltungen/flamenco-y-mas-3/)
 ---

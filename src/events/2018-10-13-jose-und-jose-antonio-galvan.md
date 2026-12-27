@@ -9,6 +9,7 @@ eventTime: "20:30"
 doorsTime: "19:30"
 venueRef: src/_data/venues/vidmarhallen.json
 admission: "CHF 35 · CHF 30 ermässigt"
+archiveSource: "https://web.archive.org/web/20181014105219/http://www.loscaracoles.ch:80/veranstaltungen/konzert-jose-galvan.php"
 eventDescription:
   de: |
     Der Altmeister des traditionellen Flamenco, José Galván mit seinem Sohn José Antonio Galván vom 11. - 14. Oktober erstmals in Bern!
@@ -37,6 +38,4 @@ eventDescription:
     - José Antonio Galván, Tanz
     - María del Carmen Ruiz Blanco, Gesang
     - Vicente Cortés und Nick Perrin, Gitarre
-
-    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20181014105219/http://www.loscaracoles.ch:80/veranstaltungen/konzert-jose-galvan.php)
 ---

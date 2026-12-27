@@ -11,6 +11,7 @@ doorsTime: "19:45"
 venueRef: src/_data/venues/flamencokeller-bern.json
 image: /media/events/archive-2019-05-25-alicia-carrasco-und-jose-manuel-leon.webp
 imageAlt: "Alicia Carrasco und José Manuel León auf der Bühne"
+archiveSource: "https://web.archive.org/web/20190716024611/https://www.loscaracoles.ch/veranstaltungen/alicia-carrasco-y-jose-manuel-leon/"
 eventDescription:
   de: |
     Türöffnung: 19:45
@@ -29,6 +30,4 @@ eventDescription:
 
     - Alicia Carrasco, Gesang
     - José Manuel León, Gitarre
-
-    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20190716024611/https://www.loscaracoles.ch/veranstaltungen/alicia-carrasco-y-jose-manuel-leon/)
 ---

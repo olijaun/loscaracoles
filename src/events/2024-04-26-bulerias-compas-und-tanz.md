@@ -7,6 +7,7 @@ eventTime: "18:30"
 endTime: "20:30"
 venueRef: src/_data/venues/flamencokeller-bern.json
 admission: "CHF 50"
+archiveSource: "https://web.archive.org/web/20240422094117/https://www.loscaracoles.ch/veranstaltungen/bulerias-compas-und-tanz-mit-david-el-gamba/"
 eventDescription:
   de: |2+
 
@@ -19,6 +20,4 @@ eventDescription:
     Gebühr: 50 CHF.
 
     flamenco Keller bern, Rathausgasse 23, 3011 Bern
-
-    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20240422094117/https://www.loscaracoles.ch/veranstaltungen/bulerias-compas-und-tanz-mit-david-el-gamba/)
 ---

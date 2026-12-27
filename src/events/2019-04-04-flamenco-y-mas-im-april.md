@@ -12,6 +12,7 @@ venueRef: src/_data/venues/flamencokeller-bern.json
 admission: "Eintritt frei · Kollekte"
 image: /media/events/archive-2019-03-21-flamenco-y-mas.webp
 imageAlt: "Musiker auf der Bühne bei Flamenco y más"
+archiveSource: "https://web.archive.org/web/20190821043618/https://www.loscaracoles.ch/veranstaltungen/flamenco-y-mas-2/"
 eventDescription:
   de: |
     Konzerte im FlamencokellerBern, Rathausgasse 23
@@ -32,6 +33,4 @@ eventDescription:
     - 11. April: Larsen Genovese, Nick Perrin, Emre Aydin und Rocío Fernández
     - 18. April: Regula Küffer, Nick Perrin, Emre Aydin und Rocío Fernández
     - 25. April: Latin-Perkussionsworkshop mit Ricardo Pérez
-
-    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20190821043618/https://www.loscaracoles.ch/veranstaltungen/flamenco-y-mas-2/)
 ---

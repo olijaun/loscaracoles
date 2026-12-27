@@ -9,6 +9,7 @@ endTime: "21:30"
 venueRef: src/_data/venues/vidmarhallen.json
 image: /media/events/archive-2019-05-19-de-dos-en-dos-flamenco.webp
 imageAlt: "Plakat der Tanz- und Musikproduktion De Dos en Dos flamenco"
+archiveSource: "https://web.archive.org/web/20190716015652/https://www.loscaracoles.ch/veranstaltungen/de-dos-en-dos-flamenco/"
 eventDescription:
   de: |
     De Dos en Dos flamenco experimental präsentiert kurze künstlerische Duett und Soli von Tanz und Musik. Die Aufführung löst den Flamencotanz aus der klassischen Formation Gesang, Gitarre und Tanz und legt den Fokus auf seine Teilaspekte. Es interagiert Tanz mit Perkussion, Selene Muñoz & Stephan Jarl, und Tanz mit Gitarre, Ladina Bucher & Manuel Montero. In der Tiefe der Begegnung entsteht ein neuer, experimenteller Flamenco.
@@ -38,6 +39,4 @@ eventDescription:
     - Ladina Bucher und Selene Muñoz, Tanz
     - Manuel Montero Miranda, Gitarre
     - Stephan Jarl, Perkussion
-
-    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20190716015652/https://www.loscaracoles.ch/veranstaltungen/de-dos-en-dos-flamenco/)
 ---

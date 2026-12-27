@@ -30,6 +30,6 @@ eventDescription:
     ## Weitere Hinweise
 
     - [Agustín Mancheño de la Cruz](<https://www.youtube.com/watch?v=-2TcFUaisXs>)
-    - [Raul el Bule in San Fernando](<https://www.youtube.com/watch?v=8aghN8zfrlo>)
+    - [Ergänzung zum Archiv – Raúl «El Bule» in der Venta de Vargas in San Fernando (veröffentlicht 2021)](<https://www.youtube.com/watch?v=f4LfDjVdyBc>)
     - [Raúl el Bule und La Reina Gitana](<https://www.youtube.com/watch?v=RICfy0_rhug>)
 ---

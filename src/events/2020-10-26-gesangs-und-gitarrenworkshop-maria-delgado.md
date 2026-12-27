@@ -7,6 +7,7 @@ endDate: "2020-12-14"
 venueRef: src/_data/venues/keller-lorrainestrasse.json
 image: /media/events/archive-2020-10-26-gesangs-und-gitarrenworkshop-maria-delgado.webp
 imageAlt: "María Delgado beim Singen"
+archiveSource: "https://web.archive.org/web/20201126174411/https://www.loscaracoles.ch/veranstaltungen/gesangsworkshop-oktober-dezember-mit-maria-delgado/"
 eventDescription:
   de: |
     Die Sängerin Maria Delgado konnten wir am 17.10.2020, am letzten Los Caracoles Konzert, geniessen. Sie wird noch bis Dezember in der Schweiz sein und deshalb haben wir beschlossen, diese Gelegenheit zu nutzen und einen **Gesangs-/Gitarren-Workshop** zu organisieren. Die Teilnahme ist sowohl für Mitglieder als auch Nicht-Mitglieder offen.
@@ -24,6 +25,4 @@ eventDescription:
     **Maria Delgado**kommt aus Algeciras und kommt aus einer Familie mit vielen Künstlern, darunter Ihr Vater [Pepe Pachon “El Sevillano”](<https://elartedevivirelflamenco.com/cantaores707.html>) und Ihre Schwester Pastora de Algeciras. Ihre Karriere hat sie in den 70er Jahren in Sevilla im Tablao “La Trocha” begonnen. Ihr erste Aufnahme hat sie 2007 veröffentlicht (“Alma Libre”). Sie hat mit verschiedenen Künstlern auf verschiedenen Veröffentlichungen zusammengearbeitet wie z.B. Canelita, Salvador Andrades (“Magia Andaluza”), Alicia Carrasco (Mujer_Klórica), José de los Camarones, “Fiesta Gitana por tangos”, “A mi manera” neben José Parra, …
 
     **Corona-Info:**Wir werden uns natürlich entstprechend den Vorgaben verhalten. D.h. bitte Maske mitnehmen.
-
-    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20201126174411/https://www.loscaracoles.ch/veranstaltungen/gesangsworkshop-oktober-dezember-mit-maria-delgado/)
 ---

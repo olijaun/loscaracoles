@@ -8,6 +8,7 @@ endTime: "22:00"
 venueRef: src/_data/venues/mahogany-hall.json
 image: /media/events/archive-2022-04-23-rycardo-moreno-und-ane-carrasco.webp
 imageAlt: "Rycardo Moreno spielt Flamencogitarre"
+archiveSource: "https://web.archive.org/web/20220128190846/https://www.loscaracoles.ch/veranstaltungen/rycardo-moreno-und-ane-carrasco/"
 eventDescription:
   de: |
     Wir freuen uns am 23.04.2022, nach einer langen Pause, endlich wieder ein Konzert veranstalten zu können. Das Konzert findet diesmal in der geschichtsträchtigen Mahogany Hall in Bern statt.
@@ -28,6 +29,4 @@ eventDescription:
 
     - Rycardo Moreno, Gitarre
     - Ané Carrasco, Perkussion
-
-    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20220128190846/https://www.loscaracoles.ch/veranstaltungen/rycardo-moreno-und-ane-carrasco/)
 ---

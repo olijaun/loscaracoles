@@ -15,9 +15,9 @@ legacyId: "163"
 eventDescription:
   de: |2+
 
-    - [Antonio Rey - Camino Al Alma](<https://www.youtube.com/watch?v=UU0cP6wyxR0>)
+    - [Antonio Rey – Camino al Alma (2013)](<https://www.youtube.com/watch?v=1vb4cEU4xzw>)
     - [Antonio Rey - Concurso Córdoba 2010](<https://www.youtube.com/watch?v=GVv-W90r5t4>)
-    - [Antonio Rey - Navas](<https://www.youtube.com/watch?v=HSKPXBYQy0g>)
+    - [Ergänzung zum Archiv – Antonio Rey spielt «Maestro Riqueni» in Barcelona (veröffentlicht 2018)](<https://www.youtube.com/watch?v=8JdiQGoujaM>)
     - [Antonio Rey – Website](<https://www.antoniorey.com/>)
 
     ## Mitwirkende

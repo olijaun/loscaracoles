@@ -8,6 +8,7 @@ endTime: "16:00"
 venueRef: src/_data/venues/keller-lorrainestrasse.json
 image: /media/events/archive-2021-10-24-flamencotreffen-mit-yorgos-valiris.webp
 imageAlt: "Yorgos Valiris mit seiner Flamencogitarre"
+archiveSource: "https://web.archive.org/web/20211028203014/https://www.loscaracoles.ch/veranstaltungen/gitarren-workshop-mit-yorgos-valiris/"
 eventDescription:
   de: |
     Der Worskhop für Gitarristen beginnt um 14:00 und findet an der Lorrainestrasse 4 statt. Teilnehmer sind natürlich auch eingeladen, am anschliessenden Treffen teilzunehmen (ab 16:00 Uhr). Wir machen voraussichtlich zwei Blöcke à 45 Minuten mit einer Pause dazwischen.
@@ -17,6 +18,4 @@ eventDescription:
     Da Corona leider immer noch ein Thema ist, werden wir die Teilnehmerzahl im Notfall evtl. beschränken müssen. Die spontane Teilnahme ist natürlich möglich, aber wir empfehlen Euch, vorgängig zu reservieren.
 
     [▶ Yorgos Valiris, Erminia Fernandez Cordoba, Romina Toroz, Bacchus Aalsmeer](https://www.youtube.com/watch?v=qZhMUbztzUI)
-
-    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20211028203014/https://www.loscaracoles.ch/veranstaltungen/gitarren-workshop-mit-yorgos-valiris/)
 ---

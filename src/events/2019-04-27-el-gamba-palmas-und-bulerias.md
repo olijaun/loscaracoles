@@ -9,9 +9,10 @@ endTime: "14:00"
 venueRef: src/_data/venues/flamencokeller-bern.json
 image: /media/events/archive-2020-10-17-el-gamba-und-yorgos-valiris.webp
 imageAlt: "David Morán «El Gamba» klatscht Palmas"
+archiveSource: "https://web.archive.org/web/20201030100411/https://www.loscaracoles.ch/veranstaltungen/299/"
 eventDescription:
   de: |
-    [Hier geht’s zum Flyer!](<https://web.archive.org/web/20201030100411/https://www.loscaracoles.ch/wp-content/uploads/2019/03/El-Gamba-Abril-2019-Berna.pdf>)
+    [Flyer zum Palmas- und Bulerías-Kurs (PDF)](../../media/documents/el-gamba-2019-04-27.pdf)
 
     „El Gamba de Jerez“ kommt am SAMSTAG und SONNTAG, 27. und 28. APRIL 19 nach Bern und gibt im FLamencoKellerBern, Rathausgasse 23, 3011 Bern, von 11.00 bis 12.30 für Anfänger einen PALMAS-(Klatsch-) Kurs und von 12.30 – 14.00 für Mittelstufe und Fortgeschrittene einen BULERIAS-TANZKURS und singt dazu!
 
@@ -39,6 +40,4 @@ eventDescription:
      Flamenco!
 
     An beiden Tagen begann der Palmas-Kurs um 11:00 Uhr und der Bulerías-Tanzkurs um 12:30 Uhr.
-
-    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20201030100411/https://www.loscaracoles.ch/veranstaltungen/299/)
 ---

@@ -9,6 +9,7 @@ venueRef: src/_data/venues/keller-lorrainestrasse.json
 admission: "Kollekte"
 image: /media/events/archive-2021-10-24-flamencotreffen-mit-yorgos-valiris.webp
 imageAlt: "Yorgos Valiris mit seiner Flamencogitarre"
+archiveSource: "https://web.archive.org/web/20211028203749/https://www.loscaracoles.ch/veranstaltungen/flamencotreffen-mit-yorgos-valiris/"
 eventDescription:
   de: |
     Das Treffen findet ab 16:00 Uhr im Keller an der Lorrainestrasse 4 in Bern statt. Yorgos wird zu Beginn sicher ein paar Stücke spielen. Anschliessend wird er mit uns zusammen den Nachmittag/Abend gestalten. Alles ist möglich… zuhören, tanzen, mitspielen… Wir schauen was passiert! Instrumente mitbringen! Es gibt eine Kollekte.
@@ -18,6 +19,4 @@ eventDescription:
     Da Corona leider immer noch ein Thema ist, werden wir die Teilnehmerzahl im Notfall evtl. beschränken müssen. Die spontane Teilnahme ist natürlich möglich, aber wir empfehlen Euch, vorgängig zu reservieren. Los-Caracoles-Mitglieder haben Vorrang.
 
     [▶ Yorgos Valiris, Erminia Fernandez Cordoba, Romina Toroz, Bacchus Aalsmeer](https://www.youtube.com/watch?v=qZhMUbztzUI)
-
-    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20211028203749/https://www.loscaracoles.ch/veranstaltungen/flamencotreffen-mit-yorgos-valiris/)
 ---

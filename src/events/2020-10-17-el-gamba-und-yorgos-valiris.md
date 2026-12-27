@@ -8,6 +8,7 @@ endTime: "22:30"
 venue: "Bern, genauer Veranstaltungsort nicht überliefert"
 image: /media/events/archive-2020-10-17-el-gamba-und-yorgos-valiris.webp
 imageAlt: "David Morán «El Gamba» klatscht Palmas"
+archiveSource: "https://web.archive.org/web/20200925235038/https://www.loscaracoles.ch/veranstaltungen/el-gamba-und-yorgos-valiris/"
 eventDescription:
   de: |
     **Yorgos Valiris** hatten wir ursprünglich für den 6. Juni geplant. Dann kam alles anders… Es freut uns deshalb umso mehr, dass wir nun Yorgos zusammen mit **David “El Gamba”** ankünden können. Sie werden uns am 17.10.2020 in Bern besuchen.
@@ -19,6 +20,4 @@ eventDescription:
     Die Bϋhne teilte er mit vielen Kϋnstlern, unter Ihnen Alejandro Granados, Felipe Mato, Angeles Gabaldón, Chloé Brulé, Marcos Vargas, Juan Paredes, La Chocolata, Carmen Mesa und vielen mehr.
 
     Derzeit lebt und arbeitet er als Sӓnger und Lehrer in der Nӓhe von Frankfurt am Main, wo seine regelmӓssigen Rhythmus-, Gesangs- und Tanzklassen (Bulerías festeras) stattfinden.
-
-    [Archivierte Veranstaltungsseite](https://web.archive.org/web/20200925235038/https://www.loscaracoles.ch/veranstaltungen/el-gamba-und-yorgos-valiris/)
 ---

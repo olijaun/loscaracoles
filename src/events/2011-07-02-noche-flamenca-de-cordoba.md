@@ -24,5 +24,5 @@ eventDescription:
     ## Weitere Hinweise
 
     - [Weblink María Jiménez](<https://www.youtube.com/watch?v=Le_bhv7su28&feature=related>)
-    - [Weblink Gira Africa](<https://www.youtube.com/watch?v=b2Idi3EcWx8&feature=related>)
+    - [El Macareno und Eva González auf Afrika-Tournee](<https://www.youtube.com/watch?v=sTNnkKQvzDE>)
 ---
