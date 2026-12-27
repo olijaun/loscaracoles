@@ -173,6 +173,43 @@ content:
           - name: es
             label: Español
             type: text
+      - name: photoCredit
+        label: Fotocredit
+        type: string
+      - name: recap
+        label: Rückblick
+        description: Das erste Foto ist das Titelbild. Für die spanische Seite auch die spanische Veranstaltungsbeschreibung ausfüllen.
+        type: object
+        fields:
+          - name: title
+            label: Titel
+            type: object
+            fields:
+              - { name: de, label: Deutsch, type: string }
+              - { name: es, label: Español, type: string }
+          - name: intro
+            label: Einleitung
+            type: object
+            fields:
+              - { name: de, label: Deutsch, type: text }
+              - { name: es, label: Español, type: text }
+          - name: photos
+            label: Fotos
+            type: object
+            list: true
+            fields:
+              - name: file
+                label: Bildpfad
+                description: "Pfad ohne Grössensuffix. Für /media/rey/211024 müssen -640.webp, -1280.webp und -2400.webp vorhanden sein."
+                type: string
+              - name: alt
+                label: Alternativtext
+                type: object
+                fields:
+                  - { name: de, label: Deutsch, type: string }
+                  - { name: es, label: Español, type: string }
+              - { name: wide, label: Volle Breite, type: boolean }
+              - { name: portrait, label: Hochformat, type: boolean }
       - name: eventDescription
         label: Beschreibung
         description: "Die deutsche Beschreibung ist der Haupttext. Eine spanische Beschreibung veröffentlicht für einen kommenden Termin auch eine spanische Detailseite."

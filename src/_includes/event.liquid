@@ -14,6 +14,7 @@ layout: base.liquid
 {% if ticketUrl and ticketUrl != empty and isPast == false %}{% assign showTickets = true %}{% endif %}
 <main id="inhalt">
   <article>
+    {% assign story = event.data.recap | default: recap %}
     <div class="detail-intro">
       <div class="wrap event-intro">
         <div class="event-intro-details{% if image and image != empty %} detail-intro-grid{% if imageLayout == "wide" %} event-intro-wide-image{% endif %}{% endif %}">
@@ -26,6 +27,9 @@ layout: base.liquid
             <h1>{{ title | escape }}</h1>
             {% if localizedSubtitle and localizedSubtitle != empty %}
               <p class="event-subtitle">{{ localizedSubtitle | escape }}</p>
+            {% endif %}
+            {% if isPast and story.photos.size > 0 %}
+              <p><a class="text-link" href="{{ page.url | append: 'rueckblick/' | url }}">{% if lang == "es" %}Fotos y crónica{% else %}Bilder &amp; Rückblick{% endif %} →</a></p>
             {% endif %}
             <dl class="event-facts">
               <div class="event-fact-wide event-fact-date">

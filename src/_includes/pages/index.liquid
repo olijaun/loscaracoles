@@ -11,6 +11,22 @@
     </section>
     {% assign events = collections.concerts | upcoming: buildDate | slice: 0, 2 %}
     {% include "upcoming-section.liquid", preview: true %}
+    {% for concert in collections.pastEvents %}
+      {% if concert.data.recap.photos.size > 0 %}
+        {% assign cover = concert.data.recap.photos.first %}
+        <section class="wrap recap-feature">
+          <a href="{{ concert.url | append: "rueckblick/" | localePath: lang | url }}">
+            <img src="{{ cover.file | url }}-1280.webp" srcset="{{ cover.file | url }}-640.webp 640w, {{ cover.file | url }}-1280.webp 1280w, {{ cover.file | url }}-2400.webp 2400w" sizes="auto, 95vw" alt="{{ cover.alt | localizedText: lang | escape }}" loading="lazy">
+            <div>
+              <p class="label">{% if lang == "es" %}Así fue{% else %}Rückblick{% endif %} · {{ concert.eventDate | concertDate: lang }}</p>
+              <h2>{{ concert.data | eventText: "title", lang | escape }}</h2>
+              <span>{% if lang == "es" %}Ver fotos{% else %}Zum Fotobericht{% endif %} →</span>
+            </div>
+          </a>
+        </section>
+        {% break %}
+      {% endif %}
+    {% endfor %}
     <section id="verein" class="club" aria-labelledby="club-title">
       <div class="wrap club-grid section-with-photo">
         <div class="section-photo-copy">

@@ -516,3 +516,30 @@ main > .event-cards:first-child { padding-block-start: clamp(2.25rem, 4.5vw, 4re
 .email-link svg { flex: none; align-self: center; }
 .email-link span { text-decoration: underline; text-underline-offset: .25em; }
 .email-link:hover span { text-decoration-thickness: 2px; }
+
+.recap-feature a { display: grid; background: #120d10; color: white; text-decoration: none; }
+.recap-feature img, .recap-feature div { grid-area: 1 / 1; }
+.recap-feature img { width: 100%; max-height: 34rem; object-fit: cover; }
+.recap-feature div { align-self: end; padding: 3rem 5%; background: linear-gradient(transparent, #100910ef); }
+.recap-feature .label { color: var(--copper-light); }
+.recap-feature a:hover span { text-decoration: underline; }
+.recap, .recap-feature { padding-block: 3rem; }
+.recap header { max-width: 42rem; margin: 1.5rem auto; }
+.recap h1 { font: 600 clamp(2rem,5vw,4rem)/1.08 var(--serif); }
+.recap header p { margin-block: 1rem; }
+.recap-grid { display: flex; flex-wrap: wrap; gap: clamp(.6rem, 1.5vw, 1.25rem); }
+.recap-grid a { cursor: zoom-in; flex: 9 0 36%; min-width: 0; }
+.recap-grid .wide { flex-basis: 100%; }
+.recap-grid .portrait { flex: 4 0 16%; }
+.recap-grid img { display: block; width: 100%; height: auto; }
+.recap dialog { margin: auto; padding: 0; border: none; background: #121012; color: white; }
+.recap dialog::backdrop { background: #080508ed; }
+.recap dialog img { display: block; width: 94vw; height: 75dvh; object-fit: contain; }
+.recap dialog div { display: flex; align-items: center; text-align: center; }
+.recap dialog span { flex: 1; }
+.recap button { font-size: 1.6rem; width: 3rem; height: 3rem; border: none; color: white; background: transparent; cursor: pointer; }
+.recap button:hover { color: var(--copper-light); }
+@media (max-width: 650px) {
+  .recap-grid a, .recap-grid .portrait { flex-basis: 100%; }
+  .recap-feature div { padding: 1rem; grid-area: auto; }
+}

@@ -55,6 +55,13 @@ function appendResults() {
     details.className = "archive-search-meta";
     details.textContent = [dateFormat.format(new Date(event.date)), event.venue].filter(Boolean).join(" · ");
     item.append(link, details);
+    if (event.hasRecap) {
+      const spanish = document.documentElement.lang.startsWith("es");
+      const recap = document.createElement("a");
+      recap.href = new URL(`${spanish ? "es/" : ""}${event.url}rueckblick/`, indexUrl);
+      recap.textContent = spanish ? "Fotos y crónica" : "Bilder & Rückblick";
+      item.append(" · ", recap);
+    }
     list.append(item);
     shown++;
   }

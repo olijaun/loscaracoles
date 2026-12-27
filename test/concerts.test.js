@@ -53,3 +53,14 @@ test("a multi-day event uses the same last date in its listing and detail page",
   assert.equal(filters.upcoming(events, "2026-11-08").length, 1);
   assert.equal(filters.past(events, "2026-11-09").length, 1);
 });
+
+test("only past concerts with photos get separate bilingual recap pages", () => {
+  const items = entries("2020-01-01", "2020-02-01", "2999-01-01");
+  items[0].data.recap = items[2].data.recap = { photos: [{ file: "/media/example" }] };
+  items[1].data.recap = { photos: [] };
+  const pages = collections.recaps({ getFilteredByTag: () => items });
+  assert.deepEqual(pages.map(({ event, lang }) => [event.url, lang]), [
+    [items[0].url, "de"],
+    [items[0].url, "es"],
+  ]);
+});

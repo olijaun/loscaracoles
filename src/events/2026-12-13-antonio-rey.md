@@ -37,4 +37,69 @@ eventDescription:
     Su música está arraigada en la tradición flamenca y explora nuevos caminos. Los ritmos intensos se mezclan con melodías llenas de sentimiento, armonías modernas e influencias del jazz.
 
     Ven a disfrutar de una noche con uno de los grandes maestros de la guitarra flamenca actual.
+photoCredit: M.Binz
+recap:
+  title:
+    de: Ein Abend im PROGR
+    es: Una noche en el PROGR
+  intro:
+    de: Am 13. Dezember war Antonio Rey wieder bei uns in Bern. Zunächst spielte er solo. Für ein kurzes Gitarrenduo gesellte sich Mahmoud Turkmani zu ihm. Später begleitete Germán Papu Gigena Antonio am Cajón. Danke an die Musiker, an alle, die hinter den Kulissen mitgeholfen haben, und an euch im Publikum!
+    es: El 13 de diciembre volvimos a recibir a Antonio Rey en Berna. Empezó solo. Mahmoud Turkmani se unió a él para un breve dúo de guitarras. Más tarde, Germán Papu Gigena acompañó a Antonio al cajón. ¡Gracias a los músicos, a quienes nos echaron una mano entre bastidores y a todo el público!
+  photos:
+    - file: /media/rey/211024
+      wide: true
+      alt:
+        de: Antonio Rey spielt mit leicht zurückgelegtem Kopf
+        es: Antonio Rey toca con la cabeza ligeramente inclinada hacia atrás
+    - file: /media/rey/194647
+      alt:
+        de: Die Tontechnik im Licht einer kleinen Lampe
+        es: Una pequeña lámpara ilumina el equipo de sonido
+    - file: /media/rey/194711
+      alt:
+        de: Letzte Handgriffe am Mischpult
+        es: Últimos ajustes de sonido
+    - file: /media/rey/194935
+      wide: true
+      alt:
+        de: Blick durch die Aula im PROGR
+        es: Vista del aula del PROGR
+    - file: /media/rey/201049
+      alt:
+        de: Unser Vereinspräsident Daniel Zihler begrüsst das Publikum
+        es: Daniel Zihler, presidente de nuestra asociación, da la bienvenida al público
+    - file: /media/rey/203700
+      alt:
+        de: Antonio Rey im Scheinwerferlicht
+        es: Antonio Rey bajo los focos
+    - file: /media/rey/205211
+      wide: true
+      alt:
+        de: Antonio Rey und Mahmoud Turkmani an den Gitarren
+        es: Antonio Rey y Mahmoud Turkmani a las guitarras
+    - file: /media/rey/205558
+      alt:
+        de: Antonio Rey an der Gitarre und Germán Papu Gigena am Cajón
+        es: Antonio Rey a la guitarra y Germán Papu Gigena al cajón
+    - file: /media/rey/211020
+      alt:
+        de: Germán Papu Gigena am Cajón
+        es: Germán Papu Gigena al cajón
+    - file: /media/rey/211441
+      alt:
+        de: Antonio Rey allein vor dem dunklen Bühnenvorhang
+        es: Antonio Rey solo ante el telón oscuro
+    - file: /media/rey/211450
+      alt:
+        de: Antonio Rey bedankt sich beim Publikum
+        es: Antonio Rey da las gracias al público
+    - file: /media/rey/211544
+      alt:
+        de: Abschied mit erhobener Gitarre
+        es: Despedida con la guitarra en alto
+    - file: /media/rey/211606
+      portrait: true
+      alt:
+        de: Applaus aus der ersten Reihe
+        es: Aplausos en primera fila
 ---

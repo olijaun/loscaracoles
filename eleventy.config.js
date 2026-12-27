@@ -19,10 +19,16 @@ export default function (config) {
   config.addCollection("pastEvents", (api) =>
     pastEvents(sortEvents(api.getFilteredByTag("concert")), bernDate())
   );
+  config.addCollection("recaps", (api) => {
+    const today = bernDate();
+    return pastEvents(sortEvents(api.getFilteredByTag("concert")), today)
+      .filter(event => event.data.recap?.photos?.length)
+      .flatMap(event => ["de", "es"].map(lang => ({ event, lang })));
+  });
   config.addCollection("spanishEvents", (api) => {
     const today = bernDate();
     return sortEvents(api.getFilteredByTag("concert")).filter(({ data, lastDate }) =>
-      hasSpanishEvent(data.eventDescription, lastDate, today)
+      hasSpanishEvent(data.eventDescription, lastDate, today, data.recap)
     );
   });
 
@@ -35,6 +41,7 @@ export default function (config) {
     const { venue, address } = localizeEventLocation(data.eventLocation) ?? {};
     return {
       url: url.replace(/^\//, ""),
+      hasRecap: data.recap?.photos?.length ? true : undefined,
       date: eventDate,
       title: eventText(data, "title", "de"),
       venue,

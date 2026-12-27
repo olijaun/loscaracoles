@@ -1,0 +1,49 @@
+---
+layout: base.liquid
+section: concerts
+pagination:
+  data: collections.recaps
+  size: 1
+  alias: entry
+  addAllPagesToCollections: true
+permalink: "{{ entry.event.url | localePath: entry.lang }}rueckblick/index.html"
+eleventyComputed:
+  lang: "{{ entry.lang }}"
+  title: "{{ entry.event.data | eventText: 'title', entry.lang }} – {{ entry.event.data.recap.title | localizedText: entry.lang }}"
+  image: "{{ entry.event.data.recap.photos.first.file }}-1280.webp"
+  imageAlt: "{{ entry.event.data.recap.photos.first.alt | localizedText: entry.lang }}"
+---
+{% assign event = entry.event %}
+{% assign story = event.data.recap %}
+{% assign location = event.data.eventLocation | localizeEventLocation: lang %}
+{% assign announcementLang = lang %}
+{% unless event.data.eventDescription.es %}{% assign announcementLang = "de" %}{% endunless %}
+<main id="inhalt" class="wrap recap">
+  <a class="text-link" href="{{ event.url | localePath: announcementLang | url }}">← {% if lang == "es" %}Anuncio original{% else %}Zur Ankündigung{% endif %}</a>
+  <header>
+    <p>{{ event.eventDate | concertDate: lang }} · {{ location.venue | escape }}</p>
+    <h1>{{ title | escape }}</h1>
+    <p>{{ story.intro | localizedText: lang | escape }}</p>
+    {% if event.data.photoCredit %}<small>Fotos © {{ event.data.photoCredit | escape }}</small>{% endif %}
+  </header>
+  <div class="recap-grid">
+    {% for photo in story.photos %}
+      {% assign path = photo.file | url %}
+      <a href="{{ path }}-2400.webp"{% if photo.portrait %} class="portrait"{% elsif photo.wide %} class="wide"{% endif %}>
+        <img src="{{ path }}-1280.webp" srcset="{{ path }}-640.webp 640w, {{ path }}-1280.webp 1280w, {{ path }}-2400.webp 2400w"
+          sizes="auto, (max-width: 650px) 95vw, min(95vw, 1200px)" width="640" height="{% if photo.portrait %}960{% else %}427{% endif %}"
+          alt="{{ photo.alt | localizedText: lang | escape }}"{% unless forloop.first %} loading="lazy"{% endunless %}>
+      </a>
+    {% endfor %}
+  </div>
+  <dialog aria-label="Fotos">
+    <img alt="">
+    <div>
+      <button type="button" aria-label="{% if lang == 'es' %}Anterior{% else %}Zurück{% endif %}">←</button>
+      <span aria-live="polite"></span>
+      <button type="button" aria-label="{% if lang == 'es' %}Siguiente{% else %}Weiter{% endif %}">→</button>
+      <button type="button" aria-label="{% if lang == 'es' %}Cerrar{% else %}Schliessen{% endif %}">×</button>
+    </div>
+  </dialog>
+</main>
+<script type="module" src="{{ '/assets/recap.js' | url }}"></script>
