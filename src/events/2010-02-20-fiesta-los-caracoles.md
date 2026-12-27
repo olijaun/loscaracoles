@@ -2,6 +2,13 @@
 title: "FIESTA LOS CARACOLES"
 summary: "Diesen Samstag erwartet uns eine Fiesta der besonderen Art mit ganz grossen Namen der Schweizer Flamencoszene. Viel versprechend ist der Auftritt von gleich drei Tänzerinnen und Tänzern: Die präzise und doch…"
 organizer: "Los Caracoles"
+artistRefs:
+  - src/_data/artists/rafael-de-huelva.json
+  - src/_data/artists/elena-vicini.json
+  - src/_data/artists/alicia-lopez.json
+  - src/_data/artists/antonio-perujo.json
+  - src/_data/artists/alfredo-palacios.json
+  - src/_data/artists/ricardo-espinosa.json
 eventDate: "2010-02-20"
 eventTime: "20:30"
 doorsTime: "19:30"

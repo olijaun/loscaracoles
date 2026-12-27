@@ -2,6 +2,10 @@
 title: "José Manuel León"
 summary: "Flamenco bekommt ein neues Gesicht. – Frei von musikalischen Grenzen und reich an überraschenden Wendungen komponiert José Manuel León seine spannende Musik!"
 organizer: "Los Caracoles"
+principalArtistRef: src/_data/artists/jose-manuel-leon.json
+artistRefs:
+  - src/_data/artists/jose-manuel-leon.json
+  - src/_data/artists/alicia-carrasco.json
 eventDate: "2010-09-11"
 eventTime: "20:30"
 doorsTime: "19:30"

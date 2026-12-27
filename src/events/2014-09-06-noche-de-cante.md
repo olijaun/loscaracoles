@@ -2,6 +2,10 @@
 title: "NOCHE DE CANTE"
 summary: "Ein Abend für alle Freunde des \"Cante Flamenco\": Lauschen Sie der Einzigartigkeit der beiden Flamencostimmen und erleben Sie so die Unterschiedlichkeit des Flamencos. Von leicht bis tief, jung oder reif, frisch oder…"
 organizer: "Los Caracoles"
+artistRefs:
+  - src/_data/artists/rafael-de-huelva.json
+  - src/_data/artists/alfredo-palacios.json
+  - src/_data/artists/nick-perrin.json
 eventDate: "2014-09-06"
 eventTime: "20:00"
 doorsTime: "19:00"

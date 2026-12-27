@@ -2,6 +2,8 @@
 title: "MATITA DE ROMERO"
 summary: "Mercedes Roman ( Tanz ) geboren in Jerez de la Frontera begann schon im Alter von vier Jahren zu tanzen. Am Konservatorium von Jerez studierte sie klassichen und spanischen Tanz. Danach nahm sie Flamencokurse bei…"
 organizer: "Los Caracoles"
+artistRefs:
+  - src/_data/artists/alfredo-palacios.json
 eventDate: "2006-02-18"
 eventTime: "21:00"
 doorsTime: "20:30"

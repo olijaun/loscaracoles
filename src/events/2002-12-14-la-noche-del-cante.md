@@ -2,6 +2,9 @@
 title: "LA NOCHE DEL CANTE"
 summary: "Carmen Fernandez, Gesang · Rafael de Huelva, Gesang · Mariano Martín, Gitarre."
 organizer: "Los Caracoles"
+artistRefs:
+  - src/_data/artists/rafael-de-huelva.json
+  - src/_data/artists/mariano-martin.json
 eventDate: "2002-12-14"
 venueRef: src/_data/venues/dampfzentrale.json
 venueLabel:

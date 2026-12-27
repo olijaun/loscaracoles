@@ -2,6 +2,9 @@
 title: "Pepe Habichuela....."
 summary: "Pepe Habichuela, Gitarre, Flamenco Puro"
 organizer: "Los Caracoles"
+principalArtistRef: src/_data/artists/pepe-habichuela.json
+artistRefs:
+  - src/_data/artists/pepe-habichuela.json
 eventDate: "2013-09-20"
 eventTime: "20:30"
 doorsTime: "20:00"

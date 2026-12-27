@@ -2,6 +2,9 @@
 title: "MARIANO MARTIN CUARTETO"
 summary: "Der Spanisch-Französische Flamenco-Gitarrist Mariano Martin ist nicht nur im Dreiländereck Frankreich, Deutschland, Schweiz ein Begriff: Der 49 jährige Musiker und Lehrer aus Strassburg, dessen Eltern aus Valencia…"
 organizer: "Los Caracoles"
+principalArtistRef: src/_data/artists/mariano-martin.json
+artistRefs:
+  - src/_data/artists/mariano-martin.json
 eventDate: "2009-11-07"
 eventTime: "20:30"
 doorsTime: "19:30"

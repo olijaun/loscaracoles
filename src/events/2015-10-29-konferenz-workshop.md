@@ -2,6 +2,9 @@
 title: "Konferenz - Workshop"
 summary: "Konferenz - Workshop · Musigbörse, Rosenweg 37, 3007 Bern"
 organizer: "Fremdveranstaltung"
+artistRefs:
+  - src/_data/artists/nick-perrin.json
+  - src/_data/artists/german-papu-gigena.json
 eventDate: "2015-10-29"
 eventTime: "19:00"
 venueRef: src/_data/venues/musigboerse.json

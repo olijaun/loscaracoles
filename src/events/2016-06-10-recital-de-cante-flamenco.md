@@ -2,6 +2,10 @@
 title: "Recital de Cante Flamenco"
 summary: "Flamencogesang mit Rafael de Huelva, begleitet von Alfredo Palacios an der Gitarre und Ricardo Espinosa an der Perkussion."
 organizer: "Fremdveranstaltung"
+artistRefs:
+  - src/_data/artists/rafael-de-huelva.json
+  - src/_data/artists/alfredo-palacios.json
+  - src/_data/artists/ricardo-espinosa.json
 eventDate: "2016-06-10"
 eventTime: "19:00"
 doorsTime: "20:00"

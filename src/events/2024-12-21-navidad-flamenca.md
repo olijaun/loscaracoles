@@ -8,6 +8,11 @@ summary:
   es: Una velada navideña de baile, cante y guitarra flamenca en el ONO de Berna.
 musicEvent: true
 organizer: "Fremdveranstaltung"
+artistRefs:
+  - src/_data/artists/alicia-lopez.json
+  - src/_data/artists/elena-vicini.json
+  - src/_data/artists/antonio-perujo.json
+  - src/_data/artists/alfredo-palacios.json
 eventDate: "2024-12-21"
 venueRef: src/_data/venues/ono.json
 image: /media/events/archive-2024-12-21-navidad-flamenca.webp

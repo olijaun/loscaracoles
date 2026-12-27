@@ -51,6 +51,9 @@ export default function (config) {
       date: eventDate,
       title: eventText(data, "title", "de"),
       venue,
+      artistNames: data.eventArtists?.length
+        ? data.eventArtists.flatMap(({ name, aliases }) => [name, ...(aliases ?? [])])
+        : undefined,
       venueEs: data.eventLocation?.online ? data.eventLocation.names.es : undefined,
       address,
       summary: eventText(data, "summary", "de"),

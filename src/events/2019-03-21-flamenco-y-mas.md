@@ -2,6 +2,8 @@
 title: "Flamenco y más"
 summary: "Larsen Genovese, Nick Perrin und Ricardo Pérez spielten im FlamencoKellerBern."
 organizer: "Fremdveranstaltung"
+artistRefs:
+  - src/_data/artists/nick-perrin.json
 eventDate: "2019-03-21"
 eventTime: "20:30"
 endTime: "23:00"

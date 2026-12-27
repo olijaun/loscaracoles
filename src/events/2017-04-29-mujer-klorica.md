@@ -2,6 +2,9 @@
 title: "Mujer_klórica"
 summary: "Das vergangene Mal, als Mujer_klórica bei uns in der Peña Flamenca Los Caracoles in den Vidmarhallen in Bern auftraten, war die Frau in Politik, Beruf, Familie, Leben und Sexualität im heutigen Spanien Thema der…"
 organizer: "Los Caracoles"
+artistRefs:
+  - src/_data/artists/alicia-carrasco.json
+  - src/_data/artists/jose-manuel-leon.json
 eventDate: "2017-04-29"
 eventTime: "20:15"
 doorsTime: "19:30"

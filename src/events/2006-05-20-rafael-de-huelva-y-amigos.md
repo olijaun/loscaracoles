@@ -2,6 +2,10 @@
 title: "RAFAEL DE HUELVA Y AMIGOS"
 summary: "Rafael de Huelva hat am 15. Dezember 2005 seinen siebzigsten Geburtstag gefeiert. Los Caracoles gratuliert dem langjährigen Freund nachträglich herzlich zum Jubiläum und wünscht ihm alles Gute und noch viele Jahre…"
 organizer: "Los Caracoles"
+principalArtistRef: src/_data/artists/rafael-de-huelva.json
+artistRefs:
+  - src/_data/artists/rafael-de-huelva.json
+  - src/_data/artists/alfredo-palacios.json
 eventDate: "2006-05-20"
 eventTime: "21:00"
 doorsTime: "20:30"

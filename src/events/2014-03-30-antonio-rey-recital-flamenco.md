@@ -2,7 +2,9 @@
 title: "ANTONIO REY / Recital Flamenco"
 summary: "Achtung:Die Reservationen laufen direkt über die Webseite vom La Cappella...Danke Die Ticketreservationen könnt Ihr über den Link oben direkt tätigen. Unsere Mitglieder tragen beim Kauf ihre Mitgliedernummer unter…"
 musicEvent: true
-artists: ["Antonio Rey"]
+principalArtistRef: src/_data/artists/antonio-rey.json
+artistRefs:
+  - src/_data/artists/antonio-rey.json
 organizer: "Los Caracoles"
 eventDate: "2014-03-30"
 eventTime: "20:00"

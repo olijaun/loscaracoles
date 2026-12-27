@@ -2,6 +2,9 @@
 title: "Alicia Carrasco und José Manuel León"
 summary: "Flamencogesang und Gitarre im kleinen Rahmen mit dem Duo von Mujer Klórica."
 organizer: "Los Caracoles"
+artistRefs:
+  - src/_data/artists/alicia-carrasco.json
+  - src/_data/artists/jose-manuel-leon.json
 eventDate: "2019-05-25"
 eventTime: "20:30"
 doorsTime: "19:45"

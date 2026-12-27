@@ -2,6 +2,8 @@
 title: "Fiesta Flamenca"
 summary: "Reine Flamenco-Leidenschaft mit dem Flamenco Studio Manuela (Kinder, Jugendliche und Erwachsene)."
 organizer: "Fremdveranstaltung"
+artistRefs:
+  - src/_data/artists/nick-perrin.json
 eventDate: "2026-09-13"
 eventTime: "17:00"
 venueRef: src/_data/venues/kulturhof.json

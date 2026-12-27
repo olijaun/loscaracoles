@@ -2,6 +2,9 @@
 title: "MUJER_KLÓRICA"
 summary: "Mujer_Klórica..."
 organizer: "Los Caracoles"
+artistRefs:
+  - src/_data/artists/alicia-carrasco.json
+  - src/_data/artists/jose-manuel-leon.json
 eventDate: "2014-01-10"
 eventTime: "20:30"
 doorsTime: "20:00"

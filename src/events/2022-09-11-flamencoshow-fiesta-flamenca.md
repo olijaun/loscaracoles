@@ -2,6 +2,8 @@
 title: "Flamencoshow «Fiesta Flamenca»"
 summary: "Das Flamenco Studio Manuela tanzte in der Schlossschüür zu Gitarre von Nick Perrin und Gesang von Mariana Marin."
 organizer: "Fremdveranstaltung"
+artistRefs:
+  - src/_data/artists/nick-perrin.json
 eventDate: "2022-09-11"
 eventTime: "16:00"
 venueRef: src/_data/venues/kulturhof.json

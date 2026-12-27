@@ -2,6 +2,11 @@
 title: "ELENA VICINI"
 summary: "Elena Vicini, (Tanz ) Rafael de Huelva und Alba Guerreo Manzano (Gesang) Alfredo Palacios, Felipe Jean - Mairet, ( Gitarre )"
 organizer: "Los Caracoles"
+principalArtistRef: src/_data/artists/elena-vicini.json
+artistRefs:
+  - src/_data/artists/elena-vicini.json
+  - src/_data/artists/rafael-de-huelva.json
+  - src/_data/artists/alfredo-palacios.json
 eventDate: "2006-12-16"
 eventTime: "21:00"
 doorsTime: "20:30"

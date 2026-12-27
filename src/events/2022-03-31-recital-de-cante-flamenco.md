@@ -2,6 +2,10 @@
 title: "Recital de Cante Flamenco"
 summary: "Rafael de Huelva und Alfredo Palacios traten nach der Corona-Pause mit der Tänzerin Elena Vicini im ONO auf."
 organizer: "Fremdveranstaltung"
+artistRefs:
+  - src/_data/artists/alfredo-palacios.json
+  - src/_data/artists/rafael-de-huelva.json
+  - src/_data/artists/elena-vicini.json
 eventDate: "2022-03-31"
 eventTime: "20:00"
 endTime: "22:00"

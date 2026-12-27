@@ -2,6 +2,10 @@
 title: "Flamenco y más im Mai und Juni"
 summary: "Veranstaltungsreihe im FlamencoKellerBern im Mai und Juni 2019."
 organizer: "Fremdveranstaltung"
+artistRefs:
+  - src/_data/artists/alicia-lopez.json
+  - src/_data/artists/nick-perrin.json
+  - src/_data/artists/german-papu-gigena.json
 eventDate: "2019-05-09"
 eventTime: "20:30"
 endDate: "2019-06-13"

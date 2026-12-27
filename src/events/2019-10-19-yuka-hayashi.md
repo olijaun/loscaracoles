@@ -2,6 +2,11 @@
 title: "Flamenco mit Yuka Hayashi"
 summary: "Yuka Hayashi tanzte im Workshophus zu Flamencogesang, Gitarre und Perkussion."
 organizer: "Los Caracoles"
+artistRefs:
+  - src/_data/artists/rafael-de-huelva.json
+  - src/_data/artists/alfredo-palacios.json
+  - src/_data/artists/german-papu-gigena.json
+  - src/_data/artists/isabel-amaya.json
 eventDate: "2019-10-19"
 eventTime: "20:00"
 endTime: "22:00"

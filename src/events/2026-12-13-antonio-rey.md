@@ -7,7 +7,10 @@ summary:
   de: "Der zweifache Latin-Grammy-Gewinner Antonio Rey verbindet virtuose Flamenco-Gitarre mit traditionellen Klängen und Einflüssen aus dem Jazz."
   es: "Antonio Rey, ganador de dos premios Latin Grammy, combina el virtuosismo de la guitarra flamenca con sonidos tradicionales e influencias del jazz."
 musicEvent: true
-artists: ["Antonio Rey"]
+principalArtistRef: src/_data/artists/antonio-rey.json
+artistRefs:
+  - src/_data/artists/antonio-rey.json
+  - src/_data/artists/german-papu-gigena.json
 organizer: Los Caracoles
 eventDate: "2026-12-13"
 eventTime: "19:00"

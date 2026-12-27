@@ -2,6 +2,11 @@
 title: "2. Berner Flamenco Festival – Flamenco de aquí"
 summary: "Ein Festivalabend mit Tänzerinnen und Musikern aus der Schweizer Flamencoszene."
 organizer: "Fremdveranstaltung"
+artistRefs:
+  - src/_data/artists/isabel-amaya.json
+  - src/_data/artists/alicia-lopez.json
+  - src/_data/artists/alfredo-palacios.json
+  - src/_data/artists/german-papu-gigena.json
 eventDate: "2025-11-07"
 eventTime: "20:00"
 doorsTime: "19:00"

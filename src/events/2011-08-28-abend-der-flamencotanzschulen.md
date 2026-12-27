@@ -2,6 +2,9 @@
 title: "ABEND DER FLAMENCOTANZSCHULEN"
 summary: "Ein Abend für alle, die sehen, hören und erleben wollen, was ihre Freunde und Bekannten, Familienmitglieder und flamenco-begeisterten Mitmenschen vom Flamenco tänzerisch zu erzählen haben und mit welchem Elan und…"
 organizer: "Los Caracoles"
+artistRefs:
+  - src/_data/artists/rafael-de-huelva.json
+  - src/_data/artists/alfredo-palacios.json
 eventDate: "2011-08-28"
 eventTime: "17:00"
 doorsTime: "16:00"

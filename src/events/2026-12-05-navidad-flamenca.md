@@ -7,6 +7,11 @@ summary:
   de: "Die Show vereint Flamenco-Künstlerinnen und -Künstler aus Bern, Lausanne, Zürich und Lumino mit Gitarre, Gesang und Tanz."
   es: "El espectáculo reúne a artistas de Berna, Lausana, Zúrich y Lumino con guitarra, cante y baile."
 organizer: "Fremdveranstaltung"
+artistRefs:
+  - src/_data/artists/alicia-lopez.json
+  - src/_data/artists/antonio-perujo.json
+  - src/_data/artists/elena-vicini.json
+  - src/_data/artists/alfredo-palacios.json
 eventDate: "2026-12-05"
 doorsTime: "19:00"
 eventTime: "20:00"

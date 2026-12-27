@@ -30,7 +30,7 @@ function loadIndex() {
       const title = normalize(event.title);
       if (event.venueEs && document.documentElement.lang.startsWith("es")) event.venue = event.venueEs;
       const place = normalize([event.venue, event.address].join(" "));
-      const text = normalize([event.summary, event.description].join(" "));
+      const text = normalize([event.summary, event.description, ...(event.artistNames ?? [])].join(" "));
       return { ...event, searchTitle: title, searchPlace: place, searchText: `${title} ${place} ${text}` };
     });
   }).catch((error) => {

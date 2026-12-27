@@ -2,6 +2,9 @@
 title: "Flamencotanzworkshop mit Antonio Perujo"
 summary: "Flamenco- und Kastagnetten-Workshops mit Antonio Perujo vom 20. bis 22. Januar 2017"
 organizer: "Fremdveranstaltung"
+principalArtistRef: src/_data/artists/antonio-perujo.json
+artistRefs:
+  - src/_data/artists/antonio-perujo.json
 eventDate: "2017-01-20"
 venueRef: src/_data/venues/tanzstudio-susana.json
 legacyId: "227"

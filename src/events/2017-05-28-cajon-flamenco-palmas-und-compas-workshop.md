@@ -2,6 +2,9 @@
 title: "Cajon Flamenco Palmas und Compas Workshop"
 summary: "Rhythmus-Workshop zu Cajón, Palmas und Compás mit German Papu und Alfredo Palacios."
 organizer: "Fremdveranstaltung"
+artistRefs:
+  - src/_data/artists/german-papu-gigena.json
+  - src/_data/artists/alfredo-palacios.json
 eventDate: "2017-05-28"
 eventTime: "11:00"
 venueRef: src/_data/venues/tanzstudio-susana.json

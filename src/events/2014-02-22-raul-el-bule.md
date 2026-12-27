@@ -2,6 +2,8 @@
 title: "Raúl el Bule"
 summary: "Flamenco puro : Packend, echt, magisch, berührend, elegant, gewaltig."
 organizer: "Los Caracoles"
+artistRefs:
+  - src/_data/artists/nick-perrin.json
 eventDate: "2014-02-22"
 eventTime: "20:30"
 doorsTime: "20:00"

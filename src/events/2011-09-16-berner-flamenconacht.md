@@ -2,6 +2,10 @@
 title: "BERNER FLAMENCONACHT"
 summary: "Berner Flamenconacht"
 organizer: "Los Caracoles"
+artistRefs:
+  - src/_data/artists/rafael-de-huelva.json
+  - src/_data/artists/alfredo-palacios.json
+  - src/_data/artists/nick-perrin.json
 eventDate: "2011-09-16"
 eventTime: "20:30"
 doorsTime: "19:30"

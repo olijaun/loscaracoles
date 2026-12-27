@@ -2,6 +2,11 @@
 title: "Ricardo Espinosa Flamenco Trio"
 summary: "Dieses Konzert ist eine Co - Produktion mit BeJazz."
 organizer: "Los Caracoles"
+principalArtistRef: src/_data/artists/ricardo-espinosa.json
+artistRefs:
+  - src/_data/artists/ricardo-espinosa.json
+  - src/_data/artists/rafael-de-huelva.json
+  - src/_data/artists/alfredo-palacios.json
 eventDate: "2009-03-20"
 eventTime: "20:30"
 doorsTime: "19:30"

@@ -2,6 +2,9 @@
 title: "Clases de cante flamenco / Vivencias flamencas"
 summary: "Lernen und Üben von Flamencogesang - Alle können mitmachen! Preis Fr. 25.-- Anschliessend findet das Vivencias Flamencas statt."
 organizer: "Los Caracoles"
+artistRefs:
+  - src/_data/artists/rafael-de-huelva.json
+  - src/_data/artists/alfredo-palacios.json
 eventDate: "2016-07-09"
 eventTime: "18:30"
 venueRef: src/_data/venues/keller-lorrainestrasse.json

@@ -2,6 +2,9 @@
 title: "SYLVIA UND ANTONIO PERUJO"
 summary: "Sylvia und Antonio Perujo ( Tanz) Manuel Carmona \" El huele bien\" ( Gesang) Etien Mayerat \"El Niño de los Alpes\"(Gitarre ) Alfredo Palacios ( Gitarre )"
 organizer: "Los Caracoles"
+artistRefs:
+  - src/_data/artists/antonio-perujo.json
+  - src/_data/artists/alfredo-palacios.json
 eventDate: "2008-02-23"
 eventTime: "21:00"
 doorsTime: "20:30"

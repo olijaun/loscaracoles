@@ -2,6 +2,9 @@
 title: "ABEND DER BERNER TANZSCHULEN"
 summary: "Schülerinnen der Berner Tanzschulen. Rafael de Huelva, Gesang, Jürg Gerster, Gitarre, Philippe Jean-Mairet, Gitarre, Alfredo Palacios, Gitarre"
 organizer: "Los Caracoles"
+artistRefs:
+  - src/_data/artists/rafael-de-huelva.json
+  - src/_data/artists/alfredo-palacios.json
 eventDate: "2003-06-06"
 eventTime: "21:00"
 doorsTime: "20:30"

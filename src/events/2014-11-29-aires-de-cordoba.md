@@ -2,6 +2,8 @@
 title: "AIRES DE CORDOBA"
 summary: "ANTONIO Y MARIVI"
 organizer: "Los Caracoles"
+artistRefs:
+  - src/_data/artists/nick-perrin.json
 eventDate: "2014-11-29"
 eventTime: "20:30"
 doorsTime: "20:00"

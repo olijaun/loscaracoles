@@ -9,7 +9,7 @@ const event = {
   page: { url: "/events/artist/" }, seo: { origin: "https://example.org" },
   lang: "de", labels: { htmlLang: "de-CH", archive: "Archiv", events: "Programm" },
   eventDate: "2026-12-13", eventTime: "19:00", buildDate: "2026-12-01",
-  title: "Konzert", musicEvent: true, artists: ["Antonio Rey"],
+  title: "Konzert", musicEvent: true, artistRefs: ["src/_data/artists/antonio-rey.json"], eventArtists: [{ name: "Antonio Rey" }],
   metadataLocation: { venue: "PROGR", address: "Waisenhausplatz 30, 3011 Bern" },
   summary: { de: "Live </script>", es: "En vivo" },
   ticketUrl: "https://example.org/tickets", ticketPrice: 40,
@@ -21,6 +21,7 @@ test("concert metadata uses Swiss offsets, safe JSON and prefixed URLs", () => {
   assert.ok(!meta.json.includes("</script>"));
   const [concert, crumbs] = nodes(event);
   assert.equal(concert["@type"], "MusicEvent");
+  assert.deepEqual(concert.performer, [{ "@type": "Person", name: "Antonio Rey" }]);
   assert.equal(concert.startDate, "2026-12-13T19:00:00+01:00");
   assert.equal(concert.url, root + "events/artist/");
   assert.equal(concert.offers.price, 40);
@@ -33,9 +34,9 @@ test("concert metadata uses Swiss offsets, safe JSON and prefixed URLs", () => {
 
 test("related concerts require shared artists and exclude the current event", () => {
   const items = ["other", "older", "artist"].map((name, i) => ({
-    url: "/events/" + name + "/", data: { artists: i ? event.artists : ["Other"] },
+    url: "/events/" + name + "/", data: { artistRefs: i ? event.artistRefs : ["Other"] },
   }));
-  assert.deepEqual(relatedConcerts(items, event.artists, event.page.url), [items[1]]);
+  assert.deepEqual(relatedConcerts(items, event.artistRefs, event.page.url), [items[1]]);
 });
 
 test("online events ignore physical locations and support an optional platform", () => {
@@ -54,4 +55,18 @@ test("online events ignore physical locations and support an optional platform",
   const generic = resolveEventLocation({ online: true });
   assert.equal(localizeEventLocation(generic).venue, "Online");
   assert.equal(localizeEventLocation(generic, "es").venue, "En línea");
+});
+
+test("related concerts prioritise the headliner, shared artists and recency", () => {
+  const concert = (year, ...artistRefs) => ({
+    url: "/" + year, sortKey: String(year), data: { artistRefs },
+  });
+  const items = [
+    concert(2025, "B"), concert(2014, "A"), concert(2023, "A"),
+    concert(2019, "B", "C"), concert(2010, "A", "C"), concert(2026, "A", "B", "C"),
+  ];
+  const links = principal => relatedConcerts(items, ["A", "B", "C"], "/2026", principal)
+    .map(item => item.url);
+  assert.deepEqual(links("A"), ["/2010", "/2023", "/2014", "/2019"]);
+  assert.deepEqual(links(), ["/2019", "/2010", "/2025", "/2023"]);
 });

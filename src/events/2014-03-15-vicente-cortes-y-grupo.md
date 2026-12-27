@@ -2,6 +2,10 @@
 title: "VICENTE CORTES Y GRUPO"
 summary: "Sieben Künstlerinnen und Künstler werden Sie zu begeistern wissen, darunter Grössen wie Gitarrist Vicente Cortés und Tänzerin Irene Lozano (La Chiqui): Ihr Tanz bewegt sich so im Radius des Flamenco, dass während sie…"
 organizer: "Los Caracoles"
+artistRefs:
+  - src/_data/artists/rafael-de-huelva.json
+  - src/_data/artists/alfredo-palacios.json
+  - src/_data/artists/german-papu-gigena.json
 eventDate: "2014-03-15"
 eventTime: "20:30"
 doorsTime: "20:00"

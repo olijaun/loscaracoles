@@ -2,6 +2,9 @@
 title: "ABEND DER BERNER FLAMENCO TANZSCHULEN"
 summary: "Wieder zeigen Schülerinnen und Schüler der Berner Flamencotanzschulen ihr Können. Organisiert wird dieses Highlight mit Livemusik vom Flamencoverein „Peña Flamenca Los Caracoles“. Engagement und Begeisterung sind beim…"
 organizer: "Los Caracoles"
+artistRefs:
+  - src/_data/artists/alfredo-palacios.json
+  - src/_data/artists/rafael-de-huelva.json
 eventDate: "2007-06-17"
 eventTime: "19:00"
 venueRef: src/_data/venues/haberhuus.json

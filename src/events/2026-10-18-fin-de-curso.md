@@ -2,6 +2,9 @@
 title: "Flamenco-Konzert – Fin de curso"
 summary: "Tanz: Schülerinnen der Escuela de baile Flamenco Bern La Ursula und La Ursula · Gitarre: Nick Perrin und Mariano Martín · Gesang: Juan Granados"
 organizer: "Fremdveranstaltung"
+artistRefs:
+  - src/_data/artists/nick-perrin.json
+  - src/_data/artists/mariano-martin.json
 eventDate: "2026-10-18"
 eventTime: "17:00"
 doorsTime: "16:00"

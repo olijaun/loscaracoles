@@ -2,6 +2,11 @@
 title: "ISABEL AMAYA & ANA LA CHINA"
 summary: "Isabel Amaya wurde 1973 in Cadiz geboren. Schon in jüngsten Jahren interessierte sie sich für Tanz und mit acht Jahren bat sie ihren Vater, sie an der Flamenco Akademie einzuschreiben. Bei Carmen Giraldez aus Sevilla…"
 organizer: "Los Caracoles"
+artistRefs:
+  - src/_data/artists/isabel-amaya.json
+  - src/_data/artists/rafael-de-huelva.json
+  - src/_data/artists/alfredo-palacios.json
+  - src/_data/artists/ricardo-espinosa.json
 eventDate: "2005-10-29"
 eventTime: "21:00"
 doorsTime: "20:30"

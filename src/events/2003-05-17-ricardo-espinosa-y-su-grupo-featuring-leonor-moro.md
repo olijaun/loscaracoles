@@ -2,6 +2,10 @@
 title: "RICARDO ESPINOSA Y SU GRUPO featuring LEONOR MORO"
 summary: "Die Power-Leute um Leonor Moro und Ricardo Espinosa: Dieses Konzert verspricht das Highlight der laufenden Los-Caracoles-Konzertreihe zu werden."
 organizer: "Los Caracoles"
+principalArtistRef: src/_data/artists/ricardo-espinosa.json
+artistRefs:
+  - src/_data/artists/mariano-martin.json
+  - src/_data/artists/ricardo-espinosa.json
 eventDate: "2003-05-17"
 eventTime: "21:00"
 doorsTime: "20:30"

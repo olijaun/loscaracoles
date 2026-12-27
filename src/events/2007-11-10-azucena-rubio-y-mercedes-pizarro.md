@@ -2,6 +2,9 @@
 title: "AZUCENA RUBIO y MERCEDES PIZARRO"
 summary: "Azucena y Mercedes bestechen durch Sinnlichkeit, starke Präsenz und Eleganz,sie verzaubern ihr Publikum durch höchste Hingabe und Ausdruckskraft."
 organizer: "Los Caracoles"
+artistRefs:
+  - src/_data/artists/rafael-de-huelva.json
+  - src/_data/artists/alfredo-palacios.json
 eventDate: "2007-11-10"
 eventTime: "21:15"
 doorsTime: "20:30"

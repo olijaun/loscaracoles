@@ -116,8 +116,15 @@ The site’s reading width, paragraph spacing, and heading hierarchy draw on
 
 ### Editing concerts
 
-Use the same spelling in the artists list on each appearance to link related
-concerts. Enter individual performers only. Mark concerts as music events and
+In Pages CMS, create each performer once under Künstlerinnen und Künstler.
+Select one or more under Mitwirkende on the event. Only credit people who
+participated. Alternative spellings in aliases are searchable in the archive.
+The event stores file paths in `artistRefs`, for example
+`src/_data/artists/antonio-rey.json`. Keep the filename stable when editing
+the display name. Choose a credited performer as the optional Hauptact
+(`principalArtistRef`) for a single headliner. Leave it empty for shared bills.
+The four related events prioritise that performer, then the number of shared
+artists, then the most recent date. Mark concerts as music events and
 supply the venue name and address separately or choose a saved venue. Without
 both fields the site emits only breadcrumbs for the event page. Times use the
 Europe/Zurich time zone. Ticket price is optional, in CHF, and should match the

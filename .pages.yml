@@ -32,11 +32,25 @@ content:
       - name: musicEvent
         label: Konzert
         type: boolean
-      - name: artists
+      - name: artistRefs
         label: Mitwirkende
-        description: Vollständige Namen einzelner Künstlerinnen und Künstler für die Verknüpfung von Veranstaltungen.
-        type: string
-        list: true
+        description: Nur Personen auswählen, die bei dieser Veranstaltung tatsächlich mitwirken.
+        type: reference
+        options:
+          collection: artists
+          multiple: true
+          value: "{path}"
+          label: "{primary}"
+          search: "fields.name,fields.aliases"
+      - name: principalArtistRef
+        label: Hauptact
+        description: Optional. Eine Person aus den Mitwirkenden auswählen, deren Auftritte unter «Weitere Konzerte» zuerst erscheinen sollen. Bei gleichberechtigten Besetzungen leer lassen.
+        type: reference
+        options:
+          collection: artists
+          value: "{path}"
+          label: "{primary}"
+          search: "fields.name,fields.aliases"
       - name: subtitle
         label: Untertitel
         type: object
@@ -255,6 +269,26 @@ content:
             options:
               format: markdown
               path: src/media/events
+
+  - name: artists
+    label: Künstlerinnen und Künstler
+    type: collection
+    path: src/_data/artists
+    format: json
+    filename: "{primary}.json"
+    subfolders: false
+    view:
+      primary: name
+      fields: [name, aliases]
+    fields:
+      - name: name
+        label: Künstlername
+        type: string
+        required: true
+      - name: aliases
+        label: Weitere Namen und Schreibweisen
+        type: string
+        list: true
 
   - name: venues
     label: Veranstaltungsorte

@@ -2,6 +2,8 @@
 title: "José Luis Montón"
 summary: "José Luis Montón ist in der Welt des Flamencos ein grosser Name. Ein Charakteristikum seiner Arbeiten ist seine ständige Bereitschaft, trotz der tiefen Verwurzelung in der Tradition des Flamenco, ständig nach…"
 organizer: "Los Caracoles"
+artistRefs:
+  - src/_data/artists/isabel-amaya.json
 eventDate: "2013-11-01"
 eventTime: "20:30"
 doorsTime: "20:00"

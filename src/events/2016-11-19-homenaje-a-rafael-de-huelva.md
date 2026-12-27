@@ -2,6 +2,15 @@
 title: "Homenaje a Rafael de Huelva"
 summary: "Ein Flamencoabend zu Ehren von Rafael de Huelva mit zahlreichen Mitwirkenden."
 organizer: "Los Caracoles"
+artistRefs:
+  - src/_data/artists/mariano-martin.json
+  - src/_data/artists/elena-vicini.json
+  - src/_data/artists/isabel-amaya.json
+  - src/_data/artists/antonio-perujo.json
+  - src/_data/artists/ricardo-espinosa.json
+  - src/_data/artists/rafael-de-huelva.json
+  - src/_data/artists/alicia-lopez.json
+  - src/_data/artists/alfredo-palacios.json
 eventDate: "2016-11-19"
 eventTime: "20:00"
 doorsTime: "19:00"

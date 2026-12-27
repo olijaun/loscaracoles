@@ -2,6 +2,9 @@
 title: "JOSE PARRA // CRISTINA  DE JEREZ  Y SU GRUPO"
 summary: "CRISTINA DE JEREZ Y SU GRUPO Die Berner Tänzerin Cristina Teuscher zeigt zusammen mit dem Sänger Rafael de Huelva und den Gitarristen Alfredo Palacios und Philippe Jean-Mairet ein traditionelles Flamencoset, tänzerisch…"
 organizer: "Los Caracoles"
+artistRefs:
+  - src/_data/artists/rafael-de-huelva.json
+  - src/_data/artists/alfredo-palacios.json
 eventDate: "2008-11-23"
 eventTime: "20:15"
 doorsTime: "19:30"

@@ -2,6 +2,10 @@
 title: "FLAMENCO POR ALEGRIA"
 summary: "Alicia Lopez, eine der Stützen der Berner Flamenco-Welt der zweiten Generation, zusammen mit andern Stützen derselben Welt der ersten Generation, zusammen mit einer Stütze der Zürcher Flamenco-Welt. Welten kommen…"
 organizer: "Los Caracoles"
+artistRefs:
+  - src/_data/artists/alicia-lopez.json
+  - src/_data/artists/rafael-de-huelva.json
+  - src/_data/artists/alfredo-palacios.json
 eventDate: "2003-11-15"
 eventTime: "21:00"
 doorsTime: "20:30"

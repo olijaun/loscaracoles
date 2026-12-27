@@ -2,6 +2,9 @@
 title: "Cristina de Jerez"
 summary: "Zusammen mit ihren Musikern ist die Berner Tänzerin Cristina Teuscher nach experimentellen Produktionen und dreijähriger Tätigkeit im Musiktheater am Stadttheater Bern wieder einmal öffentlich innerhalb eines…"
 organizer: "Los Caracoles"
+artistRefs:
+  - src/_data/artists/rafael-de-huelva.json
+  - src/_data/artists/alfredo-palacios.json
 eventDate: "2006-11-25"
 eventTime: "21:00"
 doorsTime: "20:30"

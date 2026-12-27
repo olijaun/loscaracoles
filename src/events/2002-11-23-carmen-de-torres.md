@@ -2,6 +2,9 @@
 title: "CARMEN DE TORRES"
 summary: "Carmen de Torres, Tanz · Manuela Kämpf, Tanz · Rafael de Huelva, Gesang und weitere Mitwirkende."
 organizer: "Los Caracoles"
+artistRefs:
+  - src/_data/artists/rafael-de-huelva.json
+  - src/_data/artists/ricardo-espinosa.json
 eventDate: "2002-11-23"
 venueRef: src/_data/venues/dampfzentrale.json
 venueLabel:

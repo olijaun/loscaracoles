@@ -2,6 +2,9 @@
 title: "Abend der Berner Tanzschulen"
 summary: "Erneut hat der geneigte Zuschauer und Zuhörer die Möglichkeit, an diesem Abend die in den Startlöchern bereitstehenden Estrellas und Figuras der Zukunft zu bewundern. Stets ein interessantes Vergnügen und dazu - eine…"
 organizer: "Los Caracoles"
+artistRefs:
+  - src/_data/artists/rafael-de-huelva.json
+  - src/_data/artists/alfredo-palacios.json
 eventDate: "2004-06-05"
 eventTime: "21:00"
 doorsTime: "20:30"

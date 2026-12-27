@@ -2,6 +2,8 @@
 title: "Flamenco y más im April"
 summary: "Vier Apriltermine im FlamencoKellerBern mit Konzerten und einem Latin-Perkussionsworkshop."
 organizer: "Fremdveranstaltung"
+artistRefs:
+  - src/_data/artists/nick-perrin.json
 eventDate: "2019-04-04"
 eventTime: "20:30"
 endDate: "2019-04-25"

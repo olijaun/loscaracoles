@@ -2,6 +2,10 @@
 title: "Flamenco-Gesang Workshop mit Rafael de Huelva"
 summary: "Wir singen Tangos de Malaga"
 organizer: "Fremdveranstaltung"
+principalArtistRef: src/_data/artists/rafael-de-huelva.json
+artistRefs:
+  - src/_data/artists/rafael-de-huelva.json
+  - src/_data/artists/alfredo-palacios.json
 eventDate: "2017-02-25"
 eventTime: "12:00"
 venueRef: src/_data/venues/tanzstudio-susana.json

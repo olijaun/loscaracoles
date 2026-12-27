@@ -2,6 +2,10 @@
 title: "JORGE SAN TELMO"
 summary: "Jorge San Telmo tanzt, Rafael de Huelva singt, Alfredo Palacios spielt Gitarre und Ricardo Espinosa begleitet an der Perkussion."
 organizer: "Los Caracoles"
+artistRefs:
+  - src/_data/artists/rafael-de-huelva.json
+  - src/_data/artists/alfredo-palacios.json
+  - src/_data/artists/ricardo-espinosa.json
 eventDate: "2005-05-21"
 eventTime: "21:00"
 doorsTime: "20:30"

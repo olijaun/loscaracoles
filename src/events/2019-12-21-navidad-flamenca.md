@@ -2,6 +2,11 @@
 title: "Navidad Flamenca"
 summary: "Ein weihnachtlicher Flamencoabend mit Tanz, Gesang, Gitarre und Flöte im Workshophus."
 organizer: "Fremdveranstaltung"
+artistRefs:
+  - src/_data/artists/alicia-lopez.json
+  - src/_data/artists/rafael-de-huelva.json
+  - src/_data/artists/nick-perrin.json
+  - src/_data/artists/alfredo-palacios.json
 eventDate: "2019-12-21"
 eventTime: "20:00"
 endTime: "23:00"

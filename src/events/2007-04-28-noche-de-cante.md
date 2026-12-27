@@ -2,6 +2,10 @@
 title: "Noche de Cante"
 summary: "Jose Parrondo geboren in Sevilla und mehrfacher Gewinner verschiedener Preise. ( u.a. 1. Preis am Memorial Camaron de la Isla in Cadix und am Concurso Nacional de la Union in Murcia.) Mariano Martin, Rafael de Huelva…"
 organizer: "Los Caracoles"
+artistRefs:
+  - src/_data/artists/mariano-martin.json
+  - src/_data/artists/rafael-de-huelva.json
+  - src/_data/artists/alfredo-palacios.json
 eventDate: "2007-04-28"
 eventTime: "21:00"
 doorsTime: "20:30"

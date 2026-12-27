@@ -1,6 +1,7 @@
-{% assign performers = event.data.artists | default: artists %}
+{% assign performers = event.data.artistRefs | default: artistRefs %}
+{% assign principal = event.data.principalArtistRef | default: principalArtistRef %}
 {% assign currentUrl = page.url | localePath: "de" %}
-{% assign related = collections.concerts | relatedConcerts: performers, currentUrl %}
+{% assign related = collections.concerts | relatedConcerts: performers, currentUrl, principal %}
 {% if related.size > 0 %}
   <section aria-labelledby="related-title">
     <h2 id="related-title">{% if lang == "es" %}Otros conciertos{% else %}Weitere Konzerte{% endif %}</h2>

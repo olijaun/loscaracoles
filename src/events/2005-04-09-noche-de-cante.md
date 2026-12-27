@@ -2,6 +2,9 @@
 title: "NOCHE DE CANTE"
 summary: "Ein Abend für Flamencogesang mit Rafael de Huelva und Cristo Cortes, begleitet von Mariano Martin an der Gitarre."
 organizer: "Los Caracoles"
+artistRefs:
+  - src/_data/artists/rafael-de-huelva.json
+  - src/_data/artists/mariano-martin.json
 eventDate: "2005-04-09"
 eventTime: "21:00"
 doorsTime: "20:30"

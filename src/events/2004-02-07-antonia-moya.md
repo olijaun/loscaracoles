@@ -2,6 +2,10 @@
 title: "ANTONIA MOYA"
 summary: "Antonia Moya lebt in Madrid und ist in der Schweiz durch regelmässigen Auftritte bestens bekannt. Sie wird in diesem Auftritt von hochkarätigen Musikern begleitet, als da sind: José Camacho, ein mit allen Wassern…"
 organizer: "Los Caracoles"
+artistRefs:
+  - src/_data/artists/rafael-de-huelva.json
+  - src/_data/artists/alfredo-palacios.json
+  - src/_data/artists/ricardo-espinosa.json
 eventDate: "2004-02-07"
 eventTime: "21:00"
 doorsTime: "20:30"

@@ -2,6 +2,9 @@
 title: "Naty Cabrera"
 summary: "Naty Cabrera tanzte im Workshophus zu Gesang, Gitarre und Perkussion."
 organizer: "Los Caracoles"
+artistRefs:
+  - src/_data/artists/isabel-amaya.json
+  - src/_data/artists/german-papu-gigena.json
 eventDate: "2019-03-29"
 eventTime: "20:00"
 endTime: "23:00"

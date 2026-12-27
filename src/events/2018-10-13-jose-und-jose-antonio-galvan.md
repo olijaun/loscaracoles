@@ -2,6 +2,8 @@
 title: "Konzert mit José und José Antonio Galván"
 summary: "José Galván und sein Sohn José Antonio Galván traten gemeinsam in der Vidmarhalle auf."
 organizer: "Los Caracoles"
+artistRefs:
+  - src/_data/artists/nick-perrin.json
 eventDate: "2018-10-13"
 eventTime: "20:30"
 doorsTime: "19:30"

@@ -2,6 +2,9 @@
 title: "Tanzabend der Flamencoschulen"
 summary: "Susanne Gribi, Anna Ehrhardt, Cornelia Friedli, Ranja Schmid,Fiona Schwerdtel, Astrid Schwerdtel,Rahel Kämpf,Samira Walliser,Anna Lina Müller,Janna Frei,Yelena Nuñez,Laura Grottolo, Maira Nett, Aline Schürch, Anna…"
 organizer: "Los Caracoles"
+artistRefs:
+  - src/_data/artists/rafael-de-huelva.json
+  - src/_data/artists/alfredo-palacios.json
 eventDate: "2008-10-18"
 eventTime: "20:15"
 doorsTime: "19:30"
