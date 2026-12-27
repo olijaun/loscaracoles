@@ -43,6 +43,10 @@
   {% if seo.origin != empty %}
     {% assign publicUrl = page.url | url | prepend: seo.origin %}
     {% assign shareImage = image | default: "/assets/guitarra.jpg" %}
+    {% assign shareInfo = shareImage | imageMetadata %}
+    {% if shareImage == "/assets/guitarra.jpg" %}
+      {% assign shareImageAlt = labels.guitarImageAlt %}
+    {% endif %}
     {% unless shareImage contains "://" %}
       {% assign shareImage = shareImage | url | prepend: seo.origin %}
     {% endunless %}
@@ -58,6 +62,11 @@
     <meta property="og:description" content="{{ pageDescription | escape }}">
     <meta property="og:url" content="{{ publicUrl | escape }}">
     <meta property="og:image" content="{{ shareImage | escape }}">
+    {%- if shareInfo %}
+      <meta property="og:image:width" content="{{ shareInfo.width }}">
+      <meta property="og:image:height" content="{{ shareInfo.height }}">
+      <meta property="og:image:type" content="{{ shareInfo.type }}">
+    {% endif %}
     {% if shareImageAlt %}
       <meta property="og:image:alt" content="{{ shareImageAlt | escape }}">
     {% endif %}

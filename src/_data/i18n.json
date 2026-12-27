@@ -61,6 +61,7 @@
     "mapSearch": "Adresse auf OpenStreetMap suchen",
     "datePreposition": "am",
     "eventDescription": "Informationen zur Veranstaltung im Kalender von Los Caracoles.",
+    "guitarImageAlt": "Flamenco-Gitarre",
     "siteDescription": "Flamenco-Veranstaltungen und Vereinsleben in Bern.",
     "pages": {
       "index": {
@@ -236,6 +237,7 @@
     "mapSearch": "Buscar la dirección en OpenStreetMap",
     "datePreposition": "el",
     "eventDescription": "Información sobre el evento en el calendario de Los Caracoles.",
+    "guitarImageAlt": "Guitarra flamenca",
     "siteDescription": "Eventos flamencos y vida asociativa en Berna.",
     "pages": {
       "index": {

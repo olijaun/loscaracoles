@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { cardSources, imageDimensions } from "../lib/image-dimensions.js";
+import { cardSources, imageDimensions, imageMetadata } from "../lib/image-dimensions.js";
 import { mkdtemp, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
@@ -27,4 +27,9 @@ test("card variants stop at the original size and respect the output directory",
     assert.equal(info.width, width);
     assert.equal(info.format, "webp");
   }
+});
+
+test("sharing metadata reports the fallback photo and event image dimensions and MIME types", async () => {
+  assert.deepEqual(await imageMetadata("/assets/guitarra.jpg"), { width: 1327, height: 909, type: "image/jpeg" });
+  assert.deepEqual(await imageMetadata("/media/events/antonio-rey.webp"), { width: 1035, height: 870, type: "image/webp" });
 });
