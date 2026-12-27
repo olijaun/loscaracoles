@@ -35,7 +35,7 @@ eleventyComputed:
       {% assign path = photo.file | url %}
       {% assign width = photo.width | default: 2400 %}
       <a href="{{ path }}-{{ width }}.webp"{% if photo.portrait %} class="portrait"{% elsif photo.wide %} class="wide"{% endif %}>
-        <img src="{{ path }}-1280.webp" srcset="{{ path }}-640.webp 640w, {{ path }}-1280.webp 1280w, {{ path }}-{{ width }}.webp {{ width }}w"
+        <img src="{{ path }}-1280.webp" srcset="{{ path }}-640.webp 640w, {{ path }}-1280.webp 1280w{% if width > 1280 %}, {{ path }}-{{ width }}.webp {{ width }}w{% endif %}"
           sizes="auto, (max-width: 650px) 95vw, min(95vw, 1200px)" width="{{ width }}" height="{% if photo.height %}{{ photo.height }}{% elsif photo.portrait %}3600{% else %}1600{% endif %}"
           alt="{{ photo.alt | localizedText: lang | escape }}"{% unless forloop.first %} loading="lazy"{% endunless %}>
       </a>
