@@ -83,9 +83,10 @@
   <a class="skip" href="#inhalt">{{ labels.skip }}</a>
   <header class="header">
     <div class="wrap top">
-      <a class="brand" href="{{ "/" | localePath: lang | url }}" aria-label="{{ labels.home }}">
+      <a class="brand" href="{{ "/" | localePath: lang | url }}" aria-labelledby="brand-text home-label">
         <img src="{{ "/assets/logo69.webp" | url }}" alt="" width="56" height="56">
-        <span class="brand-text"><span>LOS CARACOLES</span><small>PEÑA FLAMENCA · {{ labels.city | upcase }}</small></span>
+        <span id="brand-text" class="brand-text"><span>LOS CARACOLES</span><small>PEÑA FLAMENCA · {{ labels.city | upcase }}</small></span>
+        <span id="home-label" hidden>{{ labels.home }}</span>
       </a>
       <button class="menu-toggle" type="button" aria-label="{{ labels.menu }}" aria-expanded="false" aria-controls="header-menu" hidden>
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
@@ -95,7 +96,8 @@
       </button>
       <div class="header-menu" id="header-menu">
         <nav aria-label="{{ labels.navigation }}">
-          <a href="{{ "/events/" | localePath: lang | url }}"{% if section == "concerts" %} aria-current="page"{% endif %}>{{ labels.events }}</a>
+          {% assign eventsPath = "/events/" | localePath: lang %}
+          <a href="{{ eventsPath | url }}"{% if page.url == eventsPath %} aria-current="page"{% elsif section == "concerts" %} aria-current="true"{% endif %}>{{ labels.events }}</a>
           <a href="{{ "/verein/" | localePath: lang | url }}"{% if section == "club" %} aria-current="page"{% endif %}>{{ labels.club }}</a>
           <a href="{{ "/mitgliedschaft/" | localePath: lang | url }}"{% if section == "membership" %} aria-current="page"{% endif %}>{{ labels.membership }}</a>
           <a href="{{ "/links/" | localePath: lang | url }}"{% if section == "links" %} aria-current="page"{% endif %}>{{ labels.links }}</a>
@@ -115,9 +117,9 @@
           </a>
         </nav>
       </div>
-      <a class="language-switch" href="{{ alternatePath }}" lang="{{ i18n[alternateLang].htmlLang }}" hreflang="{{ i18n[alternateLang].htmlLang }}" aria-label="{{ alternateLabel }}">
+      <a class="language-switch" href="{{ alternatePath }}" lang="{{ i18n[alternateLang].htmlLang }}" hreflang="{{ i18n[alternateLang].htmlLang }}">
+        <span class="language-code">{{ alternateLang | upcase }}</span>
         <span class="language-name">{{ alternateLabel }}</span>
-        <span class="language-code" aria-hidden="true">{{ alternateLang | upcase }}</span>
       </a>
     </div>
   </header>
