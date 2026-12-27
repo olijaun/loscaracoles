@@ -1,0 +1,23 @@
+{% assign performers = event.data.artists | default: artists %}
+{% assign currentUrl = page.url | localePath: "de" %}
+{% assign related = collections.concerts | relatedConcerts: performers, currentUrl %}
+{% if related.size > 0 %}
+  <section aria-labelledby="related-title">
+    <h2 id="related-title">{% if lang == "es" %}Otros conciertos{% else %}Weitere Konzerte{% endif %}</h2>
+    <ul>
+      {% for concert in related %}
+        {% assign linkLang = "de" %}
+        {% if lang == "es" %}
+          {% assign translated = concert.data.eventDescription | hasSpanishEvent: concert.lastDate, buildDate, concert.data.recap %}
+          {% if translated %}{% assign linkLang = "es" %}{% endif %}
+        {% endif %}
+        <li>
+          <a href="{{ concert.url | localePath: linkLang | url }}">{{ concert.eventDate | concertDate: lang }} · {{ concert.data | eventText: "title", linkLang | escape }}</a>
+          {% if concert.lastDate < buildDate and concert.data.recap.photos.size > 0 %}
+            · <a href="{{ concert.url | append: 'rueckblick/' | localePath: lang | url }}">{% if lang == "es" %}Fotos y crónica{% else %}Bilder &amp; Rückblick{% endif %}</a>
+          {% endif %}
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+{% endif %}

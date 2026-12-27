@@ -6,6 +6,8 @@ subtitle:
 summary:
   de: "Der zweifache Latin-Grammy-Gewinner Antonio Rey verbindet virtuose Flamenco-Gitarre mit traditionellen Klängen und Einflüssen aus dem Jazz."
   es: "Antonio Rey, ganador de dos premios Latin Grammy, combina el virtuosismo de la guitarra flamenca con sonidos tradicionales e influencias del jazz."
+musicEvent: true
+artists: ["Antonio Rey"]
 organizer: Los Caracoles
 eventDate: "2026-12-13"
 eventTime: "19:00"
@@ -40,8 +42,11 @@ eventDescription:
 photoCredit: M.Binz
 recap:
   title:
-    de: Ein Abend im PROGR
-    es: Una noche en el PROGR
+    de: Antonio Rey – Ein Abend im PROGR
+    es: Antonio Rey – Una noche en el PROGR
+  description:
+    de: Bilder vom Flamenco-Konzert mit Antonio Rey, Mahmoud Turkmani und Germán Papu Gigena am 13. Dezember 2026 in der Aula im PROGR in Bern.
+    es: Fotos del concierto de flamenco de Antonio Rey con Mahmoud Turkmani y Germán Papu Gigena el 13 de diciembre de 2026 en el aula del PROGR en Berna.
   intro:
     de: Am 13. Dezember war Antonio Rey wieder bei uns in Bern. Zunächst spielte er solo. Für ein kurzes Gitarrenduo gesellte sich Mahmoud Turkmani zu ihm. Später begleitete Germán Papu Gigena Antonio am Cajón. Danke an die Musiker, an alle, die hinter den Kulissen mitgeholfen haben, und an euch im Publikum!
     es: El 13 de diciembre volvimos a recibir a Antonio Rey en Berna. Empezó solo. Mahmoud Turkmani se unió a él para un breve dúo de guitarras. Más tarde, Germán Papu Gigena acompañó a Antonio al cajón. ¡Gracias a los músicos, a quienes nos echaron una mano entre bastidores y a todo el público!

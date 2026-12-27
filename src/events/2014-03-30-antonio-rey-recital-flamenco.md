@@ -1,11 +1,14 @@
 ---
 title: "ANTONIO REY / Recital Flamenco"
 summary: "Achtung:Die Reservationen laufen direkt über die Webseite vom La Cappella...Danke Die Ticketreservationen könnt Ihr über den Link oben direkt tätigen. Unsere Mitglieder tragen beim Kauf ihre Mitgliedernummer unter…"
+musicEvent: true
+artists: ["Antonio Rey"]
 organizer: "Los Caracoles"
 eventDate: "2014-03-30"
 eventTime: "20:00"
 doorsTime: "19:00"
-venue: "La Cappella, Allmendstrasse 24, 3014 Bern"
+venue: "La Cappella"
+address: "Allmendstrasse 24, 3014 Bern"
 admission: "CHF 30 / CHF 25 · CHF 5 Ermässigung · für Mitglieder gratis"
 legacyId: "163"
 eventDescription:

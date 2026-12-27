@@ -9,11 +9,12 @@ pagination:
 permalink: "{{ entry.event.url | localePath: entry.lang }}rueckblick/index.html"
 eleventyComputed:
   lang: "{{ entry.lang }}"
-  title: "{{ entry.event.data | eventText: 'title', entry.lang }} – {{ entry.event.data.recap.title | localizedText: entry.lang }}"
+  title: "{{ entry.event.data.recap.title | localizedText: entry.lang }}"
   image: "{{ entry.event.data.recap.photos.first.file }}-1280.webp"
   imageAlt: "{{ entry.event.data.recap.photos.first.alt | localizedText: entry.lang }}"
 ---
 {% assign event = entry.event %}
+{% assign labels = i18n[lang] | default: i18n.de %}
 {% assign story = event.data.recap %}
 {% assign location = event.data.eventLocation | localizeEventLocation: lang %}
 {% assign announcementLang = lang %}
@@ -21,17 +22,21 @@ eleventyComputed:
 <main id="inhalt" class="wrap recap">
   <a class="text-link" href="{{ event.url | localePath: announcementLang | url }}">← {% if lang == "es" %}Anuncio original{% else %}Zur Ankündigung{% endif %}</a>
   <header>
-    <p>{{ event.eventDate | concertDate: lang }} · {{ location.venue | escape }}</p>
+    <p>{{ event.eventDate | concertDate: lang }} · {{ location.venue | escape }}{% if event.data.organizer == "Fremdveranstaltung" %} · {{ labels.externalEvent }}{% endif %}</p>
     <h1>{{ title | escape }}</h1>
-    <p>{{ story.intro | localizedText: lang | escape }}</p>
+    {% assign paragraphs = story.intro | localizedText: lang | recapParagraphs %}
+    {% for paragraph in paragraphs %}
+      <p>{{ paragraph | escape | newline_to_br }}</p>
+    {% endfor %}
     {% if event.data.photoCredit %}<small>Fotos © {{ event.data.photoCredit | escape }}</small>{% endif %}
   </header>
   <div class="recap-grid">
     {% for photo in story.photos %}
       {% assign path = photo.file | url %}
-      <a href="{{ path }}-2400.webp"{% if photo.portrait %} class="portrait"{% elsif photo.wide %} class="wide"{% endif %}>
-        <img src="{{ path }}-1280.webp" srcset="{{ path }}-640.webp 640w, {{ path }}-1280.webp 1280w, {{ path }}-2400.webp 2400w"
-          sizes="auto, (max-width: 650px) 95vw, min(95vw, 1200px)" width="640" height="{% if photo.portrait %}960{% else %}427{% endif %}"
+      {% assign width = photo.width | default: 2400 %}
+      <a href="{{ path }}-{{ width }}.webp"{% if photo.portrait %} class="portrait"{% elsif photo.wide %} class="wide"{% endif %}>
+        <img src="{{ path }}-1280.webp" srcset="{{ path }}-640.webp 640w, {{ path }}-1280.webp 1280w, {{ path }}-{{ width }}.webp {{ width }}w"
+          sizes="auto, (max-width: 650px) 95vw, min(95vw, 1200px)" width="{{ width }}" height="{% if photo.height %}{{ photo.height }}{% elsif photo.portrait %}3600{% else %}1600{% endif %}"
           alt="{{ photo.alt | localizedText: lang | escape }}"{% unless forloop.first %} loading="lazy"{% endunless %}>
       </a>
     {% endfor %}

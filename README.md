@@ -84,3 +84,40 @@ to this site.
 
 The site’s reading width, paragraph spacing, and heading hierarchy draw on
 [Butterick’s Practical Typography](https://practicaltypography.com/).
+
+## SEO and migration checklist
+
+1. Review the [WordPress sitemap](https://www.loscaracoles.ch/sitemap_index.xml)
+   and [event listing](https://www.loscaracoles.ch/events/) again before switching
+   domains. Compare them with any available Search Console landing-page export.
+   The December 2026 inventory includes 13 event links absent from the sitemap.
+   The home, events, membership, links, Verein and Impressum paths stay the same.
+2. Review [the redirect list](src/_data/redirects.json). It maps the old event
+   links to announcements, plus the archive, contact and privacy pages. Eleventy
+   generates zero-second HTML redirects for static hosting. If the host or CDN
+   supports HTTP 301 redirects, use the same source and target pairs there.
+   Preserve the contact fragment. Keep the redirects out of the sitemap.
+3. The article at /navidad-flamenca-2024/ now points to the external concert
+   retrospective. Decide where to route the /blog/ index. Review
+   /art/konzert/, /art/los-caracoles-konzert/, /art/los-caracoles/,
+   /art/fremdveranstaltung/ and /art/workshop/ for equivalent filtered listings.
+   The restricted /bilder/ and /testseite-eventfrog-ch/ have no public replacement
+   in this build. Unmapped paths will return 404 after cutover.
+4. Run `npm test` and build in a fresh directory with the intended public origin,
+   for example `PAGES_ORIGIN=https://www.loscaracoles.ch npm run build -- --output=/tmp/caracoles-release`.
+   Check sitemap.xml, robots.txt, canonical URLs, language links and redirects.
+   Confirm the staging host still has noindex and the live host does not.
+5. After launch, verify the domain in [Search Console](https://search.google.com/search-console/).
+   Submit sitemap.xml and inspect the homepage, an upcoming concert, an archive
+   page and a retrospective. Check the [Rich Results Test](https://search.google.com/test/rich-results)
+   and monitor indexing errors, especially old URLs that return 404.
+
+### Editing concerts
+
+Use the same spelling in the artists list on each appearance to link related
+concerts. Enter individual performers only. Mark concerts as music events and
+supply the venue name and address separately or choose a saved venue. Without
+both fields the site emits only breadcrumbs for the event page. Times use the
+Europe/Zurich time zone. Ticket price is optional, in CHF, and should match the
+public price displayed on the page. Offers are omitted after the event.
+For a retrospective, the bilingual search description falls back to the intro.

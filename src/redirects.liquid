@@ -1,0 +1,20 @@
+---
+pagination:
+  data: redirects
+  size: 1
+  alias: redirect
+permalink: "{{ redirect.source }}index.html"
+eleventyExcludeFromCollections: true
+---
+{% assign target = redirect.target | url %}
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>Weiterleitung · Los Caracoles</title>
+  <meta http-equiv="refresh" content="0;url={{ target | escape }}">
+  {% if seo.staging %}<meta name="robots" content="noindex">{% endif %}
+  {% if seo.origin != empty %}<link rel="canonical" href="{{ target | split: '#' | first | prepend: seo.origin | escape }}">{% endif %}
+</head>
+<body><a href="{{ target | escape }}">Weiter zu Los Caracoles</a></body>
+</html>

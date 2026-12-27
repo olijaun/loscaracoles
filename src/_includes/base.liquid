@@ -24,12 +24,16 @@
 <html lang="{{ labels.htmlLang }}">
 <head>
   <meta charset="utf-8">
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ "/assets/favicon-32.png" | url }}">
+  <link rel="icon" type="image/png" sizes="192x192" href="{{ "/assets/favicon-192.png" | url }}">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% assign metadataLocation = event.data.eventLocation | default: eventLocation | localizeEventLocation: lang %}
   {% capture eventDescriptionFallback %}{% if eventDate %}{{ title }} {{ labels.datePreposition }} {{ eventDate | concertDate: lang }}{% if metadataLocation.venue %} · {{ metadataLocation.venue }}{% endif %}. {{ labels.eventDescription }}{% endif %}{% endcapture %}
   {% assign shareImageAlt = imageAlt | localizedText: lang %}
-  {% assign pageDescription = description | default: eventDescriptionFallback | default: labels.siteDescription %}
-  {% capture pageTitle %}{{ title }} · Los Caracoles{% endcapture %}
+  {% assign meta = "/" | url | prepend: seo.origin | pageMetadata %}
+  {% assign pageDescription = meta.description %}
+  {% assign pageTitle = meta.title %}
+  {% if meta.json %}<script type="application/ld+json">{{ meta.json }}</script>{% endif %}
   <meta name="description" content="{{ pageDescription | escape }}">
   <meta name="theme-color" content="#301713">
   <title>{{ pageTitle | escape }}</title>

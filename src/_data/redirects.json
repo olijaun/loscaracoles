@@ -1,0 +1,70 @@
+[
+  {
+    "source": "/navidad-flamenca-2024/",
+    "target": "/events/2024-12-21-navidad-flamenca/rueckblick/"
+  },
+  {
+    "source": "/archive/",
+    "target": "/archiv/"
+  },
+  {
+    "source": "/kontakt/",
+    "target": "/impressum/#kontakt"
+  },
+  {
+    "source": "/datenschutzbestimmungen/",
+    "target": "/datenschutz/"
+  },
+  {
+    "source": "/evento/antonio-rey-flamenco-gitarrenkonzert/",
+    "target": "/events/2026-12-13-antonio-rey/"
+  },
+  {
+    "source": "/evento/navidad-flamenca-2026-2/",
+    "target": "/events/2026-12-05-navidad-flamenca/"
+  },
+  {
+    "source": "/evento/3-berner-flamenco-festival-2/",
+    "target": "/events/2026-11-07-irene-alvarez-y-cia/"
+  },
+  {
+    "source": "/evento/3-berner-flamenco-festival/",
+    "target": "/events/2026-11-06-flamenco-de-aqui/"
+  },
+  {
+    "source": "/evento/3-berner-flamenco-festival-bern/",
+    "target": "/events/2026-11-05-patio-flamenco/"
+  },
+  {
+    "source": "/evento/flamenco-konzert-fin-de-curso/",
+    "target": "/events/2026-10-18-fin-de-curso/"
+  },
+  {
+    "source": "/evento/fiesta-flamenca/",
+    "target": "/events/2026-09-13-fiesta-flamenca/"
+  },
+  {
+    "source": "/evento/sevillanas-tanzen-wie-an-der-feria/",
+    "target": "/events/2026-09-11-sevillanas-tanzen-wie-an-der-feria/"
+  },
+  {
+    "source": "/evento/20-juni-2026/",
+    "target": "/events/2026-06-20-flamenco-encuentro-manuel-reina/"
+  },
+  {
+    "source": "/evento/workshop-de-compas-mit-david-moran-gamba-de-jerez/",
+    "target": "/events/2026-06-19-workshop-de-compas/"
+  },
+  {
+    "source": "/evento/la-malita-y-su-cuadro/",
+    "target": "/events/2026-05-30-la-malita-y-su-cuadro/"
+  },
+  {
+    "source": "/evento/flamencofestival-bern/",
+    "target": "/events/2025-11-08-chicuelo-y-cia/"
+  },
+  {
+    "source": "/evento/sommerfest/",
+    "target": "/events/2025-08-23-livio-gianola-quartett/"
+  }
+]

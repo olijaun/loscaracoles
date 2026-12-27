@@ -1,7 +1,8 @@
 import { EleventyRenderPlugin } from "@11ty/eleventy";
+import { pageMetadata } from "./lib/seo.js";
 import { lookupAddress } from "./lib/address-map.js";
 import { bernDate } from "./src/assets/concert-date.js";
-import { eventDates, formatEventDate, sortEvents } from "./lib/events.js";
+import { eventDates, formatEventDate, relatedConcerts, sortEvents } from "./lib/events.js";
 import { eventText, hasSpanishEvent, localizedText, localePath, organizerLabel } from "./lib/localization.js";
 import { localizeEventLocation } from "./lib/venues.js";
 
@@ -11,6 +12,9 @@ function pastEvents(events, today) {
 
 export default function (config) {
   config.addPlugin(EleventyRenderPlugin);
+  config.addLiquidFilter("pageMetadata", function (root) {
+    return pageMetadata(this.context.getAll(), root);
+  });
   config.addLiquidFilter("lookupAddress", lookupAddress);
   config.addPassthroughCopy({ "src/assets": "assets", "src/media": "media" });
   config.addGlobalData("buildDate", () => bernDate());
@@ -36,6 +40,8 @@ export default function (config) {
     concerts.filter((concert) => concert.lastDate >= today)
   );
   config.addFilter("past", pastEvents);
+  config.addFilter("recapParagraphs", text => text?.trim().split(/\r?\n\s*\r?\n/) ?? []);
+  config.addFilter("relatedConcerts", relatedConcerts);
   config.addFilter("archiveSearchJson", (events) => JSON.stringify(events.map((event) => {
     const { data, eventDate, url } = event;
     const { venue, address } = localizeEventLocation(data.eventLocation) ?? {};

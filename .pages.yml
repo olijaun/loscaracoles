@@ -25,6 +25,18 @@ content:
         label: Veranstaltungstitel
         type: string
         required: true
+      - name: ticketPrice
+        label: Ticketpreis in CHF
+        description: Optionaler regulärer Preis für die öffentliche Buchung. Nur bei einem eindeutigen Preis eintragen.
+        type: number
+      - name: musicEvent
+        label: Konzert
+        type: boolean
+      - name: artists
+        label: Mitwirkende
+        description: Vollständige Namen einzelner Künstlerinnen und Künstler für die Verknüpfung von Veranstaltungen.
+        type: string
+        list: true
       - name: subtitle
         label: Untertitel
         type: object
@@ -187,6 +199,12 @@ content:
             fields:
               - { name: de, label: Deutsch, type: string }
               - { name: es, label: Español, type: string }
+          - name: description
+            label: Kurzbeschreibung für Suchmaschinen
+            type: object
+            fields:
+              - { name: de, label: Deutsch, type: text }
+              - { name: es, label: Español, type: text }
           - name: intro
             label: Einleitung
             type: object
@@ -200,8 +218,10 @@ content:
             fields:
               - name: file
                 label: Bildpfad
-                description: "Pfad ohne Grössensuffix. Für /media/rey/211024 müssen -640.webp, -1280.webp und -2400.webp vorhanden sein."
+                description: "Pfad ohne Grössensuffix. Benötigt -640.webp, -1280.webp und die grösste Breite als Suffix (Standard -2400.webp)."
                 type: string
+              - { name: width, label: Breite der grössten Datei in Pixeln, type: number }
+              - { name: height, label: Höhe der grössten Datei in Pixeln, type: number }
               - name: alt
                 label: Alternativtext
                 type: object

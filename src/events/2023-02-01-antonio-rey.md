@@ -1,6 +1,8 @@
 ---
 title: "Antonio Rey"
 summary: "Der Flamencogitarrist Antonio Rey spielte einen Soloabend im ONO in Bern."
+musicEvent: true
+artists: ["Antonio Rey"]
 organizer: "Los Caracoles"
 eventDate: "2023-02-01"
 eventTime: "20:00"
