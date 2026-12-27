@@ -13,7 +13,8 @@ to check the event rules. Use `npm run build` for a one-off build.
 
 | Change | File |
 | --- | --- |
-| Homepage copy or number of upcoming cards | `src/index.liquid` |
+| Language-specific pages and metadata | `src/de/` and `src/es/` |
+| Homepage layout and number of upcoming cards | `src/_includes/pages/index.liquid` |
 | Event cards on the homepage, listing, and archive | `src/_includes/event-list.liquid` |
 | Event details and map | `src/_includes/event.liquid` and `src/_includes/event-map.liquid` |
 | Event validation, sorting, and date formatting | `lib/events.js` |
@@ -27,7 +28,8 @@ Store event covers and inline event photos in `src/media/events/`.
 Keep existing event filenames to preserve their public links. When adding
 or renaming a field, check the CMS form, the shared event card, and the detail template.
 
-The Spanish site starts at `/es/` and uses the same layouts and event data.
+German templates in `src/de/` publish at `/` through explicit permalinks.
+Spanish templates in `src/es/` publish at `/es/`. Both languages share layouts and event data.
 In Pages CMS, use the Deutsch and Español fields within an event to edit its
 translations. Both descriptions have a rich-text toolbar and are saved as
 Markdown under `eventDescription.de` and `eventDescription.es`. Enter shared
