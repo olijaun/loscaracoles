@@ -1,0 +1,8 @@
+[
+  { "name": "Daniel Zihler", "role": "president", "photo": "/media/vorstand/daniel-zihler.jpg" },
+  { "name": "Alfredo Palacios", "role": "vicePresident", "photo": "/media/vorstand/alfredo-palacios.jpg" },
+  { "name": "Thom Bickel", "role": "boardMember", "photo": "/media/vorstand/thom-bickel.jpg" },
+  { "name": "Oliver Jaun", "role": "boardMember", "photo": "/media/vorstand/oliver-jaun.jpg" },
+  { "name": "Martha Palacios", "role": "boardMember", "photo": "/media/vorstand/martha-palacios.png" },
+  { "name": "Andreas Stettler", "role": "boardMember", "photo": "/media/vorstand/andreas-stettler.jpg" }
+]
