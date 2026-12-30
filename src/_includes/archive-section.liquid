@@ -12,6 +12,13 @@
       {% if lang == "es" %}
         <p>La mayoría de las reseñas están en alemán.</p>
       {% endif %}
+      {% if lang == "es" %}
+        <p>En nuestro archivo encontrarás más de 30 años de flamenco en Berna. ¡Ya hemos archivado <strong>{{ collections.pastEvents | size }} eventos</strong>! Explora el archivo y revive tus recuerdos.</p>
+        <p>Hemos reunido información de distintas fuentes y puede haber errores. Si tienes correcciones, información adicional o fotos, ¡nos encantará recibirlas!</p>
+      {% else %}
+        <p>In unserem Archiv findest Du über 30 Jahre Flamenco in Bern. Aktuell haben wir <strong>{{ collections.pastEvents | size }} Events</strong> archiviert! Stöbere im Archiv und schwelge in Erinnerungen.</p>
+        <p>Wir haben die Angaben aus verschiedenen Quellen zusammengetragen. Dabei können sich Fehler eingeschlichen haben. Falls Du Korrekturen, Ergänzungen oder Fotos hast, freuen wir uns über Deine Nachricht!</p>
+      {% endif %}
       {% if events.size > 0 %}
         {% include "archive-search.liquid" %}
       {% endif %}
