@@ -1,0 +1,48 @@
+---
+permalink: /404.html
+eleventyExcludeFromCollections: true
+noindex: true
+---
+<!doctype html>
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>404 · Seite nicht gefunden · Página no encontrada · Los Caracoles</title>
+  <link rel="icon" href="{{ "/assets/favicon-32.png" | url }}">
+  <link rel="stylesheet" href="{{ "/assets/style.css" | url }}?v=naty-hero">
+  <style>
+    .recovery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: 3rem; }
+    .recovery .actions { gap: 1rem; }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="wrap top">
+      <a class="brand" href="{{ "/" | url }}">
+        <img src="{{ "/assets/logo69.webp" | url }}" alt="" width="56" height="56">
+        <span class="brand-text">LOS CARACOLES<small>PEÑA FLAMENCA · BERN</small></span>
+      </a>
+    </div>
+  </header>
+  <main class="wrap program">
+    <h1 class="section-head">404</h1>
+    <div class="recovery">
+      {% assign languages = "de,es" | split: "," %}
+      {% for lang in languages %}
+        {% assign labels = i18n[lang] %}
+        <section lang="{{ labels.htmlLang }}">
+          <h2>{{ labels.notFound }}</h2>
+          <p>{{ labels.notFoundHint }}</p>
+          <div class="actions">
+            <a class="button copper" href="{{ "/events/" | localePath: lang | url }}">{{ labels.events }}</a>
+            <a class="text-link" href="{{ "/archiv/" | localePath: lang | url }}">{{ labels.archive }}</a>
+            <a class="text-link" href="{{ "/" | localePath: lang | url }}">{{ labels.home }}</a>
+          </div>
+        </section>
+      {% endfor %}
+    </div>
+  </main>
+</body>
+</html>
