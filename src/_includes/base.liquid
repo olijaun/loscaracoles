@@ -77,7 +77,6 @@
     <link rel="preload" as="image" href="{{ "/media/naty-cabrera-2019/0443-640.webp" | url }}" media="(max-width: 760px)" fetchpriority="high">
     <link rel="preload" as="image" href="{{ image | url }}" media="(width > 760px)" fetchpriority="high">
   {% endif %}
-  <script type="module" src="{{ "/assets/mobile-menu.js" | url }}"></script>
 </head>
 <body>
   <a class="skip" href="#inhalt">{{ labels.skip }}</a>
@@ -95,6 +94,25 @@
         <span>{{ labels.menu }}</span>
       </button>
       <div class="header-menu" id="header-menu">
+        {% comment %}Collapse before the links render. Without scripts the navigation stays visible.{% endcomment %}
+        <script>
+          {
+            const toggle = document.querySelector(".menu-toggle");
+
+            toggle.hidden = false;
+            toggle.addEventListener("click", () => {
+              const open = toggle.getAttribute("aria-expanded") === "true";
+              toggle.setAttribute("aria-expanded", String(!open));
+            });
+
+            toggle.closest("header").addEventListener("keydown", (event) => {
+              if (event.key !== "Escape" || !toggle.getClientRects().length ||
+                  toggle.getAttribute("aria-expanded") !== "true") return;
+              toggle.setAttribute("aria-expanded", "false");
+              toggle.focus();
+            });
+          }
+        </script>
         <nav aria-label="{{ labels.navigation }}">
           {% assign eventsPath = "/events/" | localePath: lang %}
           <a href="{{ eventsPath | url }}"{% if page.url == eventsPath %} aria-current="page"{% elsif section == "concerts" %} aria-current="true"{% endif %}>{{ labels.events }}</a>
